@@ -1,4 +1,4 @@
-Hello and welcome to my the repo holding my master's project. This wiki is still a work in progress as I move all of my documentation from the repo's markdown files into this wiki.
+Hello and welcome to the repo holding my master's project.
 
 # Page Descriptions
 
@@ -13,6 +13,10 @@ This page details the research approach in more details by providing a literatur
 ## Results
 
 This page highlights some of the results that I've obtained.
+
+## Usage
+
+This page details the steps on how to run the code in this repo.
 
 ## Todo
 
