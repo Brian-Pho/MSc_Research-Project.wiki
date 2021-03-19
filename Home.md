@@ -17,7 +17,3 @@ This page highlights some of the results that I've obtained.
 ## Usage
 
 This page details the steps on how to run the code in this repo.
-
-## Todo
-
-This page links to the repository's Kanban board, which I use to manage the project's tasks.
