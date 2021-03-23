@@ -1,5 +1,3 @@
-# Notes
-
 I'm using this file as a scratch pad for random notes that I've been given regarding the project. You can disregard this file.
 
 ## Writing Notes
