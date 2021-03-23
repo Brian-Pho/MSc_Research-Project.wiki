@@ -15,11 +15,27 @@
 - We tested the hypothesis that modules within structural brain networks become more segregated with age, as seen in functional brain networks.
 - Further, we predicted that segregated structural modules would support enhanced executive functioning.
 
-## Other
+## Modeling Notes
 
+- PCA assumes symmetric connections, but we know that isn't quite true in the brain.
+- IQ might not be represented in the brain's connectivity (but we can't say it isn't since it might be due to our model's limitations).
+- Class balancing in regression tasks (IQ isn't uniformly distributed).
+- In linear modeling, we convert each person into an individual number and match it to their IQ.
+
+## WISC Notes
+
+- One way to disentangle age from cognitive scores is to use the scaled scores.
+- We can say that FC is more strongly related to age than IQ since it's more highly correlated.
+
+## Questions
+
+- Are the Yeo networks related to IQ?
+- Is ML needed for mapping FC to IQ?
 - What about the brain gives rise to intelligence? And how does that change over time?
 - Given the data we have, how can we answer this question?
-- Next meeting, prepare presentation on data, feature extraction, models, results. (can share whenever I get the results)
+
+## Other
+
 - In master's thesis, show I can reproduce the age results
 - In PLS using age, does that component look similar the component in IQ?
   - If they're same components, that explains our bad results
@@ -28,3 +44,4 @@
 - For PLS, instead of IQ, use subscales (scaled) and primary index scales
 - Lets find orthogonal components that explain cognition
 - Development isn't linear
+- Analysis issues: data or method.
