@@ -20,3 +20,11 @@
 - What about the brain gives rise to intelligence? And how does that change over time?
 - Given the data we have, how can we answer this question?
 - Next meeting, prepare presentation on data, feature extraction, models, results. (can share whenever I get the results)
+- In master's thesis, show I can reproduce the age results
+- In PLS using age, does that component look similar the component in IQ?
+  - If they're same components, that explains our bad results
+  - If they're different components, then we've found different subnetworks for age and IQ
+  - Use the PLS trained on age to predict IQ, and vice versa.
+- For PLS, instead of IQ, use subscales (scaled) and primary index scales
+- Lets find orthogonal components that explain cognition
+- Development isn't linear
