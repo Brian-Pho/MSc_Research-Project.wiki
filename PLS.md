@@ -1,0 +1,19 @@
+For the PLS modeling, I first tried to replicate the results from [Rudolph et al. 2017](https://doi.org/10.1016/j.dcn.2017.01.010) and was successful. The results are shown below for 577 subjects (403 train, 174 test). This is a good first step as this confirms that our data is consistent with this paper's data.
+
+![Age Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age%20Train.png)
+![Age Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age%20Test.png)
+
+Next, I used the same method to model IQ but the results weren't as good as the age results. This is seen in the much lower test r-squared score (0.487 for age compared to 0.089 for IQ). Results are shown below.
+
+![IQ Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/IQ%20Train.png)
+![IQ Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/IQ%20Test.png)
+
+After IQ, I wanted to check if maybe a subscale of IQ was more related to FC. The first subscale I checked was the "Vocabulary" measure under "Verbal Comprehension" since it had the highest relationship to age (see [this](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)).
+
+![WISC Vocab Raw Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Raw%20Train.png)
+![WISC Vocab Raw Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Raw%20Test.png)
+
+And the scaled version of the same measure.
+
+![WISC Vocab Scaled Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Train.png)
+![WISC Vocab Scaled Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Test.png)
