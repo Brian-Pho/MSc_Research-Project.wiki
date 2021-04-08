@@ -64,22 +64,6 @@ This matrix is the first PCA component meaning these are the connections that ex
 
 The same as for PCA, this matrix is the first ICA component back-projected into FC matrix space. However, instead of each connection/cell weight representing that connection's contribution to explained variance as in PCA, each connection in ICA represents it's contribution to an independent component/network in the data. This is more tricky to interpret but I've moved on from it.
 
-### Data Sanity Check
-
-While matching subjects to labels, I performed some quick sanity checks to ensure the data was ok.
-
-#### Scripts
-
-- [Label Exploration](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/src/Supervised/Label%20Exploration.ipynb)
-
-#### Results
-
-My sanity checks mostly consist of checking the data distribution for imbalances in ages/IQ and doing a quick check on age vs IQ.
-
-![Age Distribution](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Data%20Distribution/Age%20Distribution.png)
-![IQ Distribution](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Data%20Distribution/IQ%20Distribution.png)
-![Age vs IQ](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Data%20Distribution/Age%20vs%20IQ.png)
-
 ### Supervised
 
 Once I had the labels, I performed a matching between subjects and labels to get the subjects with labels (not all subjects had labels, and vice versa). After this, I tried various supervised models to tease out any link between FC and cognitive score (IQ). I didn't find any promising results as shown below. The Python scripts:
