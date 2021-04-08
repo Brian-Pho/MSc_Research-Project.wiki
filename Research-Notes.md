@@ -20,7 +20,8 @@
 - PCA assumes symmetric connections, but we know that isn't quite true in the brain.
 - IQ might not be represented in the brain's connectivity (but we can't say it isn't since it might be due to our model's limitations).
 - Class balancing in regression tasks (IQ isn't uniformly distributed).
-- In linear modeling, we convert each person into an individual number and match it to their IQ.
+- In linear modeling, we convert each person into an individual number and match it to their IQ. However, this is really limited because a person can't just be summarized by single number.
+- One of the main themes/problems that I've been facing is how to reduce the dimensions of the data. E.g. How to go from 37,000 connections per person to just a few. Dimensionality reduction either using data- or hypothesis-driven techniques.
 
 ## WISC Notes
 
