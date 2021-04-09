@@ -18,7 +18,7 @@ And the scaled version of the same measure.
 ![WISC Vocab Scaled Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Train.png)
 ![WISC Vocab Scaled Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Test.png)
 
-After checking the Vocabulary subtest, I tested all 10 subtests and these are the results:
+After checking the Vocabulary subtest, I tested all 10 subtests with 100 iterations and these are the results:
 
 | Subtest               	| Raw 	| Scaled  	|
 |-----------------------	|-----	|---------	|
