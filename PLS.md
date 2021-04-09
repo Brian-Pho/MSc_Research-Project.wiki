@@ -17,3 +17,18 @@ And the scaled version of the same measure.
 
 ![WISC Vocab Scaled Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Train.png)
 ![WISC Vocab Scaled Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Test.png)
+
+After checking the Vocabulary subtest, I tested all 10 subtests and these are the results:
+
+| Subtest               	| Raw 	| Scaled  	|
+|-----------------------	|-----	|---------	|
+| Block Design (BD)     	|     	| -0.0200 	|
+| Similarities          	|     	| -0.0139 	|
+| Matrix Reasoning (MR) 	|     	| -0.0957 	|
+| Digit Span (DS)       	|     	| -0.0545 	|
+| Coding                	|     	| -0.2449 	|
+| Vocab                 	|     	|  0.0013 	|
+| Figure Weights (FW)   	|     	| -0.0917 	|
+| Visual Puzzles (VP)   	|     	| -0.0037 	|
+| Picture Span (PS)     	|     	| -0.1642 	|
+| Symbol Space (SS)     	|     	| -0.1248 	|
