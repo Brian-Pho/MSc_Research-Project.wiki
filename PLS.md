@@ -1,7 +1,12 @@
-For the PLS modeling, I first tried to replicate the results from [Rudolph et al. 2017](https://doi.org/10.1016/j.dcn.2017.01.010) and was successful. The results are shown below for 577 subjects (403 train, 174 test). This is a good first step as this confirms that our data is consistent with this paper's data.
+For the PLS modeling, I first tried to replicate the results from [Rudolph et al. 2017](https://doi.org/10.1016/j.dcn.2017.01.010) and was successful. The results are shown below for 577 subjects (403 train, 174 test) on 4000 iterations (just like the paper). This is a good first step as this confirms that our data is consistent with this paper's data.
 
 ![Age Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age%20Train.png)
 ![Age Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age%20Test.png)
+
+```
+Train r^2: 0.7440484591118952
+Test r^2: 0.4392179755307851
+```
 
 Next, I used the same method to model IQ but the results weren't as good as the age results. This is seen in the much lower test r-squared score (0.487 for age compared to 0.089 for IQ). Results are shown below.
 
