@@ -25,15 +25,15 @@ And the scaled version of the same measure.
 
 After checking the Vocabulary subtest, I tested all 10 subtests with 100 iterations and these are the results:
 
-| Subtest               	| Raw 	| Scaled  	|
-|-----------------------	|-----	|---------	|
-| Block Design (BD)     	|     	| -0.0200 	|
-| Similarities          	|     	| -0.0139 	|
-| Matrix Reasoning (MR) 	|     	| -0.0957 	|
-| Digit Span (DS)       	|     	| -0.0545 	|
-| Coding                	|     	| -0.2449 	|
-| Vocab                 	|     	|  0.0013 	|
-| Figure Weights (FW)   	|     	| -0.0917 	|
-| Visual Puzzles (VP)   	|     	| -0.0037 	|
-| Picture Span (PS)     	|     	| -0.1642 	|
-| Symbol Space (SS)     	|     	| -0.1248 	|
+| Subtest               	| Scaled  	|
+|-----------------------	|---------	|
+| Block Design (BD)     	| -0.0200 	|
+| Similarities          	| -0.0139 	|
+| Matrix Reasoning (MR) 	| -0.0957 	|
+| Digit Span (DS)       	| -0.0545 	|
+| Coding                	| -0.2449 	|
+| Vocab                 	| +0.0013 	|
+| Figure Weights (FW)   	| -0.0917 	|
+| Visual Puzzles (VP)   	| -0.0037 	|
+| Picture Span (PS)     	| -0.1642 	|
+| Symbol Space (SS)     	| -0.1248 	|
