@@ -23,11 +23,11 @@ There are two generation scripts because depending on how you cut up the brain, 
 
 Generating a functional connectivity from the Power's atlas yields this matrix:
 
-![Functional Connectivity Matrix](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Functional%20Connectivity/FC%20Matrix.png)
+![Functional Connectivity Matrix](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Functional%20Connectivity/Power/Power%20Correlation%20Matrix.png)
 
 For this matrix, each row and column is a node in the Power's atlas, which has 264 nodes. So, this means each cell in the matrix is the correlation strength between each node and the rest of the nodes in the atlas (self/recurrent connections are ignored and are set to zero). One issue with this atlas is that each node isn't easily labeled so determining which connections are stronger/weaker is difficult compared to a labeled atlas like Yeo. A more interpretable representation of the FC matrix is the correlation graph superimposed onto a brain as shown below:
 
-![Functional Connectivity Correlation Graph](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Functional%20Connectivity/FC%20Correlation%20Graph.png)
+![Functional Connectivity Correlation Graph](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Functional%20Connectivity/Power/Power%20Correlation%20Graph.png)
 
 This visualization makes it easier to map node location to brain area but without thresholding the connection strength, it becomes too much to handle.
 
