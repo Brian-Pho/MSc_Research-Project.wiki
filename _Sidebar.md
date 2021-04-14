@@ -1,6 +1,6 @@
 * [Home](https://github.com/Brian-Pho/MSc_Research-Project/wiki)
 * [Introduction](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Introduction)
-  * [Usage](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Usage)
+  * [Setup](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Setup)
 * [Research](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Research)
   * [Approach](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Approach)
 * [Results](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Results)
