@@ -48,7 +48,7 @@ Labels: Cognitive measures (NIH, WISC)
 
 Raw Data Paths/Locations (Number Unprocessed Subjects)
 
-- `/imaging/owenlab/klyons/fMRI/CBS_DevCog/BioBankData` (240)
+- `/imaging/owenlab/klyons/fMRI/CBS_DevCog/BioBankData` (186)
 - `/imaging2/owenlab/wilson/MovieData` (311)
 - `/imaging3/owenlab/wilson/MovieData` (546)
 
