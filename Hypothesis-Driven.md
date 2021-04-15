@@ -62,13 +62,6 @@ WISC_BD_Scaled
 DMN: y = -3.78x + 10.60, r = -0.12, p = 0.0051
 FPN+DMN: y = -4.37x + 10.46, r = -0.14, p = 0.0007
 ---
-WISC_DS_Scaled
-DMN: y = -2.35x + 10.35, r = -0.08, p = 0.0597
----
 WISC_VP_Scaled
-DMN: y = -2.39x + 11.31, r = -0.08, p = 0.0652
 FPN+DMN: y = -2.80x + 11.22, r = -0.09, p = 0.0231
----
-WISC_SS_Scaled
-FPN+DMN: y = 1.99x + 9.49, r = 0.07, p = 0.0832
 ```
