@@ -7,3 +7,4 @@
 Papers
 * [Partial least squares with a regularized weight](https://link.springer.com/article/10.1007/s10910-015-0570-y)
 * [Regularized Partial Least Squares with an Application to NMR Spectroscopy](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914316/)
+  > The deflation approach employed via the NIPALS algorithm is not as direct. While one can incorporate regularization into the loadings, wk (as suggested by Chun and Keleş [4]), this is not as desirable.
