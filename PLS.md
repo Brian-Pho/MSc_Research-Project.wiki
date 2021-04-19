@@ -1,4 +1,4 @@
-For the PLS modeling, I first tried to replicate the results from [Rudolph et al. 2017](https://doi.org/10.1016/j.dcn.2017.01.010) and was successful. The results are shown below for 577 subjects (403 train, 174 test) on 4000 iterations (just like the paper). This is a good first step as this confirms that our data is consistent with this paper's data.
+For the PLS modeling, I first tried to replicate the results from [Rudolph et al. 2017](https://doi.org/10.1016/j.dcn.2017.01.010) and was successful. The replicated results are shown below for 577 subjects (403 train, 174 test) on 4000 iterations (just like the paper). This is a good first step as this confirms that our data is consistent with this paper's data.
 
 ![Age Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age%20Train.png)
 ![Age Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age%20Test.png)
@@ -13,7 +13,7 @@ Next, I used the same method to model IQ but the results weren't as good as the 
 ![IQ Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/IQ%20Train.png)
 ![IQ Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/IQ%20Test.png)
 
-After IQ, I wanted to check if maybe a subscale of IQ was more related to FC. The first subscale I checked was the "Vocabulary" measure under "Verbal Comprehension" since it had the highest relationship to age (see [this](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)).
+After IQ, I wanted to check if maybe a subtest of IQ was more related to FC. The first subtest I checked was the "Vocabulary" subtest under "Verbal Comprehension" since it had the highest relationship to age (see [this](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)).
 
 ![WISC Vocab Raw Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Raw%20Train.png)
 ![WISC Vocab Raw Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Raw%20Test.png)
@@ -23,9 +23,9 @@ And the scaled version of the same measure.
 ![WISC Vocab Scaled Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Train.png)
 ![WISC Vocab Scaled Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/WISC_Vocab_Scaled%20Test.png)
 
-After checking the Vocabulary subtest, I tested all 10 subtests with 100 iterations and these are the results:
+After checking the Vocabulary subtest, I tested all 10 subtests with 100 iterations and these are the results for the testing set:
 
-| Subtest               	| Scaled  	|
+| Subtest               	| Scaled (r^2) 	|
 |-----------------------	|---------	|
 | Block Design (BD)     	| -0.0200 	|
 | Similarities          	| -0.0139 	|
@@ -37,3 +37,5 @@ After checking the Vocabulary subtest, I tested all 10 subtests with 100 iterati
 | Visual Puzzles (VP)   	| -0.0037 	|
 | Picture Span (PS)     	| -0.1642 	|
 | Symbol Space (SS)     	| -0.1248 	|
+
+Aside from the Vocab subtest, every other subtest had a negative r-squared score. A negative r-squared means that the chosen model (PLS in our case) does worse than a horizontal line (always predicting the mean). However, the r-squared for the training set was always around 70% which suggests that PLS is modeling the relationship, but that it's overfitting heavily (the big difference between the train and test score). So, the next step is to try to reduce the overfitting by applying regression to the PLS. This is difficult and not straight forward because the PLS implementation in scikit-learn is based on the NIPALS algorithm which has no obvious loss function. 
