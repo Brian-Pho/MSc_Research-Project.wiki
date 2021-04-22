@@ -65,3 +65,10 @@ Label Paths/Locations
 
 Final Preprocessing Output Folder Example: `Age7/BioBank_Analysis/aamod_firstlevel_modelestimate_saveresids_00001/sub-NDARDT181RP4`
 ISC Example: `/imaging/owenlab/klyons/fMRI/CBS_DevCog/BioBankData/Age7Data/BioBank_Analysis/aamod_moviecorr_summary_00001/NDARCM135DVC`
+
+## Useful Links
+
+- https://stackoverflow.com/questions/23075397/python-how-to-edit-an-installed-package
+- https://stackoverflow.com/questions/39870642/matplotlib-how-to-plot-a-high-resolution-graph
+- [Automatic Analysis Wiki](https://github.com/automaticanalysis/automaticanalysis/wiki)
+- [GitHub Wiki Docs](https://docs.github.com/en/github/building-a-strong-community/about-wikis)
