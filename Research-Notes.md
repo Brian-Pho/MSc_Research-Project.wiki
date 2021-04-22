@@ -46,3 +46,6 @@
 - Lets find orthogonal components that explain cognition
 - Development isn't linear
 - Analysis issues: data or method.
+- Powers FC calculation
+  - 264 nodes. So 264 x 264 = 69696 total connections. However, this includes duplicates.
+  - 69696 / 2 - (264 / 2) = 34716 unique connections (excluding self-connections).
