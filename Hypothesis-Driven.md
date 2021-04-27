@@ -65,3 +65,5 @@ FPN+DMN: y = -4.37x + 10.46, r = -0.14, p = 0.0007
 WISC_VP_Scaled
 FPN+DMN: y = -2.80x + 11.22, r = -0.09, p = 0.0231
 ```
+
+Corrected using Bonferroni, where p = 0.05 / 10 = 0.005, leaves only one significant correlation: the one between BD_Scaled and FPN+DMN.
