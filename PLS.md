@@ -38,4 +38,19 @@ After checking the Vocabulary subtest, I tested all 10 subtests with 100 iterati
 | Picture Span (PS)     	| -0.1642 	|
 | Symbol Space (SS)     	| -0.1248 	|
 
-Aside from the Vocab subtest, every other subtest had a negative r-squared score. A negative r-squared means that the chosen model (PLS in our case) does worse than a horizontal line (always predicting the mean). However, the r-squared for the training set was always around 70% which suggests that PLS is modeling the relationship, but that it's overfitting heavily (the big difference between the train and test score). So, the next step is to try to reduce the overfitting by applying regression to the PLS. This is difficult and not straight forward because the PLS implementation in scikit-learn is based on the NIPALS algorithm which has no obvious loss function. 
+Aside from the Vocab subtest, every other subtest had a negative r-squared score. A negative r-squared means that the chosen model (PLS in our case) does worse than a horizontal line (always predicting the mean). However, the r-squared for the training set was always around 70% which suggests that PLS is modeling the relationship, but that it's overfitting heavily (the big difference between the train and test score). So, the next step is to try to reduce the overfitting by applying regression to the PLS. This is difficult and not straight forward because the PLS implementation in scikit-learn is based on the NIPALS algorithm which has no obvious loss function.
+
+After trying to implement the regularized version of the PLS, I've decided to go with other methods to prevent overfitting such as reducing the number of components and feature selection before training the PLS. With feature selection based on variance threshold (threshold=0.06 resulting in 34716 -> 911 features) and PLS with 2 components, I get the following scores (1000 iterations).
+
+| Subtest               	| Num Components 	| Scaled (r^2) 	|
+|-----------------------	|----------------	|--------------	|
+| Block Design (BD)     	| 2              	| 0.0171       	|
+| Similarities          	| 2              	| 0.0117       	|
+| Matrix Reasoning (MR) 	| 0              	| NULL         	|
+| Digit Span (DS)       	| 2              	| -0.0351      	|
+| Coding                	| 0              	| NULL         	|
+| Vocab                 	| 3              	| 0.0214       	|
+| Figure Weights (FW)   	| 0              	| NULL         	|
+| Visual Puzzles (VP)   	| 0              	| NULL         	|
+| Picture Span (PS)     	| 0              	| NULL         	|
+| Symbol Space (SS)     	| 0              	| NULL         	|
