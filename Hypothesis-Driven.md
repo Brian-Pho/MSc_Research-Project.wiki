@@ -1,3 +1,5 @@
+## Linear Regression
+
 Here are the results for running a linear regression on the Yeo functional connectivity.
 
 ```
@@ -67,3 +69,100 @@ FPN+DMN: y = -2.80x + 11.22, r = -0.09, p = 0.0231
 ```
 
 Corrected using Bonferroni, where p = 0.05 / 10 = 0.005, leaves only one significant correlation: the one between BD_Scaled and FPN+DMN.
+
+## PLS
+Here are the PLS results on 1000 iterations using 1 component.
+
+```
+WISC_FSIQ
+Network: FPN
+Train r^2: 0.0018283400914731493
+Test r^2: -0.012116608253015063
+---
+Network: DMN
+Train r^2: 0.009530242445772524
+Test r^2: -0.002943105810554066
+---
+Network: FPN+DMN
+Train r^2: 0.00845289598981106
+Test r^2: -0.0035719535560264555
+------------
+WISC_BD_Scaled
+Network: FPN
+Train r^2: 0.0039090465478576215
+Test r^2: -0.008552438738750312
+---
+Network: DMN
+Train r^2: 0.014111109736510386
+Test r^2: 0.0016658657080742699
+---
+Network: FPN+DMN
+Train r^2: 0.021537190789571278
+Test r^2: 0.009959707483367984
+------------
+WISC_MR_Scaled
+Network: FPN
+Train r^2: 0.0007358163380068505
+Test r^2: -0.01242492047624511
+---
+Network: DMN
+Train r^2: 0.00684541438783071
+Test r^2: -0.00594487383277944
+---
+Network: FPN+DMN
+Train r^2: 0.005790974179628912
+Test r^2: -0.0071480596153403264
+------------
+WISC_DS_Scaled
+Network: FPN
+Train r^2: 0.0006613353045727055
+Test r^2: -0.012048192555814945
+---
+Network: DMN
+Train r^2: 0.007259321451551676
+Test r^2: -0.005589042582520377
+---
+Network: FPN+DMN
+Train r^2: 0.004092184550387628
+Test r^2: -0.008316293500310911
+------------
+WISC_Coding_Scaled
+Network: FPN
+Train r^2: 0.0017045462670687345
+Test r^2: -0.011351475906252453
+---
+Network: DMN
+Train r^2: 0.0023772947354348773
+Test r^2: -0.01032302500838807
+---
+Network: FPN+DMN
+Train r^2: 0.0011658822552129977
+Test r^2: -0.011459036028220945
+------------
+WISC_Vocab_Scaled
+Network: FPN
+Train r^2: 0.0018466476279057247
+Test r^2: -0.011064137410537973
+---
+Network: DMN
+Train r^2: 0.004430710647347619
+Test r^2: -0.008936714519234442
+---
+Network: FPN+DMN
+Train r^2: 0.0037824806228821998
+Test r^2: -0.00840010528987866
+------------
+WISC_FW_Scaled
+Network: FPN
+Train r^2: 0.0007627161856192478
+Test r^2: -0.012450146988884636
+---
+Network: DMN
+Train r^2: 0.002151681321455725
+Test r^2: -0.010662026576855112
+---
+Network: FPN+DMN
+Train r^2: 0.0009515702293192052
+Test r^2: -0.01139945174857129
+
+```
