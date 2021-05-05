@@ -49,3 +49,11 @@
 - Powers FC calculation
   - 264 nodes. So 264 x 264 = 69696 total connections. However, this includes duplicates.
   - 69696 / 2 - (264 / 2) = 34716 unique connections (excluding self-connections).
+
+## Useful Links
+
+- https://www.wikiwand.com/en/Bonferroni_correction
+- https://www.wikiwand.com/en/Parieto-frontal_integration_theory
+- https://www.wikiwand.com/en/Wechsler_Intelligence_Scale_for_Children
+- https://journals.sagepub.com/doi/10.4103/IJPSYM.IJPSYM_193_19
+- https://www.vox.com/latest-news/2019/3/22/18275913/statistical-significance-p-values-explained
