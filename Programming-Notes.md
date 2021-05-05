@@ -72,3 +72,4 @@ ISC Example: `/imaging/owenlab/klyons/fMRI/CBS_DevCog/BioBankData/Age7Data/BioBa
 - https://stackoverflow.com/questions/39870642/matplotlib-how-to-plot-a-high-resolution-graph
 - [Automatic Analysis Wiki](https://github.com/automaticanalysis/automaticanalysis/wiki)
 - [GitHub Wiki Docs](https://docs.github.com/en/github/building-a-strong-community/about-wikis)
+- [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/)
