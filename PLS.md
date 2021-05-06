@@ -70,3 +70,9 @@ Mutual Information
 | Visual Puzzles (VP)   	|                  	|              	|
 | Picture Span (PS)     	|                  	|              	|
 | Symbol Space (SS)     	|                  	|              	|
+
+If I run the PLS with all subtests in Y (Shape=(577, 10)), then with 4 components I get
+```
+Train r^2: 0.3488042412644764
+Test r^2: 0.02632394537736492
+```
