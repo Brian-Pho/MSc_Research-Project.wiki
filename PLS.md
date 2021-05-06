@@ -54,3 +54,19 @@ After trying to implement the regularized version of the PLS, I've decided to go
 | Visual Puzzles (VP)   	| 0              	| NULL         	|
 | Picture Span (PS)     	| 0              	| NULL         	|
 | Symbol Space (SS)     	| 0              	| NULL         	|
+
+Mutual Information
+
+| Subtest               	| Mutual Info Comp 	| Scaled (r^2) 	|
+|-----------------------	|------------------	|--------------	|
+| FSIQ                  	| 3000             	| 0.117        	|
+| Block Design (BD)     	| 4000             	| 0.085        	|
+| Similarities          	| 3000             	|              	|
+| Matrix Reasoning (MR) 	|                  	|              	|
+| Digit Span (DS)       	|                  	|              	|
+| Coding                	|                  	|              	|
+| Vocab                 	|                  	|              	|
+| Figure Weights (FW)   	|                  	|              	|
+| Visual Puzzles (VP)   	|                  	|              	|
+| Picture Span (PS)     	|                  	|              	|
+| Symbol Space (SS)     	|                  	|              	|
