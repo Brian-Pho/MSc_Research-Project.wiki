@@ -7,6 +7,7 @@
   * [WISC Exploration](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)
   * [PLS](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS)
   * [Hypothesis-Driven](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Hypothesis-Driven)
+  * [Mutual Information](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Mutual-Information)
 * Notes
   * [Programming](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Programming-Notes)
   * [Research](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Research-Notes)
