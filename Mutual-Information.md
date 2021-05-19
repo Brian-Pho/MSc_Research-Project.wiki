@@ -4,9 +4,22 @@ This page details my mutual information results.
 
 ## Hyperparameter Search
 
+### Age
+
 | Age Range    	| Num Connections 	| r^2   	|
 |:--------------|-----------------:	|-------:	|
 | All (6-16)   	| 1000            	| 0.127 	|
-| < 9          	| 2500            	| 0.045 	|
-| 9 < age < 11 	| 2000            	| 0.163 	|
-| > 11         	| 500             	| 0.036 	|
+| Age <= 9      | 2500            	| 0.045 	|
+| 9 < Age <= 12 | 2000            	| 0.163 	|
+| Age > 12     	| 500             	| 0.036 	|
+
+### WISC
+
+| WISC Primary Index           	| Num Connections 	|    r^2 	|
+|------------------------------	|----------------:	|-------:	|
+| Intelligence Quotient (FSIQ) 	| 2000            	| 0.127  	|
+| Visual Spatial (VSI)         	| 1000            	| 0.112  	|
+| Verbal Comprehension (VCI)   	| 1500            	| 0.120  	|
+| Fluid Reasoning (FRI)        	| 2000            	| 0.042  	|
+| Working Memory (WMI)         	| 3000            	| 0.038  	|
+| Processing Speed (PSI)       	| 3000            	| -0.073 	|
