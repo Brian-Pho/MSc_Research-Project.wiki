@@ -24,7 +24,7 @@ This page details my mutual information results.
 | Working Memory (WMI)         	| 3000            	| 0.038  	|
 | Processing Speed (PSI)       	| 3000            	| -0.073 	|
 
-# Number of Overlapping Connections
+### Number of Overlapping Connections
 
 |       	|  All 	| Bin 1 	| Bin 2 	| Bin 3 	|
 |:-----:	|:----:	|:-----:	|:-----:	|:-----:	|
