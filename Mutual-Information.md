@@ -15,6 +15,8 @@ This page details my mutual information results.
 
 ### WISC
 
+All Ages
+
 | WISC Primary Index           	| Num Connections 	|    r^2 	|
 |------------------------------	|----------------:	|-------:	|
 | Intelligence Quotient (FSIQ) 	| 2000            	| 0.127  	|
