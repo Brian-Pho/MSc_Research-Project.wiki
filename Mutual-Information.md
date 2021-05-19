@@ -23,3 +23,12 @@ This page details my mutual information results.
 | Fluid Reasoning (FRI)        	| 2000            	| 0.042  	|
 | Working Memory (WMI)         	| 3000            	| 0.038  	|
 | Processing Speed (PSI)       	| 3000            	| -0.073 	|
+
+# Number of Overlapping Connections
+
+|       	|  All 	| Bin 1 	| Bin 2 	| Bin 3 	|
+|:-----:	|:----:	|:-----:	|:-----:	|:-----:	|
+|  **All**	| 1000 	|  228  	|  257  	|   76  	|
+| **Bin 1** 	|   -  	|  2500 	|  155  	|   23  	|
+| **Bin 2** 	|   -  	|   -   	|  2000 	|   31  	|
+| **Bin 3** 	|   -  	|   -   	|   -   	|  500  	|
