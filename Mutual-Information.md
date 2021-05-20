@@ -1,5 +1,3 @@
-# Mutual Information
-
 This page details my mutual information results.
 
 ## Hyperparameter Search
