@@ -4,12 +4,12 @@ This page details my mutual information results.
 
 ### Age
 
-| Age Range    	| Num Connections 	| r^2   	|
-|:--------------|-----------------:	|-------:	|
-| All (6-16)   	| 1000            	| 0.127 	|
-| Age <= 9      | 2500            	| 0.045 	|
-| 9 < Age <= 12 | 2000            	| 0.163 	|
-| Age > 12     	| 500             	| 0.036 	|
+| Age Range             	| Num Connections 	| r^2   	|
+|-----------------------	|-----------------	|-------	|
+| All (6-16)            	| 1000            	| 0.127 	|
+| Bin 1 (<= 9)          	| 2500            	| 0.045 	|
+| Bin 2 (9 < Age <= 12) 	| 2000            	| 0.163 	|
+| Bin 3 (> 12)          	| 500             	| 0.036 	|
 
 ### WISC
 
@@ -23,6 +23,12 @@ All Ages
 | Fluid Reasoning (FRI)        	| 2000            	| 0.042  	|
 | Working Memory (WMI)         	| 3000            	| 0.038  	|
 | Processing Speed (PSI)       	| 3000            	| -0.073 	|
+
+Bin 1
+
+Bin 2
+
+Bin 3
 
 ### Number of Overlapping Connections
 
