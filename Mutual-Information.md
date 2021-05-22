@@ -32,6 +32,8 @@ Bin 3
 
 ### Number of Overlapping Connections
 
+Note: This is at the mutual information level and may not be reflective of the connections that the PLS model is actually using.
+
 |       	|  All 	| Bin 1 	| Bin 2 	| Bin 3 	|
 |:-----:	|:----:	|:-----:	|:-----:	|:-----:	|
 |  **All**	| 1000 	|  228  	|  257  	|   76  	|
