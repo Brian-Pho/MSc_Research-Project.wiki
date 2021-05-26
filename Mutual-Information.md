@@ -26,7 +26,25 @@ All Ages
 
 Bin 1
 
+| WISC Primary Index           	| Num Connections 	|    r^2 	|
+|------------------------------	|----------------:	|-------:	|
+| Intelligence Quotient (FSIQ) 	|            3000 	|  0.041 	|
+| Visual Spatial (VSI)         	|             500 	|  0.084 	|
+| Verbal Comprehension (VCI)   	|            1000 	|  0.033 	|
+| Fluid Reasoning (FRI)        	|            1500 	| -0.066 	|
+| Working Memory (WMI)         	|            3000 	| -0.036 	|
+| Processing Speed (PSI)       	|             500 	| -0.019 	|
+
 Bin 2
+
+| WISC Primary Index           	| Num Connections 	|   r^2 	|
+|------------------------------	|----------------:	|------:	|
+| Intelligence Quotient (FSIQ) 	|            1500 	| 0.169 	|
+| Visual Spatial (VSI)         	|            1000 	| 0.131 	|
+| Verbal Comprehension (VCI)   	|            1500 	| 0.136 	|
+| Fluid Reasoning (FRI)        	|             500 	| 0.076 	|
+| Working Memory (WMI)         	|            1000 	| 0.079 	|
+| Processing Speed (PSI)       	|            2000 	| 0.027 	|
 
 Bin 3
 
