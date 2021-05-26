@@ -48,6 +48,15 @@ Bin 2
 
 Bin 3
 
+| WISC Primary Index           	| Num Connections 	|    r^2 	|
+|------------------------------	|----------------:	|-------:	|
+| Intelligence Quotient (FSIQ) 	|            2000 	|  0.041 	|
+| Visual Spatial (VSI)         	|            2500 	| -0.027 	|
+| Verbal Comprehension (VCI)   	|             500 	|  0.047 	|
+| Fluid Reasoning (FRI)        	|            1000 	| -0.029 	|
+| Working Memory (WMI)         	|            3500 	| -0.042 	|
+| Processing Speed (PSI)       	|            2000 	|  0.007 	|
+
 ### Number of Overlapping Connections
 
 Note: This is at the mutual information level and may not be reflective of the connections that the PLS model is actually using.
