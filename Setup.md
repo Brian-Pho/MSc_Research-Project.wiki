@@ -20,10 +20,8 @@ I used this exact list of software packages to preprocess the data, but you can 
 
 Prerequisite software packages
 
-- [Python 3.7](https://www.python.org/)
-- [NiBabel](https://nipy.org/nibabel)
-- [Nilearn](https://nilearn.github.io)
-- [BrainIAK](https://brainiak.org)
+- [Python 3](https://www.python.org/)
+- [Anaconda](https://www.anaconda.com/)
 
 Initial Setup
 
@@ -31,12 +29,13 @@ Initial Setup
 2. Run `conda env create -f [repo_location]/environment.yml` to recreate the Anaconda environment. This may take some time to download all of the packages.
 3. Run `source activate venv` to activate the environment.
 4. Run `python -m ipykernel install --user --name venv --display-name "venv"` to link Jupyter Notebook with the Anaconda environment (see [this](https://ipython.readthedocs.io/en/stable/install/kernel_install.html#kernels-for-different-environments) for more details).
+5. Run `python [repo_location]/src/setup.py develop` to install the custom Python package for this repo (see [this](https://www.pythonlikeyoumeanit.com/Module5_OddsAndEnds/Modules_and_Packages.html) for more details).
 
 I developed the data exploration and modeling in Python using Anaconda and Juypter Notebook. Once you have the prerequisite software installed, follow these steps.
 
 1. Open up a terminal and run `anaconda-navigator`.
 2. Choose the virtual environment that has the prerequisite packages, this should be 'venv' if you followed the initial setup.
-3. Launch the 'Jupyter Notebook' application in Anaconda.
+3. Launch the 'Jupyter Lab' or `Jupyter Notebook` application in Anaconda (they're the same, but I prefer Lab).
 4. Navigate to the where the `*.ipynb` scripts are located and open the script that you want.
 5. Change the kernel from the default one to the Anaconda one. Go to 'Kernel' -> 'Change kernel' -> 'venv'.
-6. Run the script in Jupyter notebook to explore and analyze the data.
+6. Run the script in Jupyter lab to explore and analyze the data.
