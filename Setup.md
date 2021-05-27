@@ -35,7 +35,7 @@ I developed the data exploration and modeling in Python using Anaconda and Juypt
 
 1. Open up a terminal and run `anaconda-navigator`.
 2. Choose the virtual environment that has the prerequisite packages, this should be 'venv' if you followed the initial setup.
-3. Launch the 'Jupyter Lab' or `Jupyter Notebook` application in Anaconda (they're the same, but I prefer Lab).
+3. Launch the 'Jupyter Lab' or 'Jupyter Notebook' application in Anaconda (they're the same, but I prefer Lab).
 4. Navigate to the where the `*.ipynb` scripts are located and open the script that you want.
-5. Change the kernel from the default one to the Anaconda one. Go to 'Kernel' -> 'Change kernel' -> 'venv'.
-6. Run the script in Jupyter lab to explore and analyze the data.
+5. Change the kernel from the default one to the Anaconda 'venv' one. Go to 'Kernel' -> 'Change kernel' -> 'venv'.
+6. Run the script in Jupyter notebook to explore and analyze the data.
