@@ -21,8 +21,8 @@ It was successful and replicated the results so well. We then applied it to pred
 **Reducing Overfit**
 
 So Yalda gave me some suggestions to reduce the overfitting (train r^2 > test r^2) of the PLS model and I've implemented them with some mixed results.
-Grouping and average: dividing the dataset into groups of 6 and averaging the 6 subjects to form one 'subject'. This results in 96 subjects and a test r^2 of 0.18. However, the training r^2 is still above the test r^2.
-Adding noise: adding some Gaussian noise to the FC and IQ scores. Adding the noise to the entire dataset resulted in poor results (as in -0.6 test score) and adding the noise to just the training set also has poor results. Bobby suggested that I don't add noise to the IQ but only to the FC , which is what I'll try next.
+* Grouping and average: dividing the dataset into groups of 6 and averaging the 6 subjects to form one 'subject'. This results in 96 subjects and a test r^2 of 0.18. However, the training r^2 is still above the test r^2.
+* Adding noise: adding some Gaussian noise to the FC and IQ scores. Adding the noise to the entire dataset resulted in poor results (as in -0.6 test score) and adding the noise to just the training set also has poor results. Bobby suggested that I don't add noise to the IQ but only to the FC , which is what I'll try next.
 
 **PLS Coefficient Similarity**
 
