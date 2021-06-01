@@ -2,6 +2,8 @@ Here are the regularization results
 
 ## Ridge
 
+## Age
+
 | Age Range 	| Alpha 	|     r^2 	|
 |-----------	|------:	|--------:	|
 | All       	|  1260 	|  0.1223 	|
