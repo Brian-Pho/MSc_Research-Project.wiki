@@ -63,7 +63,7 @@ Note: This is at the mutual information level and may not be reflective of the c
 
 |       	|  All 	| Bin 1 	| Bin 2 	| Bin 3 	|
 |:-----:	|:----:	|:-----:	|:-----:	|:-----:	|
-|  **All**	| 1000 	|  228  	|  257  	|   76  	|
-| **Bin 1** 	|   -  	|  2500 	|  155  	|   23  	|
-| **Bin 2** 	|   -  	|   -   	|  2000 	|   31  	|
+|  **All**	| 1000 	|  197  	|  202  	|   59  	|
+| **Bin 1** 	|   -  	|  2500 	|  145  	|   30  	|
+| **Bin 2** 	|   -  	|   -   	|  2000 	|   35  	|
 | **Bin 3** 	|   -  	|   -   	|   -   	|  500  	|
