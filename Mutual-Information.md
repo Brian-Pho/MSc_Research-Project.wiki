@@ -70,11 +70,11 @@ Note: This is at the mutual information level and may not be reflective of the c
 
 ### Number of Overlapping Overlapping Connections
 
-|               	| All x Bin 1 	| All x Bin 2 	| All x Bin 3 	| Bin 1 x Bin 2 	| Bin 1 x Bin 3 	| Bin 2 x Bin 3 	|
-|---------------	|-------------	|-------------	|-------------	|---------------	|---------------	|---------------	|
-| All x Bin 1   	|     197     	|      23     	|      4      	|       23      	|       4       	|       0       	|
-| All x Bin 2   	|      -      	|     202     	|      7      	|       23      	|       0       	|       7       	|
-| All x Bin 3   	|      -      	|      -      	|      59     	|       0       	|       4       	|       7       	|
-| Bin 1 x Bin 2 	|      -      	|      -      	|      -      	|      145      	|       3       	|       3       	|
-| Bin 1 x Bin 3 	|      -      	|      -      	|      -      	|       -       	|       30      	|       3       	|
-| Bin 2 x Bin 3 	|      -      	|      -      	|      -      	|       -       	|       -       	|       35      	|
+|                   	| All x Bin 1 	| All x Bin 2 	| All x Bin 3 	| Bin 1 x Bin 2 	| Bin 1 x Bin 3 	| Bin 2 x Bin 3 	|
+|-------------------	|-------------	|-------------	|-------------	|---------------	|---------------	|---------------	|
+| **All x Bin 1**   	|     197     	|      23     	|      4      	|       23      	|       4       	|       0       	|
+| **All x Bin 2**   	|      -      	|     202     	|      7      	|       23      	|       0       	|       7       	|
+| **All x Bin 3**   	|      -      	|      -      	|      59     	|       0       	|       4       	|       7       	|
+| **Bin 1 x Bin 2** 	|      -      	|      -      	|      -      	|      145      	|       3       	|       3       	|
+| **Bin 1 x Bin 3** 	|      -      	|      -      	|      -      	|       -       	|       30      	|       3       	|
+| **Bin 2 x Bin 3** 	|      -      	|      -      	|      -      	|       -       	|       -       	|       35      	|
