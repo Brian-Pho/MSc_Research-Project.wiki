@@ -11,6 +11,8 @@ Here are the regularization results
 | Bin 2     	|   220 	|  0.1088 	|
 | Bin 3     	|  1490 	| -0.0890 	|
 
+If I do mutual information feature selection before Ridge modeling, I need a much lower regularization strength at 80 compared to 1260.
+
 ### Cosine Similarity
 
 |           	| All 	| Bin 1  	| Bin 2  	| Bin 3  	|
