@@ -79,3 +79,27 @@ Test r^2: 0.02632394537736492
 | **Bin 1** 	| -   	| 1      	| 0.0119 	| 0.0056 	|
 | **Bin 2** 	| -   	| -      	| 1      	| 0.0031 	|
 | **Bin 3** 	| -   	| -      	| -      	| 1      	|
+
+## Reducing the Difference Between Train and Test Scores
+
+The main goal of this approach is to reduce the overfitting (train > test) of the MI + PLS model by reducing the noise in the data. By doing so, we can improve the performance of the model by making it more generalizable to unseen data (testing set). I tried two approaches: adding noisy samples and grouping samples.
+
+### Adding Noisy Samples
+
+This approach is done by adding noise to the current samples and then adding those noisy samples to the dataset. Specifically, I added Gaussian noise with zero mean (we don't want to change the mean) and varied the standard deviation. The results are shown below.
+
+|                   | Baseline | 2x Noise, std / 10 | 2x noise, std | Pure noise | 5x noise |
+|-------------------|---------:|-------------------:|--------------:|-----------:|---------:|
+| Num Train Samples |      474 |               1896 |          1896 |        474 |    15168 |
+| Train Score       |     0.32 |               0.32 |          0.37 |       0.87 |     0.35 |
+| Test Score        |     0.13 |               0.13 |          0.13 |      -0.45 |     0.13 |
+
+### Grouping Samples
+
+This approach is done by grouping some number of subjects and averaging each group to create a pseudo-subject. By doing this, we can reduce the noise by averaging it out and boosting the signal with redundant signals. The results are shown below.
+
+|                   | Baseline | Group 6 | Group 6 IQ |   |   |
+|-------------------|---------:|--------:|-----------:|--:|--:|
+| Num Train Samples |      474 |     113 |        113 |   |   |
+| Train Score       |     0.32 |    0.64 |       0.72 |   |   |
+| Test Score        |     0.13 |    0.04 |       0.45 |   |   |
