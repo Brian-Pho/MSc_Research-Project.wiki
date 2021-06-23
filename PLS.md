@@ -110,8 +110,19 @@ This approach is done by adding noise to the current samples and then adding tho
 
 This approach is done by grouping some number of subjects and averaging each group to create a pseudo-subject. By doing this, we can reduce the noise by averaging it out and boosting the signal with redundant signals. The results are shown below.
 
-|                   | Baseline | Group 6 | Group 6 IQ |   |   |
-|-------------------|---------:|--------:|-----------:|--:|--:|
-| Num Train Samples |      474 |     113 |        113 |   |   |
-| Train Score       |     0.32 |    0.64 |       0.72 |   |   |
-| Test Score        |     0.13 |    0.04 |       0.45 |   |   |
+|                   | Baseline | Group 6 | Group 6 IQ |
+|-------------------|---------:|--------:|-----------:|
+| Num Train Samples |      474 |     113 |        113 |
+| Train Score       |     0.32 |    0.64 |       0.72 |
+| Test Score        |     0.13 |    0.04 |       0.45 |
+
+All Ages - Groups of 3
+
+| WISC Primary Index           	| Num Connections 	| r^2    	| Pearson 	| Spearman 	|
+|------------------------------	|-----------------	|--------	|---------	|----------	|
+| Intelligence Quotient (FSIQ) 	| 1000            	| 0.331  	| 0.593   	| 0.622    	|
+| Visual Spatial (VSI)         	| 1000            	| 0.302  	| 0.569   	| 0.588    	|
+| Verbal Comprehension (VCI)   	| 1500            	| 0.349  	| 0.609   	| 0.641    	|
+| Fluid Reasoning (FRI)        	| 2000            	| 0.225  	| 0.498   	| 0.499    	|
+| Working Memory (WMI)         	| 2000            	| 0.201  	| 0.477   	| 0.493    	|
+| Processing Speed (PSI)       	| 3000            	| -0.024 	| 0.231   	| 0.232    	|
