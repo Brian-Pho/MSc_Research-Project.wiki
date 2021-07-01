@@ -16,7 +16,7 @@ A few months pass at this point and we came across a PLS paper that predicted ag
 
 It was successful and replicated the results so well. We then applied it to predict IQ instead of age but that didn't go so well until we did feature selection using mutual information. This was the moment that we finally hit upon good results. With this model, we started digging deeper by using age bins and exploring the connections. That's where I'm currently at.
 
-### May 29 Results
+## May 29 Results
 
 **Reducing Overfit**
 
