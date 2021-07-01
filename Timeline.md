@@ -38,3 +38,14 @@ It's similar to the results for all ages with visual spatial and verbal comprehe
 
 Finally, the last result is from doing a hyperparameter search using the Ridge model on each age bin. Results are here: https://github.com/Brian-Pho/MSc_Research-Project/wiki/Regularization#ridge
 It's somewhat consistent with the PLS model in that all ages and bin 2 both have results close to the PLS, and that bins 1 and 3 do poorly. But bin 2 doesn't do as good as the PLS and the scores are negative for bin 1 and 3 for Ridge, which are positive for PLS. Next step is to check the coefficients against each age bin and against the PLS. Also, a hyperparameter search using Lasso doesn't do well at all, with a score of 4%.
+
+## June 30, 2021 Meeting Agenda
+
+- Lin regression between FC variance and IQ
+- Checked sex distribution
+- Checked IQ distribution per diagnosis
+- Internship (ask for reference)
+- Abstract deadline
+- Advisory committee meeting
+- Which journal for submission?
+- Timeline for summer
