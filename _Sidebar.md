@@ -1,4 +1,4 @@
-[Home](https://github.com/Brian-Pho/MSc_Research-Project/wiki)
+* [Home](https://github.com/Brian-Pho/MSc_Research-Project/wiki)
 * Introduction
   * [Setup](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Setup)
 * [Research](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Research)
