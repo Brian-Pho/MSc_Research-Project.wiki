@@ -57,3 +57,6 @@
 - https://www.wikiwand.com/en/Wechsler_Intelligence_Scale_for_Children
 - https://journals.sagepub.com/doi/10.4103/IJPSYM.IJPSYM_193_19
 - https://www.vox.com/latest-news/2019/3/22/18275913/statistical-significance-p-values-explained
+- https://distill.pub/2020/circuits/visualizing-weights/
+- https://stats.stackexchange.com/questions/99741/how-to-compare-the-strength-of-two-pearson-correlations/99747
+- https://hbr.org/2016/02/a-refresher-on-statistical-significance
