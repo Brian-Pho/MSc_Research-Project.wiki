@@ -5,11 +5,11 @@
   * [Approach](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Approach)
   * [Timeline](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Timeline)
 * [Results](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Results)
-  * [WISC Exploration](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)
   * [PLS](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS)
-  * [Hypothesis-Driven](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Hypothesis-Driven)
   * [Mutual Information](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Mutual-Information)
   * [Regularization](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Regularization)
+  * [WISC Exploration](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)
+  * [Hypothesis-Driven](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Hypothesis-Driven)
 * Notes
   * [Programming](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Programming-Notes)
   * [Research](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Research-Notes)
