@@ -26,6 +26,15 @@
 
 ### Bin 2
 
+| WISC Primary Index           	| r^2   	| Pearson r 	| Spearman r 	|
+|------------------------------	|-------	|-----------	|------------	|
+| Intelligence Quotient (FSIQ) 	| -0.05 	| 0.26      	| 0.26       	|
+| Visual Spatial (VSI)         	| -0.04 	| 0.20      	| 0.22       	|
+| Verbal Comprehension (VCI)   	| -0.06 	| 0.27      	| 0.27       	|
+| Fluid Reasoning (FRI)        	| -0.04 	| 0.27      	| 0.26       	|
+| Working Memory (WMI)         	| -0.03 	| 0.27      	| 0.29       	|
+| Processing Speed (PSI)       	| -0.22 	| 0.09      	| 0.12       	|
+
 ### Bin 3
 
 ## PLS + MI
