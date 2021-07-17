@@ -1,13 +1,12 @@
 ## Age
-For the PLS modeling, I first tried to replicate the results from [Rudolph et al. 2017](https://doi.org/10.1016/j.dcn.2017.01.010) and was successful. The replicated results are shown below for 577 subjects (403 train, 174 test) on 4000 iterations (just like the paper). This is a good first step as this confirms that our data is consistent with this paper's data.
 
-![Age Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age/Age%20Train%202.png)
-![Age Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/Age/Age%20Test%202.png)
+For the PLS modeling, I first tried to replicate the results from [Rudolph et al. 2017](https://doi.org/10.1016/j.dcn.2017.01.010) and was successful. The replicated results are shown below for 594 subjects using 10-fold 10-repeated cross-validation. The PLS model used 4 components while the Ridge model used an alpha of 6900. This is a good first step as this confirms that our data is consistent and valid with the paper's data.
 
-```
-Train r^2: 0.7440484591118952
-Test r^2: 0.4392179755307851
-```
+| Model    	| Train r^2 	| Test r^2 	|
+|----------	|----------:	|---------:	|
+| Baseline 	|     0.806 	|    0.427 	|
+| PLS      	|     0.714 	|    0.438 	|
+| Ridge    	|     0.943 	|    0.510 	|
 
 ## IQ
 
