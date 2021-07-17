@@ -36,6 +36,34 @@ LD_PRELOAD='/software/matlab/R2014a/bin/glnxa64/libmwmm_rmidd_mi.so' ./matlab
 
 The error comes from Matlab not having enough memory to load the library. So, this will preload the library to prevent the error.
 
+### [Jupyter Notebook](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/)
+
+```
+# this will execute and show the output from
+# all code cells of the specified notebook
+%run ./two-histograms.ipynb
+```
+
+```
+# Before Running
+%load ./hello_world.py
+```
+
+```
+data = 'this is the string I want to pass to different notebook'
+%store data
+del data # This has deleted the variable
+%store -r data
+print(data)
+```
+
+```
+%pdb
+```
+
+- Convert notebooks to html files using the File > Download as > HTML Menu option.
+- 
+
 ## Data Notes
 
 Input: Functional Connectivity (FC)
