@@ -15,3 +15,4 @@
   * [Research](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Research-Notes)
   * [PLS Notes](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS-Notes)
   * [Preprocessing](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Preprocessing-Description)
+  * [Statistics](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Statistics)
