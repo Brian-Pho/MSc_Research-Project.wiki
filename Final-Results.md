@@ -52,12 +52,12 @@
 
 | WISC Primary Index           	| Num Connections 	| r^2  	| Pearson r 	| Spearman r 	|
 |------------------------------	|-----------------	|------	|-----------	|------------	|
-| Intelligence Quotient (FSIQ) 	| 2000            	| 0.07 	| 0.34      	| 0.34       	|
-| Visual Spatial (VSI)         	| 1000            	| 0.10 	| 0.33      	| 0.36       	|
-| Verbal Comprehension (VCI)   	| 1500            	|      	|           	|            	|
-| Fluid Reasoning (FRI)        	| 2000            	|      	|           	|            	|
-| Working Memory (WMI)         	| 3000            	|      	|           	|            	|
-| Processing Speed (PSI)       	| 3000            	|      	|           	|            	|
+| Intelligence Quotient (FSIQ) 	| 2500            	| 0.09 	| 0.35      	|        	|
+| Visual Spatial (VSI)         	| 4500            	| 0.08 	| 0.33      	|        	|
+| Verbal Comprehension (VCI)   	| 00            	|      	|           	|            	|
+| Fluid Reasoning (FRI)        	| 00            	|      	|           	|            	|
+| Working Memory (WMI)         	| 00            	|      	|           	|            	|
+| Processing Speed (PSI)       	| 00            	|      	|           	|            	|
 
 ### Bin 1
 
