@@ -31,7 +31,7 @@ Prerequisite software packages
 2. Run `conda env create -f [repo_location]/environment.yml` to recreate the Anaconda environment. This may take some time as Anaconda downloads all of the necessary packages.
 3. Run `source activate venv` to activate the environment. You'll know this worked if the command line has `(venv)` to the left of your username now.
 4. Run `python -m ipykernel install --user --name venv --display-name "venv"` to link Jupyter Notebook with the Anaconda environment (see [this](https://ipython.readthedocs.io/en/stable/install/kernel_install.html#kernels-for-different-environments) for more details).
-5. Run `python [repo_location]/src/setup.py install` and `python [repo_location]/src/setup.py develop` to install the custom Python package for this repo (see [this](https://www.pythonlikeyoumeanit.com/Module5_OddsAndEnds/Modules_and_Packages.html) for more details). If this doesn't work or you don't want to do this, you can add the following to the top of each notebook:
+5. Run `python [repo_location]/src/setup.py develop` to install the custom Python package for this repo (see [this](https://www.pythonlikeyoumeanit.com/Module5_OddsAndEnds/Modules_and_Packages.html) for more details). I've been having problems with this so if this doesn't work or you don't want to do this, you can try restarting Anaconda. Another solution is to run the following Python snippet in a Jupyter notebook or the command line (make sure you're in the 'venv' environment):
 
 ```
 import sys
