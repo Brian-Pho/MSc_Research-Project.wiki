@@ -6,10 +6,8 @@
   * [Timeline](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Timeline)
 * [Results](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Results)
   * [PLS](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS)
-  * [Mutual Information](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Mutual-Information)
   * [Regularization](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Regularization)
   * [WISC Exploration](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)
-  * [Hypothesis-Driven](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Hypothesis-Driven)
   * [Final Results](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Final-Results)
 * Notes
   * [Programming](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Programming-Notes)
@@ -17,3 +15,6 @@
   * [PLS Notes](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS-Notes)
   * [Preprocessing](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Preprocessing-Description)
   * [Statistics](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Statistics)
+* Archived
+  * [Mutual Information](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Mutual-Information)
+  * [Hypothesis-Driven](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Hypothesis-Driven)
