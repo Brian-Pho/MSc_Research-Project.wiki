@@ -298,3 +298,112 @@
 | 
 | 
 |}
+
+== Linear Regression ==
+
+{| class="wikitable" style="text-align:right;"
+|- style="font-weight:bold; text-align:center;"
+! style="font-weight:normal; text-align:left;" | 
+! colspan="3" | All Ages
+! colspan="3" | Bin 1
+! colspan="3" | Bin 2
+! colspan="3" | Bin 3
+|- style="font-weight:bold; text-align:center;"
+| style="text-align:left;" | WISC Primary Index
+| r^2
+| Pearson r
+| Explained Variance
+| r^2
+| Pearson r
+| Explained Variance
+| r^2
+| Pearson r
+| Explained Variance
+| r^2
+| Pearson r
+| Explained Variance
+|-
+| style="font-weight:bold; text-align:left;" | Intelligence Quotient (FSIQ)
+| -0.02
+| 0.36
+| 0.00
+| -0.01
+| 0.33
+| 0.06
+| 0.05
+| 0.37
+| 0.09
+| -0.14
+| 0.22
+| -0.06
+|-
+| style="font-weight:bold; text-align:left;" | Visual Spatial (VSI)
+| -0.02
+| 0.35
+| 0.00
+| -0.01
+| 0.33
+| 0.06
+| 0.05
+| 0.37
+| 0.09
+| -0.14
+| 0.22
+| -0.06
+|-
+| style="font-weight:bold; text-align:left;" | Verbal Comprehension (VCI)
+| -0.02
+| 0.34
+| -0.01
+| -0.01
+| 0.33
+| 0.06
+| 0.05
+| 0.37
+| 0.09
+| -0.14
+| 0.22
+| -0.06
+|-
+| style="font-weight:bold; text-align:left;" | Fluid Reasoning (FRI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-weight:bold; text-align:left;" | Working Memory (WMI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-weight:bold; text-align:left;" | Processing Speed (PSI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
