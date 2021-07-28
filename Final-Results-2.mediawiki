@@ -1,0 +1,247 @@
+= Final Results =
+
+== PLS ==
+
+{| class="wikitable"
+|- style="font-weight:bold; text-align:center;"
+! style="font-weight:normal; text-align:left;" | 
+! colspan="3" | All Ages
+! colspan="3" | Bin 1
+! colspan="3" | Bin 2
+! colspan="3" | Bin 3
+|- style="font-weight:bold; text-align:center;"
+| style="text-align:left;" | WISC Primary Index
+| r^2
+| Pearson r
+| Spearman r
+| r^2
+| Pearson r
+| Spearman r
+| r^2
+| Pearson r
+| Spearman r
+| r^2
+| Pearson r
+| Spearman r
+|-
+| style="font-weight:bold; text-align:left;" | Intelligence Quotient (FSIQ)
+| 0.10
+| 0.35
+| 0.36
+| style="vertical-align:middle;" | -0.03
+| style="vertical-align:middle;" | 0.29
+| style="vertical-align:middle;" | 0.28
+| style="vertical-align:middle;" | 0.07
+| style="vertical-align:middle;" | 0.39
+| style="vertical-align:middle;" | 0.42
+| style="vertical-align:middle;" | -0.17
+| style="vertical-align:middle;" | 0.19
+| style="vertical-align:middle;" | 0.19
+|-
+| style="font-weight:bold; text-align:left;" | Visual Spatial (VSI)
+| 0.11
+| 0.35
+| 0.36
+| style="vertical-align:middle;" | -0.13
+| style="vertical-align:middle;" | 0.18
+| style="vertical-align:middle;" | 0.19
+| style="vertical-align:middle;" | 0.02
+| style="vertical-align:middle;" | 0.34
+| style="vertical-align:middle;" | 0.33
+| style="vertical-align:middle;" | -0.21
+| style="vertical-align:middle;" | 0.15
+| style="vertical-align:middle;" | 0.14
+|-
+| style="font-weight:bold; text-align:left;" | Verbal Comprehension (VCI)
+| 0.05
+| 0.33
+| 0.36
+| style="vertical-align:middle;" | -0.10
+| style="vertical-align:middle;" | 0.24
+| style="vertical-align:middle;" | 0.27
+| style="vertical-align:middle;" | -0.03
+| style="vertical-align:middle;" | 0.31
+| style="vertical-align:middle;" | 0.34
+| style="vertical-align:middle;" | -0.13
+| style="vertical-align:middle;" | 0.24
+| style="vertical-align:middle;" | 0.25
+|-
+| style="font-weight:bold; text-align:left;" | Fluid Reasoning (FRI)
+| 0.02
+| 0.26
+| 0.26
+| style="vertical-align:middle;" | -0.17
+| style="vertical-align:middle;" | 0.12
+| style="vertical-align:middle;" | 0.12
+| style="vertical-align:middle;" | -0.02
+| style="vertical-align:middle;" | 0.32
+| style="vertical-align:middle;" | 0.36
+| style="vertical-align:middle;" | -0.29
+| style="vertical-align:middle;" | 0.06
+| style="vertical-align:middle;" | 0.06
+|-
+| style="font-weight:bold; text-align:left;" | Working Memory (WMI)
+| 0.01
+| 0.24
+| 0.25
+| style="vertical-align:middle;" | -0.15
+| style="vertical-align:middle;" | 0.16
+| style="vertical-align:middle;" | 0.13
+| style="vertical-align:middle;" | -0.04
+| style="vertical-align:middle;" | 0.29
+| style="vertical-align:middle;" | 0.29
+| style="vertical-align:middle;" | -0.23
+| style="vertical-align:middle;" | 0.11
+| style="vertical-align:middle;" | 0.11
+|-
+| style="font-weight:bold; text-align:left;" | Processing Speed (PSI)
+| -0.12
+| 0.13
+| 0.12
+| style="vertical-align:middle;" | -0.15
+| style="vertical-align:middle;" | 0.16
+| style="vertical-align:middle;" | 0.13
+| style="vertical-align:middle;" | -0.04
+| style="vertical-align:middle;" | 0.29
+| style="vertical-align:middle;" | 0.29
+| style="vertical-align:middle;" | -0.23
+| style="vertical-align:middle;" | 0.11
+| style="vertical-align:middle;" | 0.11
+|}
+
+== Ridge ==
+
+{| class="wikitable" 
+|- style="font-weight:bold; text-align:center;"
+! style="font-weight:normal; text-align:left;" | 
+! colspan="4" | All Ages
+! colspan="4" | Bin 1
+! colspan="4" | Bin 2
+! colspan="4" | Bin 3
+|- style="font-weight:bold; text-align:center;"
+| style="font-weight:normal; text-align:left;" | WISC Primary Index
+| Alpha
+| r^2
+| Pearson r
+| Spearman r
+| Alpha
+| r^2
+| Pearson r
+| Spearman r
+| Alpha
+| r^2
+| Pearson r
+| Spearman r
+| Alpha
+| r^2
+| Pearson r
+| Spearman r
+|-
+| Intelligence Quotient (FSIQ)
+| style="vertical-align:middle;" | 30000
+| style="vertical-align:middle;" | 0.14
+| style="vertical-align:middle;" | 0.41
+| style="vertical-align:middle;" | 0.42
+| style="vertical-align:middle;" | 10000
+| style="vertical-align:middle;" | 0.04
+| style="vertical-align:middle;" | 0.32
+| style="vertical-align:middle;" | 0.32
+| style="vertical-align:middle;" | 10000
+| style="vertical-align:middle;" | 0.10
+| style="vertical-align:middle;" | 0.39
+| style="vertical-align:middle;" | 0.40
+| style="vertical-align:middle;" | 50000
+| style="vertical-align:middle;" | -0.04
+| style="vertical-align:middle;" | 0.21
+| style="vertical-align:middle;" | 0.21
+|-
+| Visual Spatial (VSI)
+| style="vertical-align:middle;" | 30000
+| style="vertical-align:middle;" | 0.13
+| style="vertical-align:middle;" | 0.39
+| style="vertical-align:middle;" | 0.40
+| style="vertical-align:middle;" | 30000
+| style="vertical-align:middle;" | -0.03
+| style="vertical-align:middle;" | 0.21
+| style="vertical-align:middle;" | 0.22
+| style="vertical-align:middle;" | 20000
+| style="vertical-align:middle;" | 0.08
+| style="vertical-align:middle;" | 0.35
+| style="vertical-align:middle;" | 0.34
+| style="vertical-align:middle;" | 65000
+| style="vertical-align:middle;" | -0.06
+| style="vertical-align:middle;" | 0.16
+| style="vertical-align:middle;" | 0.16
+|-
+| Verbal Comprehension (VCI)
+| style="vertical-align:middle;" | 35000
+| style="vertical-align:middle;" | 0.12
+| style="vertical-align:middle;" | 0.38
+| style="vertical-align:middle;" | 0.41
+| style="vertical-align:middle;" | 25000
+| style="vertical-align:middle;" | -0.02
+| style="vertical-align:middle;" | 0.25
+| style="vertical-align:middle;" | 0.28
+| style="vertical-align:middle;" | 30000
+| style="vertical-align:middle;" | 0.03
+| style="vertical-align:middle;" | 0.30
+| style="vertical-align:middle;" | 0.32
+| style="vertical-align:middle;" | 40000
+| style="vertical-align:middle;" | -0.03
+| style="vertical-align:middle;" | 0.24
+| style="vertical-align:middle;" | 0.26
+|-
+| Fluid Reasoning (FRI)
+| style="vertical-align:middle;" | 40000
+| style="vertical-align:middle;" | 0.08
+| style="vertical-align:middle;" | 0.32
+| style="vertical-align:middle;" | 0.32
+| style="vertical-align:middle;" | 35000
+| style="vertical-align:middle;" | -0.07
+| style="vertical-align:middle;" | 0.11
+| style="vertical-align:middle;" | 0.11
+| style="vertical-align:middle;" | 25000
+| style="vertical-align:middle;" | -0.04
+| style="vertical-align:middle;" | 0.31
+| style="vertical-align:middle;" | 0.33
+| style="vertical-align:middle;" | 175000
+| style="vertical-align:middle;" | -0.08
+| style="vertical-align:middle;" | 0.11
+| style="vertical-align:middle;" | 0.11
+|-
+| Working Memory (WMI)
+| style="vertical-align:middle;" | 65000
+| style="vertical-align:middle;" | 0.05
+| style="vertical-align:middle;" | 0.27
+| style="vertical-align:middle;" | 0.28
+| style="vertical-align:middle;" | 30000
+| style="vertical-align:middle;" | -0.06
+| style="vertical-align:middle;" | 0.15
+| style="vertical-align:middle;" | 0.13
+| style="vertical-align:middle;" | 35000
+| style="vertical-align:middle;" | 0.03
+| style="vertical-align:middle;" | 0.28
+| style="vertical-align:middle;" | 0.29
+| style="vertical-align:middle;" | 180000
+| style="vertical-align:middle;" | -0.04
+| style="vertical-align:middle;" | 0.18
+| style="vertical-align:middle;" | 0.18
+|-
+| Processing Speed (PSI)
+| style="vertical-align:middle;" | 80000
+| style="vertical-align:middle;" | 0.00
+| style="vertical-align:middle;" | 0.15
+| style="vertical-align:middle;" | 0.14
+| style="vertical-align:middle;" | 160000
+| style="vertical-align:middle;" | -0.09
+| style="vertical-align:middle;" | 0.09
+| style="vertical-align:middle;" | 0.08
+| style="vertical-align:middle;" | 20000
+| style="vertical-align:middle;" | -0.02
+| style="vertical-align:middle;" | 0.19
+| style="vertical-align:middle;" | 0.17
+| style="vertical-align:middle;" | 105000
+| style="vertical-align:middle;" | -0.04
+| style="vertical-align:middle;" | 0.16
+| style="vertical-align:middle;" | 0.20
+|}
