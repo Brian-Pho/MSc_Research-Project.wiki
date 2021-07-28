@@ -245,3 +245,56 @@
 | style="vertical-align:middle;" | 0.16
 | style="vertical-align:middle;" | 0.20
 |}
+
+== Dummy Regressor ==
+
+{| class="wikitable" 
+|-
+! 
+! All Ages
+! Bin 1
+! Bin 2
+! Bin 3
+|-
+| WISC Primary Index
+| r^2
+| r^2
+| r^2
+| r^2
+|-
+| Intelligence Quotient (FSIQ)
+| -0.02
+| -0.07
+| -0.05
+| -0.09
+|-
+| Visual Spatial (VSI)
+| -0.02
+| -0.08
+| -0.05
+| -0.09
+|-
+| Verbal Comprehension (VCI)
+| -0.02
+| -0.07
+| -0.06
+| -0.09
+|-
+| Fluid Reasoning (FRI)
+| 
+| 
+| 
+| 
+|-
+| Working Memory (WMI)
+| 
+| 
+| 
+| 
+|-
+| Processing Speed (PSI)
+| 
+| 
+| 
+| 
+|}
