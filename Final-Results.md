@@ -50,14 +50,14 @@
 
 ### All Ages
 
-| WISC Primary Index           	| Num Connections 	| r^2  	| Pearson r 	| Spearman r 	|
-|------------------------------	|-----------------	|------	|-----------	|------------	|
-| Intelligence Quotient (FSIQ) 	| 2500            	| 0.09 	| 0.35      	|        	|
-| Visual Spatial (VSI)         	| 4500            	| 0.08 	| 0.33      	|        	|
-| Verbal Comprehension (VCI)   	| 00            	|      	|           	|            	|
-| Fluid Reasoning (FRI)        	| 00            	|      	|           	|            	|
-| Working Memory (WMI)         	| 00            	|      	|           	|            	|
-| Processing Speed (PSI)       	| 00            	|      	|           	|            	|
+| WISC Primary Index           	| Num Connections 	| r^2   	| Pearson r 	| Spearman r 	|
+|------------------------------	|-----------------	|-------	|-----------	|------------	|
+| Intelligence Quotient (FSIQ) 	| 2500            	| 0.09  	| 0.35      	|            	|
+| Visual Spatial (VSI)         	| 4500            	| 0.08  	| 0.33      	|            	|
+| Verbal Comprehension (VCI)   	| 2000            	| 0.07  	| 0.35      	|            	|
+| Fluid Reasoning (FRI)        	| 4500            	| 0.03  	| 0.26      	|            	|
+| Working Memory (WMI)         	| 4000            	| -0.01 	| 0.24      	|            	|
+| Processing Speed (PSI)       	|                 	|       	|           	|            	|
 
 ### Bin 1
 
