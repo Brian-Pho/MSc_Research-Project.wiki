@@ -21,24 +21,24 @@ Here are the results for using a combination of WISC measures as the target for 
 
 ### All WISC Measures
 
-| WISC Measure             	|    2 	|    3 	|    4 	|    5 	|
-|--------------------------	|-----:	|-----:	|-----:	|-----:	|
-| WISC_FSIQ                	| 0.35 	| 0.38 	| 0.40 	| 0.38 	|
-| WISC_VSI                 	| 0.33 	| 0.36 	| 0.38 	| 0.36 	|
-| WISC_FRI                 	| 0.27 	| 0.30 	| 0.33 	| 0.31 	|
-| WISC_WMI                 	| 0.25 	| 0.27 	| 0.27 	| 0.27 	|
-| WISC_PSI                 	| 0.10 	| 0.13 	| 0.18 	| 0.15 	|
-| WISC_VCI                 	| 0.35 	| 0.37 	| 0.38 	| 0.36 	|
-| WISC_BD_Scaled           	| 0.32 	| 0.34 	| 0.37 	| 0.34 	|
-| WISC_Similarities_Scaled 	| 0.31 	| 0.33 	| 0.34 	| 0.32 	|
-| WISC_MR_Scaled           	| 0.22 	| 0.25 	| 0.28 	| 0.26 	|
-| WISC_DS_Scaled           	| 0.25 	| 0.27 	| 0.27 	| 0.26 	|
-| WISC_Coding_Scaled       	| 0.06 	| 0.08 	| 0.12 	| 0.10 	|
-| WISC_Vocab_Scaled        	| 0.34 	| 0.37 	| 0.38 	| 0.36 	|
-| WISC_FW_Scaled           	| 0.25 	| 0.28 	| 0.31 	| 0.29 	|
-| WISC_VP_Scaled           	| 0.29 	| 0.32 	| 0.34 	| 0.32 	|
-| WISC_PS_Scaled           	| 0.18 	| 0.20 	| 0.21 	| 0.20 	|
-| WISC_SS_Scaled           	| 0.12 	| 0.15 	| 0.20 	| 0.17 	|
+| WISC Measure             	|    2 	|    3 	|    4 	|    5 	|    6 	|
+|--------------------------	|-----:	|-----:	|-----:	|-----:	|-----:	|
+| WISC_FSIQ                	| 0.35 	| 0.38 	| 0.40 	| 0.38 	| 0.38 	|
+| WISC_VSI                 	| 0.33 	| 0.36 	| 0.38 	| 0.36 	| 0.37 	|
+| WISC_FRI                 	| 0.27 	| 0.30 	| 0.33 	| 0.31 	| 0.31 	|
+| WISC_WMI                 	| 0.25 	| 0.27 	| 0.27 	| 0.27 	| 0.26 	|
+| WISC_PSI                 	| 0.10 	| 0.13 	| 0.18 	| 0.15 	| 0.15 	|
+| WISC_VCI                 	| 0.35 	| 0.37 	| 0.38 	| 0.36 	| 0.36 	|
+| WISC_BD_Scaled           	| 0.32 	| 0.34 	| 0.37 	| 0.34 	| 0.35 	|
+| WISC_Similarities_Scaled 	| 0.31 	| 0.33 	| 0.34 	| 0.32 	| 0.32 	|
+| WISC_MR_Scaled           	| 0.22 	| 0.25 	| 0.28 	| 0.26 	| 0.27 	|
+| WISC_DS_Scaled           	| 0.25 	| 0.27 	| 0.27 	| 0.26 	| 0.26 	|
+| WISC_Coding_Scaled       	| 0.06 	| 0.08 	| 0.12 	| 0.10 	| 0.09 	|
+| WISC_Vocab_Scaled        	| 0.34 	| 0.37 	| 0.38 	| 0.36 	| 0.36 	|
+| WISC_FW_Scaled           	| 0.25 	| 0.28 	| 0.31 	| 0.29 	| 0.28 	|
+| WISC_VP_Scaled           	| 0.29 	| 0.32 	| 0.34 	| 0.32 	| 0.32 	|
+| WISC_PS_Scaled           	| 0.18 	| 0.20 	| 0.21 	| 0.20 	| 0.19 	|
+| WISC_SS_Scaled           	| 0.12 	| 0.15 	| 0.20 	| 0.17 	| 0.17 	|
 
 ### WISC Primary Indices
 
