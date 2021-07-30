@@ -21,85 +21,24 @@ Here are the results for using a combination of WISC measures as the target for 
 
 ### All WISC Measures
 
-```
-# Two PLS components
-Target: WISC_FSIQ | r: 0.35
-Target: WISC_VSI | r: 0.33
-Target: WISC_FRI | r: 0.27
-Target: WISC_WMI | r: 0.25
-Target: WISC_PSI | r: 0.10
-Target: WISC_VCI | r: 0.35
-Target: WISC_BD_Scaled | r: 0.32
-Target: WISC_Similarities_Scaled | r: 0.31
-Target: WISC_MR_Scaled | r: 0.22
-Target: WISC_DS_Scaled | r: 0.25
-Target: WISC_Coding_Scaled | r: 0.06
-Target: WISC_Vocab_Scaled | r: 0.34
-Target: WISC_FW_Scaled | r: 0.25
-Target: WISC_VP_Scaled | r: 0.29
-Target: WISC_PS_Scaled | r: 0.18
-Target: WISC_SS_Scaled | r: 0.12
-```
-
-```
-# Three PLS components
-Target: WISC_FSIQ | r: 0.38
-Target: WISC_VSI | r: 0.36
-Target: WISC_FRI | r: 0.30
-Target: WISC_WMI | r: 0.27
-Target: WISC_PSI | r: 0.13
-Target: WISC_VCI | r: 0.37
-Target: WISC_BD_Scaled | r: 0.34
-Target: WISC_Similarities_Scaled | r: 0.33
-Target: WISC_MR_Scaled | r: 0.25
-Target: WISC_DS_Scaled | r: 0.27
-Target: WISC_Coding_Scaled | r: 0.08
-Target: WISC_Vocab_Scaled | r: 0.37
-Target: WISC_FW_Scaled | r: 0.28
-Target: WISC_VP_Scaled | r: 0.32
-Target: WISC_PS_Scaled | r: 0.20
-Target: WISC_SS_Scaled | r: 0.15
-```
-
-```
-# Four PLS components
-Target: WISC_FSIQ | r: 0.40
-Target: WISC_VSI | r: 0.38
-Target: WISC_FRI | r: 0.33
-Target: WISC_WMI | r: 0.27
-Target: WISC_PSI | r: 0.18
-Target: WISC_VCI | r: 0.38
-Target: WISC_BD_Scaled | r: 0.37
-Target: WISC_Similarities_Scaled | r: 0.34
-Target: WISC_MR_Scaled | r: 0.28
-Target: WISC_DS_Scaled | r: 0.27
-Target: WISC_Coding_Scaled | r: 0.12
-Target: WISC_Vocab_Scaled | r: 0.38
-Target: WISC_FW_Scaled | r: 0.31
-Target: WISC_VP_Scaled | r: 0.34
-Target: WISC_PS_Scaled | r: 0.21
-Target: WISC_SS_Scaled | r: 0.20
-```
-
-```
-# Five PLS components
-Target: WISC_FSIQ | r: 0.38
-Target: WISC_VSI | r: 0.36
-Target: WISC_FRI | r: 0.31
-Target: WISC_WMI | r: 0.27
-Target: WISC_PSI | r: 0.15
-Target: WISC_VCI | r: 0.36
-Target: WISC_BD_Scaled | r: 0.34
-Target: WISC_Similarities_Scaled | r: 0.32
-Target: WISC_MR_Scaled | r: 0.26
-Target: WISC_DS_Scaled | r: 0.26
-Target: WISC_Coding_Scaled | r: 0.10
-Target: WISC_Vocab_Scaled | r: 0.36
-Target: WISC_FW_Scaled | r: 0.29
-Target: WISC_VP_Scaled | r: 0.32
-Target: WISC_PS_Scaled | r: 0.20
-Target: WISC_SS_Scaled | r: 0.17
-```
+| WISC Measure             	|    2 	|    3 	|    4 	|    5 	|
+|--------------------------	|-----:	|-----:	|-----:	|-----:	|
+| WISC_FSIQ                	| 0.35 	| 0.38 	| 0.40 	| 0.38 	|
+| WISC_VSI                 	| 0.33 	| 0.36 	| 0.38 	| 0.36 	|
+| WISC_FRI                 	| 0.27 	| 0.30 	| 0.33 	| 0.31 	|
+| WISC_WMI                 	| 0.25 	| 0.27 	| 0.27 	| 0.27 	|
+| WISC_PSI                 	| 0.10 	| 0.13 	| 0.18 	| 0.15 	|
+| WISC_VCI                 	| 0.35 	| 0.37 	| 0.38 	| 0.36 	|
+| WISC_BD_Scaled           	| 0.32 	| 0.34 	| 0.37 	| 0.34 	|
+| WISC_Similarities_Scaled 	| 0.31 	| 0.33 	| 0.34 	| 0.32 	|
+| WISC_MR_Scaled           	| 0.22 	| 0.25 	| 0.28 	| 0.26 	|
+| WISC_DS_Scaled           	| 0.25 	| 0.27 	| 0.27 	| 0.26 	|
+| WISC_Coding_Scaled       	| 0.06 	| 0.08 	| 0.12 	| 0.10 	|
+| WISC_Vocab_Scaled        	| 0.34 	| 0.37 	| 0.38 	| 0.36 	|
+| WISC_FW_Scaled           	| 0.25 	| 0.28 	| 0.31 	| 0.29 	|
+| WISC_VP_Scaled           	| 0.29 	| 0.32 	| 0.34 	| 0.32 	|
+| WISC_PS_Scaled           	| 0.18 	| 0.20 	| 0.21 	| 0.20 	|
+| WISC_SS_Scaled           	| 0.12 	| 0.15 	| 0.20 	| 0.17 	|
 
 ### WISC Primary Indices
 
