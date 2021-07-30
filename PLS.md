@@ -15,48 +15,111 @@ Next, I used the same method to model IQ but the results weren't as good as the 
 ![IQ Train](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/IQ%20Train.png)
 ![IQ Test](https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Supervised/PLS/IQ%20Test.png)
 
-### IQ Subtests
+## Multivariate Y
 
-After IQ, I wanted to check if maybe a subtest of IQ was more related to FC. The first subtest I checked was the "Vocabulary" subtest under "Verbal Comprehension" since it had the highest relationship to age (see [this](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)). And the scaled version of the same measure.
+Here are the results for using a combination of WISC measures as the target for the PLS.
 
-After checking the Vocabulary subtest, I tested all 10 subtests with 100 iterations and these are the results for the testing set:
+### All WISC Measures
 
-| Subtest               	| Scaled (r^2) 	|
-|-----------------------	|---------	|
-| Block Design (BD)     	| -0.0200 	|
-| Similarities          	| -0.0139 	|
-| Matrix Reasoning (MR) 	| -0.0957 	|
-| Digit Span (DS)       	| -0.0545 	|
-| Coding                	| -0.2449 	|
-| Vocab                 	| +0.0013 	|
-| Figure Weights (FW)   	| -0.0917 	|
-| Visual Puzzles (VP)   	| -0.0037 	|
-| Picture Span (PS)     	| -0.1642 	|
-| Symbol Space (SS)     	| -0.1248 	|
-
-Aside from the Vocab subtest, every other subtest had a negative r-squared score. A negative r-squared means that the chosen model (PLS in our case) does worse than a horizontal line (always predicting the mean). However, the r-squared for the training set was always around 70% which suggests that PLS is modeling the relationship, but that it's overfitting heavily (the big difference between the train and test score). So, the next step is to try to reduce the overfitting by applying regression to the PLS. This is difficult and not straight forward because the PLS implementation in scikit-learn is based on the NIPALS algorithm which has no obvious loss function.
-
-## Feature Selection
-
-After trying to implement the regularized version of the PLS, I've decided to go with other methods to prevent overfitting such as reducing the number of components and feature selection before training the PLS. With feature selection based on variance threshold (threshold=0.06 resulting in 34716 -> 911 features) and PLS with 2 components, I get the following scores (1000 iterations).
-
-| Subtest               	| Num Components 	| Scaled (r^2) 	|
-|-----------------------	|----------------	|--------------	|
-| Block Design (BD)     	| 2              	| 0.0171       	|
-| Similarities          	| 2              	| 0.0117       	|
-| Matrix Reasoning (MR) 	| 0              	| NULL         	|
-| Digit Span (DS)       	| 2              	| -0.0351      	|
-| Coding                	| 0              	| NULL         	|
-| Vocab                 	| 3              	| 0.0214       	|
-| Figure Weights (FW)   	| 0              	| NULL         	|
-| Visual Puzzles (VP)   	| 0              	| NULL         	|
-| Picture Span (PS)     	| 0              	| NULL         	|
-| Symbol Space (SS)     	| 0              	| NULL         	|
-
-Not very good compared to the mutual information feature selection method. However, if I run the PLS with all subtests in Y (Shape=(577, 10)), then with 4 components I get
 ```
-Train r^2: 0.3488042412644764
-Test r^2: 0.02632394537736492
+# Two PLS components
+Target: WISC_FSIQ | r: 0.35
+Target: WISC_VSI | r: 0.33
+Target: WISC_FRI | r: 0.27
+Target: WISC_WMI | r: 0.25
+Target: WISC_PSI | r: 0.10
+Target: WISC_VCI | r: 0.35
+Target: WISC_BD_Scaled | r: 0.32
+Target: WISC_Similarities_Scaled | r: 0.31
+Target: WISC_MR_Scaled | r: 0.22
+Target: WISC_DS_Scaled | r: 0.25
+Target: WISC_Coding_Scaled | r: 0.06
+Target: WISC_Vocab_Scaled | r: 0.34
+Target: WISC_FW_Scaled | r: 0.25
+Target: WISC_VP_Scaled | r: 0.29
+Target: WISC_PS_Scaled | r: 0.18
+Target: WISC_SS_Scaled | r: 0.12
+```
+
+```
+# Three PLS components
+Target: WISC_FSIQ | r: 0.38
+Target: WISC_VSI | r: 0.36
+Target: WISC_FRI | r: 0.30
+Target: WISC_WMI | r: 0.27
+Target: WISC_PSI | r: 0.13
+Target: WISC_VCI | r: 0.37
+Target: WISC_BD_Scaled | r: 0.34
+Target: WISC_Similarities_Scaled | r: 0.33
+Target: WISC_MR_Scaled | r: 0.25
+Target: WISC_DS_Scaled | r: 0.27
+Target: WISC_Coding_Scaled | r: 0.08
+Target: WISC_Vocab_Scaled | r: 0.37
+Target: WISC_FW_Scaled | r: 0.28
+Target: WISC_VP_Scaled | r: 0.32
+Target: WISC_PS_Scaled | r: 0.20
+Target: WISC_SS_Scaled | r: 0.15
+```
+
+```
+# Four PLS components
+Target: WISC_FSIQ | r: 0.40
+Target: WISC_VSI | r: 0.38
+Target: WISC_FRI | r: 0.33
+Target: WISC_WMI | r: 0.27
+Target: WISC_PSI | r: 0.18
+Target: WISC_VCI | r: 0.38
+Target: WISC_BD_Scaled | r: 0.37
+Target: WISC_Similarities_Scaled | r: 0.34
+Target: WISC_MR_Scaled | r: 0.28
+Target: WISC_DS_Scaled | r: 0.27
+Target: WISC_Coding_Scaled | r: 0.12
+Target: WISC_Vocab_Scaled | r: 0.38
+Target: WISC_FW_Scaled | r: 0.31
+Target: WISC_VP_Scaled | r: 0.34
+Target: WISC_PS_Scaled | r: 0.21
+Target: WISC_SS_Scaled | r: 0.20
+```
+
+```
+# Five PLS components
+Target: WISC_FSIQ | r: 0.38
+Target: WISC_VSI | r: 0.36
+Target: WISC_FRI | r: 0.31
+Target: WISC_WMI | r: 0.27
+Target: WISC_PSI | r: 0.15
+Target: WISC_VCI | r: 0.36
+Target: WISC_BD_Scaled | r: 0.34
+Target: WISC_Similarities_Scaled | r: 0.32
+Target: WISC_MR_Scaled | r: 0.26
+Target: WISC_DS_Scaled | r: 0.26
+Target: WISC_Coding_Scaled | r: 0.10
+Target: WISC_Vocab_Scaled | r: 0.36
+Target: WISC_FW_Scaled | r: 0.29
+Target: WISC_VP_Scaled | r: 0.32
+Target: WISC_PS_Scaled | r: 0.20
+Target: WISC_SS_Scaled | r: 0.17
+```
+
+### WISC Primary Indices
+
+```
+# With IQ
+Target: WISC_FSIQ | r: 0.35
+Target: WISC_VSI | r: 0.33
+Target: WISC_FRI | r: 0.27
+Target: WISC_WMI | r: 0.25
+Target: WISC_PSI | r: 0.10
+Target: WISC_VCI | r: 0.35
+```
+
+```
+# Without IQ
+Target: WISC_VSI | r: 0.33
+Target: WISC_FRI | r: 0.27
+Target: WISC_WMI | r: 0.25
+Target: WISC_PSI | r: 0.10
+Target: WISC_VCI | r: 0.35
 ```
 
 ## Component Overlap
