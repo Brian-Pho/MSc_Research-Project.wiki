@@ -1,5 +1,7 @@
 ## Advisory Committee Notes
 
+### First Meeting
+
 - How does the MNI space standardization work for children?
 - Is brain-age or chronological-age better? What if a 7 year old brain looks like a 5 year old brain? Use brain age predictor.
 - What do I plan to see as an end result? What do you expect to see given your input?
@@ -14,6 +16,13 @@
 - Give reasons not to use autoencoders.
 - We tested the hypothesis that modules within structural brain networks become more segregated with age, as seen in functional brain networks.
 - Further, we predicted that segregated structural modules would support enhanced executive functioning.
+
+### Second Meeting
+
+- What does PLS collapse to with only one target? Why PLS? Strengths? Why not use all targets?
+- Look into diagnosis for each age bin? Maybe drop rest of diagnosis and only focus on AHDH.
+- Narrow down the dataset because about 50% of the dataset is of ADHD subjects.
+- Check model reliability.
 
 ## Modeling Notes
 
