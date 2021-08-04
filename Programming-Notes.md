@@ -102,3 +102,8 @@ ISC Example: `/imaging/owenlab/klyons/fMRI/CBS_DevCog/BioBankData/Age7Data/BioBa
 - [GitHub Wiki Docs](https://docs.github.com/en/github/building-a-strong-community/about-wikis)
 - [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/)
 - https://scikit-learn.org/stable/common_pitfalls.html
+- https://matplotlib.org/stable/gallery/color/named_colors.html
+- https://matplotlib.org/stable/tutorials/colors/colormaps.html
+- https://seaborn.pydata.org/tutorial/color_palettes.html?highlight=palette
+- https://nilearn.github.io/modules/reference.html
+- https://scikit-learn.org/stable/user_guide.html
