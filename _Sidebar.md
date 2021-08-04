@@ -9,6 +9,7 @@
   * [Regularization](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Regularization)
   * [WISC Exploration](https://github.com/Brian-Pho/MSc_Research-Project/wiki/WISC-Exploration)
   * [Final Results](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Final-Results)
+  * [Final Results 2](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Final-Results-2)
 * Notes
   * [Programming](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Programming-Notes)
   * [Research](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Research-Notes)
