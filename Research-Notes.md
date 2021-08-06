@@ -59,6 +59,25 @@
   - 69696 / 2 - (264 / 2) = 34716 unique connections (excluding self-connections).
 - Power atlas in Nilearn is in MNI space
 
+## Power Atlas Labels
+
+| Color     	| System                         	|
+|-----------	|--------------------------------	|
+| White     	| Uncertain                      	|
+| Cyan      	| Sensory/somatomotor hand       	|
+| Orange    	| Sensory/somatomotor mouth      	|
+| Purple    	| Cingulo-opercular Task Control 	|
+|    Pink   	| Auditory                       	|
+|    Red    	| Default mode                   	|
+|    Gray   	| Memory retrieval?              	|
+|    Teal   	| Ventral attention              	|
+|    Blue   	| Visual                         	|
+|   Yellow  	| Fronto-parietal task control   	|
+|   Black   	| Salience                       	|
+|   Brown   	| Subcortical                    	|
+| Pale blue 	| Cerebellar                     	|
+|   Green   	| Dorsal attention               	|
+
 ## Useful Links
 
 - https://www.wikiwand.com/en/Bonferroni_correction
