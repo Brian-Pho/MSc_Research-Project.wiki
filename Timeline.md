@@ -55,3 +55,20 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - After fixing the leaking testing data, the r^2 goes down to 0.09 for all ages all IQ PLS.
 - Standard scaling with Ridge gives reduced r^2?!? Nevermind, it just needed more regularization strength.
 - Can't use Neurosynth since these aren't exactly fMRI activations. We can use it to determine the anatomical location though.
+
+## August 5, 2021
+
+- How to split dataset (only ADHD, reduce ADHD, keep same)
+- Check feature weight reliability
+- ADHD vs healthy control group (priority) [one paper]
+  - Redo all experiments
+  - Need more healthy controls
+    - Either download it, or find it in my data
+- Equal num of each sample
+- Compare PLS weights for multivariate vs univariate
+- Check PLS multivariate math
+- Get HBN access (so I can download and explore the site myself)
+- Read circular analysis and power atlas papers
+- ADHD co-morbid or not
+- Email Haitao so anything inside wilson and kathleen (CC kathleen and bobby)
+- Figure out where the healthy subjects are going (what's biasing it)
