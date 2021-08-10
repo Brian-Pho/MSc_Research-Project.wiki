@@ -95,6 +95,20 @@ Final Preprocessing Output Folder Example: `Age7/BioBank_Analysis/aamod_firstlev
 
 ISC Example: `/imaging/owenlab/klyons/fMRI/CBS_DevCog/BioBankData/Age7Data/BioBank_Analysis/aamod_moviecorr_summary_00001/NDARCM135DVC`
 
+## Age Group Sankey Diagram
+
+```
+All ages (6-16) [678]
+All ages (6-16) [185] Bin 1 (6-9)
+All ages (6-16) [231] Bin 2 (9-12)
+All ages (6-16) [178] Bin 3 (12-16)
+
+:All ages (6-16) #000000
+:Bin 1 (6-9) #DDDDDD
+:Bin 2 (9-12) #808080
+:Bin 3 (12-16) #333333
+```
+
 ## Useful Links
 
 - https://stackoverflow.com/questions/23075397/python-how-to-edit-an-installed-package
