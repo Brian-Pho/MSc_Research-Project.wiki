@@ -1,14 +1,10 @@
+# Programming Notes
+
 I'm using this file as a scratch pad for random notes that I've been given regarding the project. You can disregard this file.
 
-## Writing Notes
+## Matlab
 
-Generally, the first paragraph should be about what is currently known in the field, the 2nd paragraph (or the end of the first) should be about what is missing. 3rd paragraph is what you propose to do, 4th how you will do it and your last paragraph is a summary and what your proposal will add to the literature (by looping back to what you talked about in the intro). In your case, you spent too much time and gave too many details about ISC. It gave the impression that the proposal is about ISC. When in fact, ISC is one type of neural data you will use in your ML stuff. So I changed the intro (using something I have written in the past) to more generally describe the state of understanding cognition in kids.
-
-## Programming Notes
-
-### Matlab
-
-To start up Matlab 2014, navigate to `/software/matlab/R2014a/bin` and then open a terminal in this folder. Then run `./matlab` to start up Matlab 2014.
+To start up Matlab 2014, navigate to `/software/matlab/R2014a/bin` and then open a terminal in this folder. Run `./matlab` to start Matlab 2014.
 
 ---
 
@@ -62,7 +58,6 @@ print(data)
 ```
 
 - Convert notebooks to html files using the File > Download as > HTML Menu option.
-- 
 
 ## Data Notes
 
