@@ -72,3 +72,10 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - ADHD co-morbid or not
 - Email Haitao so anything inside wilson and kathleen (CC kathleen and bobby)
 - Figure out where the healthy subjects are going (what's biasing it)
+
+## August 13, 2021
+
+- Current status of the dataset
+- Matlab preprocessing error
+- Reimburse for Flux society membership (PEKB)
+- What do you think is the timeline for my masters? Defend around June 2022.
