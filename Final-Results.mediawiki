@@ -5,13 +5,13 @@
 === PLS ===
 
 {| class="wikitable" 
-|- style="font-weight:bold;"
-! style="font-weight:normal;" | 
+|-
+! 
 ! colspan="2" | All Ages
 ! colspan="2" | Bin 1
 ! colspan="2" | Bin 2
 ! colspan="2" | Bin 3
-|- style="font-weight:bold;"
+|-
 | WISC Primary Index
 | r
 | p-value
@@ -23,8 +23,8 @@
 | p-value
 |-
 | Intelligence Quotient (FSIQ)
-| 
-| 
+| 0.36
+| 0.0003
 | 
 | 
 | 
@@ -109,8 +109,8 @@
 |-
 | style="font-weight:bold;" | Intelligence Quotient (FSIQ)
 | 10000
-| 
-| 
+| 0.38
+| 0.0003
 | 
 | 
 | 
