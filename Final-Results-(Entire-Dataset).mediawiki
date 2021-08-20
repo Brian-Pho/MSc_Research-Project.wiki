@@ -1,4 +1,6 @@
-= Final Results =
+= Final Results (Entire Dataset) =
+
+These are the results for the entire dataset (n=595) but since they combine diagnosed with healthy subjects, these results are discarded.
 
 == PLS ==
 
