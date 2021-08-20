@@ -1,8 +1,8 @@
-= Final Results (Entire Dataset) =
+= Final Results =
 
-These are the results for the entire dataset (n=595) but since they combine diagnosed with healthy subjects, these results are discarded.
+== ADHD ==
 
-== PLS ==
+=== PLS ===
 
 {| class="wikitable" 
 |- style="font-weight:bold;"
@@ -83,5 +83,11 @@ These are the results for the entire dataset (n=595) but since they combine diag
 | 
 |}
 
-== Ridge ==
+=== Ridge ===
 
+== Healthy ==
+
+=== PLS ===
+
+
+=== Ridge ===
