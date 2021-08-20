@@ -1,0 +1,87 @@
+= Final Results (Entire Dataset) =
+
+These are the results for the entire dataset (n=595) but since they combine diagnosed with healthy subjects, these results are discarded.
+
+== PLS ==
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! style="font-weight:normal;" | 
+! colspan="2" | All Ages
+! colspan="2" | Bin 1
+! colspan="2" | Bin 2
+! colspan="2" | Bin 3
+|- style="font-weight:bold;"
+| WISC Primary Index
+| r
+| p-value
+| r
+| p-value
+| r
+| p-value
+| r
+| p-value
+|-
+| Intelligence Quotient (FSIQ)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Visual Spatial (VSI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Verbal Comprehension (VCI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Fluid Reasoning (FRI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Working Memory (WMI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Processing Speed (PSI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Ridge ==
+
