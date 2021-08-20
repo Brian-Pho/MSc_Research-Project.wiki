@@ -79,3 +79,19 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Matlab preprocessing error
 - Reimburse for Flux society membership (PEKB)
 - What do you think is the timeline for my masters? Defend around June 2022.
+
+## August 19, 2021
+
+- Discuss dataset (num adhd vs controls, adhd co-morbid)
+- Discuss whether to include development or not
+- Downloaded and preprocessing healthy subjects (running into issues)
+- Flux society abstract acceptance
+- Advisory committee report
+- Get subjects with only adhd vs ahdh co-morbid
+- We're doing everything (all diagnosis, all age bins, all models)
+- In the next week, do as much analysis for the poster (Aug 26 done analysis for poster)
+  - Do analysis on 300 adhd and 50 healthy controls
+  - Only do age binning for adhd, but run all ages for both groups
+- Try ICC on both models for all age bins
+- Meet next Thursday to discuss analysis
+- Inkscape/Illustrator/Powerpoint for the poster
