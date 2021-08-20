@@ -85,6 +85,113 @@
 
 === Ridge ===
 
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! style="font-weight:normal;" | 
+! colspan="3" | All Ages
+! colspan="3" | Bin 1
+! colspan="3" | Bin 2
+! colspan="3" | Bin 3
+|- style="font-weight:bold;"
+| WISC Primary Index
+| Alpha
+| r
+| p-value
+| Alpha
+| r
+| p-value
+| Alpha
+| r
+| p-value
+| Alpha
+| r
+| p-value
+|-
+| style="font-weight:bold;" | Intelligence Quotient (FSIQ)
+| 10000
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-weight:bold;" | Visual Spatial (VSI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-weight:bold;" | Verbal Comprehension (VCI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-weight:bold;" | Fluid Reasoning (FRI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-weight:bold;" | Working Memory (WMI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-weight:bold;" | Processing Speed (PSI)
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
 == Healthy ==
 
 === PLS ===
