@@ -25,16 +25,16 @@
 | Intelligence Quotient (FSIQ)
 | 0.36
 | 0.0003
-| 
-| 
+| 0.15
+| 0.1353
 | 
 | 
 | 
 | 
 |-
 | Visual Spatial (VSI)
-| 
-| 
+| 0.34
+| 0.0003
 | 
 | 
 | 
@@ -43,8 +43,8 @@
 | 
 |-
 | Verbal Comprehension (VCI)
-| 
-| 
+| 0.36
+| 0.0003
 | 
 | 
 | 
@@ -53,8 +53,8 @@
 | 
 |-
 | Fluid Reasoning (FRI)
-| 
-| 
+| 0.28
+| 0.0003
 | 
 | 
 | 
@@ -63,8 +63,8 @@
 | 
 |-
 | Working Memory (WMI)
-| 
-| 
+| 0.15
+| 0.0100
 | 
 | 
 | 
@@ -73,8 +73,8 @@
 | 
 |-
 | Processing Speed (PSI)
-| 
-| 
+| 0.11
+| 0.0643
 | 
 | 
 | 
@@ -122,9 +122,9 @@
 | 
 |-
 | style="font-weight:bold;" | Visual Spatial (VSI)
-| 
-| 
-| 
+| 35000
+| 0.32
+| 0.0003
 | 
 | 
 | 
@@ -136,9 +136,9 @@
 | 
 |-
 | style="font-weight:bold;" | Verbal Comprehension (VCI)
-| 
-| 
-| 
+| 10000
+| 0.40
+| 0.0003
 | 
 | 
 | 
@@ -150,9 +150,9 @@
 | 
 |-
 | style="font-weight:bold;" | Fluid Reasoning (FRI)
-| 
-| 
-| 
+| 10000
+| 0.30
+| 0.0003
 | 
 | 
 | 
@@ -164,9 +164,9 @@
 | 
 |-
 | style="font-weight:bold;" | Working Memory (WMI)
-| 
-| 
-| 
+| 20000
+| 0.19
+| 0.0020
 | 
 | 
 | 
@@ -178,9 +178,9 @@
 | 
 |-
 | style="font-weight:bold;" | Processing Speed (PSI)
-| 
-| 
-| 
+| 60000
+| 0.10
+| 0.0720
 | 
 | 
 | 
