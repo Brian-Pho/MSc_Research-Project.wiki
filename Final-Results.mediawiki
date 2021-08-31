@@ -196,7 +196,84 @@
 
 === PLS ===
 
-
+{| class="wikitable" 
+|-
+! 
+! colspan="2" | All Ages
+! colspan="2" | Bin 1
+! colspan="2" | Bin 2
+! colspan="2" | Bin 3
+|-
+| WISC Primary Index
+| r
+| p-value
+| r
+| p-value
+| r
+| p-value
+| r
+| p-value
+|-
+| Intelligence Quotient (FSIQ)
+| 0.12
+| 0.2469
+| 0.03
+| 0.4752
+| 0.07
+| 0.3995
+| -0.02
+| 0.5332
+|-
+| Visual Spatial (VSI)
+| 0.27
+| 0.0566
+| 0.74
+| 0.0097
+| 0.24
+| 0.1923
+| 0.11
+| 0.4059
+|-
+| Verbal Comprehension (VCI)
+| 0.18
+| 0.1486
+| -0.42
+| 0.8774
+| -0.37
+| 0.9144
+| 0.06
+| 0.4369
+|-
+| Fluid Reasoning (FRI)
+| 0.09
+| 0.3059
+| -0.16
+| 0.6644
+| 0.30
+| 0.1380
+| 0.32
+| 0.2286
+|-
+| Working Memory (WMI)
+| -0.36
+| 0.9827
+| 0.15
+| 0.3509
+| -0.12
+| 0.6744
+| 0.02
+| 0.4672
+|-
+| Processing Speed (PSI)
+| 0.11
+| 0.2649
+| -0.40
+| 0.8600
+| 0.40
+| 0.0663
+| -0.50
+| 0.9000
+|}
 
 === Ridge ===
 
