@@ -95,3 +95,11 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Try ICC on both models for all age bins
 - Meet next Thursday to discuss analysis
 - Inkscape/Illustrator/Powerpoint for the poster
+
+## September 3, 2021
+
+- Submitted Advisory Committee report
+- ADHD non-comorbid results done
+- Applied to neuroscience travel awards
+- Poster draft
+- Test multivariate PLS vs uni to save time
