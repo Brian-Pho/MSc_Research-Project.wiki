@@ -22,6 +22,9 @@ Papers
 - https://www.wikiwand.com/en/Partial_least_squares_regression#/PLS1
 - PLS1 deflates matrix X but deflation of vector y isn't performed (not necessary, deflation yields the same results as not deflating).
 - The user-supplied variable is the number of latent factors/components in the regression. If it equals the rank of the matrix X, the algorithm will yield the least squares regression estimates.
+- The regularization reduces the influence of correlated variables on the model because the weight is shared between the two predictive variables, so neither alone would have strong weights. 
+- On the other hand, the weights obtained with regularization are more stable.
+
 
 ## R-Squared
 
