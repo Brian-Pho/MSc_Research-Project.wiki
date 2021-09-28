@@ -101,3 +101,15 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Applied to neuroscience travel awards
 - Poster draft
 - Test multivariate PLS vs uni to save time
+
+## September 24, 2021
+
+- Updates on poster
+- Updates on preprocessing (4th last step)
+- Updates on ICC (issues with ICC for high number of repeats (> 50))
+- Go over univariate vs multivariate PLS notes (I believe univariate PLS reduces down to PCR)
+- Go over Cui et al. paper (one I read last night)
+- Go over master data pipeline
+  - Repeat modeling for PLS and Ridge
+  - Only save model weights for significant values (can't do it with perm testing func)
+- Plans for future work?
