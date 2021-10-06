@@ -1,6 +1,6 @@
 = Final Results =
 
-== ADHD (Comorbid + Non-comorbid) ==
+== ADHD (Comorbid + Non-comorbid, n=390) ==
 
 === PLS ===
 
@@ -192,7 +192,7 @@
 | 0.3239
 |}
 
-== ADHD (Non-comorbid) ==
+== ADHD (Non-comorbid, n=65) ==
 
 === PLS ===
 
@@ -384,7 +384,7 @@
 | 0.7761
 |}
 
-== Healthy ==
+== Healthy (n=51) ==
 
 === PLS ===
 
