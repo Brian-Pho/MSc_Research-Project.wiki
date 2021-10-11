@@ -390,7 +390,7 @@
 
 {| class="wikitable" 
 |-
-! style="background-color:#000000; color:#333333;" | 
+! 
 ! colspan="2" | All Ages
 |-
 | WISC Primary Index
@@ -398,8 +398,8 @@
 | p-value
 |-
 | Intelligence Quotient (FSIQ)
-| 0.06
-| 0.3179
+| 0.08
+| 0.2532
 |-
 | Visual Spatial (VSI)
 | 0.14
