@@ -104,12 +104,25 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 
 ## September 24, 2021
 
-- Updates on poster
+- Updates on flux poster
 - Updates on preprocessing (4th last step)
 - Updates on ICC (issues with ICC for high number of repeats (> 50))
 - Go over univariate vs multivariate PLS notes (I believe univariate PLS reduces down to PCR)
-- Go over Cui et al. paper (one I read last night)
 - Go over master data pipeline
   - Repeat modeling for PLS and Ridge
   - Only save model weights for significant values (can't do it with perm testing func)
-- Plans for future work?
+
+## October, 2021
+
+- Don't use random state, may need to rerun all results depending on if repeat k-fold isn't random across repeats
+- Check if repeated-k-fold cross-validation is randomized across fold and repeats
+  - It is randomized across folds and repeats, but isn't across runs
+- Check how the repeated-k-fold random state affects the ICC
+  - Random state doesn't affect ICC, same results as before
+  - Find explanation for high ICC in ICCk cases
+- Do both out-sample and in-sample ICC
+- No longer doing
+  - Comparing PLS and Ridge
+  - No healthy age bins
+  - No cosine similarity
+- Check that the permutation test is two-tailed (not only for positive correlations)
