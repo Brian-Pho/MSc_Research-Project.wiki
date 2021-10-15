@@ -1,8 +1,10 @@
-= Final Results (Entire Dataset) =
+= All Samples Results =
 
 These are the results for the entire dataset (n=595) but since they combine diagnosed with healthy subjects, these results are discarded.
 
-== PLS ==
+== Entire Dataset (n=595) ==
+
+=== PLS ===
 
 {| class="wikitable"
 |- style="font-weight:bold; text-align:center;"
@@ -111,7 +113,7 @@ These are the results for the entire dataset (n=595) but since they combine diag
 | style="vertical-align:middle;" | 0.11
 |}
 
-== Ridge ==
+=== Ridge ===
 
 {| class="wikitable" 
 |- style="font-weight:bold; text-align:center;"
@@ -248,7 +250,7 @@ These are the results for the entire dataset (n=595) but since they combine diag
 | style="vertical-align:middle;" | 0.20
 |}
 
-== Dummy Regressor ==
+=== Dummy Regressor ===
 
 {| class="wikitable" 
 |-
@@ -301,7 +303,7 @@ These are the results for the entire dataset (n=595) but since they combine diag
 | 
 |}
 
-== Linear Regression ==
+=== Linear Regression ===
 
 {| class="wikitable" style="text-align:right;"
 |- style="font-weight:bold; text-align:center;"
@@ -410,11 +412,13 @@ These are the results for the entire dataset (n=595) but since they combine diag
 | 
 |}
 
-= Other Results (Subsamples) =
+= Subsample Results =
 
-These are the results for the subsamples of the dataset.
+These are the results for subsamples of the dataset.
 
-== PLS (ADHD) ==
+== ADHD (Comorbid + Non-comorbid, n=varies) ==
+
+=== PLS ===
 
 {| class="wikitable" 
 |-
@@ -485,7 +489,7 @@ These are the results for the subsamples of the dataset.
 | 
 |}
 
-== Ridge (ADHD) ==
+=== Ridge ===
 
 {| class="wikitable" 
 |-
