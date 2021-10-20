@@ -272,3 +272,61 @@
 | -0.04
 | 0.6268
 |}
+
+= ICC =
+
+== Within Models ==
+
+=== PLS ===
+
+=== Ridge ===
+
+== Between Models ==
+
+{| class="wikitable" 
+|-
+! 
+! colspan="4" style="text-align:center;" | ICC
+|- style="text-align:center;"
+| style="text-align:left;" | WISC Primary Index
+| All Ages
+| Bin 1
+| Bin 2
+| Bin 3
+|-
+| Intelligence Quotient (FSIQ)
+| 0.954
+| 
+| 
+| 
+|-
+| Visual Spatial (VSI)
+| 0.821
+| 
+| 
+| 
+|-
+| Verbal Comprehension (VCI)
+| 0.952
+| 
+| 
+| 
+|-
+| Fluid Reasoning (FRI)
+| 0.952
+| 
+| 
+| 
+|-
+| Working Memory (WMI)
+| 0.952
+| 
+| 
+| 
+|-
+| Processing Speed (PSI)
+| 0.821
+| 
+| 
+| 
+|}
