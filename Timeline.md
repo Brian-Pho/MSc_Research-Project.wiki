@@ -126,3 +126,16 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - No healthy age bins
   - No cosine similarity
 - Check that the permutation test is two-tailed (not only for positive correlations)
+- CSCN Lightning talk submission
+- Results
+  - Subsampling
+  - FDR
+  - Data distribution
+  - ICC
+- Possible explanations for why we can do better for ADHD > Healthy
+  - When you have a neurodevelopmental disorder, it constrains the space that cognition develops
+  - Cognition is more fluid in non-adhd individuals
+- Do cross population applied to weights
+- Poster/lightning is uncorrected, but correcting for multiple comparison
+- ICC between ridge and multivariate pls in healthy controls
+- Exhaust all computational reasons before thinking about brain
