@@ -139,3 +139,13 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Poster/lightning is uncorrected, but correcting for multiple comparison
 - ICC between ridge and multivariate pls in healthy controls
 - Exhaust all computational reasons before thinking about brain
+
+## November, 2021
+
+- Present in both Bobby's and Yalda's lab meetings
+- Consider using classifier or clustering to separate ADHD and healthy populations
+- Complete out-of-sample ICC
+- Cross-prediction by exchanging weights between different populations and models
+- Check standard scaler normalization
+  - Not an error as we're not scaling IQ but the FC values, so we expect an intercept
+- Continue investigating getting more healthy subjects
