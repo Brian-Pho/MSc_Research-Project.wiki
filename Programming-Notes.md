@@ -117,3 +117,4 @@ All ages (6-16) [178] Bin 3 (12-16)
 - https://seaborn.pydata.org/tutorial/color_palettes.html?highlight=palette
 - https://nilearn.github.io/modules/reference.html
 - https://scikit-learn.org/stable/user_guide.html
+- [SPM: Setting the Origin and Normalization (Feat. Chad)](https://andysbrainblog.blogspot.com/2012/11/spm-setting-origin-and-normalization.html)
