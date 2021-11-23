@@ -145,7 +145,23 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Present in both Bobby's and Yalda's lab meetings
 - Consider using classifier or clustering to separate ADHD and healthy populations
 - Complete out-of-sample ICC
-- Cross-prediction by exchanging weights between different populations and models
 - Check standard scaler normalization
   - Not an error as we're not scaling IQ but the FC values, so we expect an intercept
-- Continue investigating getting more healthy subjects
+- Healthy subjects
+  - Continue investigating getting more healthy subjects
+  - Check where 6 missing healthy subjects went
+  - Ignore or delete the last two bold nii to generate FC
+  - Try resetting the origin
+- Cross prediction
+  - Exchanging weights between different populations, models, and age bins
+  - Only keep what's need for testing (model weights)
+  - Rerun the cross-prediction (FSIQ) for ten different adhd group splits
+- Ideas explaining cross-prediction results
+  - The healthy group is noiser/more variable so training on it lets it generalize and prevents overfitting.
+    - Healthy model = more flexible, this structure is present in adhd g1 and g2, we pull out a main component of clinical brains
+    - ADHD model = captures some structure, this is present in adhd and healthy
+    - Shows the shared information between two groups
+  - ICC: there is some similarity between the groups and that is what allows it to predict between the groups
+    - Validation and replication of Zalesky paper
+    - We're reaching the limit of what linear models can do
+  - We find important differences between age groups, populations, wisc measures, and models
