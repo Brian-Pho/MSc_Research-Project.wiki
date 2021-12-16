@@ -86,13 +86,13 @@
 === Ridge ===
 
 {| class="wikitable" 
-|- style="font-weight:bold;"
-! style="font-weight:normal;" | 
+|-
+! 
 ! colspan="3" | All Ages
 ! colspan="3" | Bin 1
 ! colspan="3" | Bin 2
 ! colspan="3" | Bin 3
-|- style="font-weight:bold;"
+|-
 | WISC Primary Index
 | Alpha
 | r
@@ -106,90 +106,90 @@
 | Alpha
 | r
 | p-value
-|-
-| style="font-weight:bold;" | Intelligence Quotient (FSIQ)
-| 10000
-| 0.38
+|- style="font-weight:bold;"
+| style="font-weight:normal;" | Intelligence Quotient (FSIQ)
+| 15000
+| 0.3853
 | 0.0003
 | 5000
-| 0.15
-| 0.1346
+| 0.2429
+| 0.0207
 | 5000
-| 0.37
-| 0.0003
-| 5000
-| 0.07
-| 0.3022
-|-
-| style="font-weight:bold;" | Visual Spatial (VSI)
-| 35000
-| 0.32
-| 0.0003
-| 120000
-| 0.25
-| 0.0200
-| 20000
-| 0.20
-| 0.0450
-| 5000
-| 0.18
-| 0.0786
-|-
-| style="font-weight:bold;" | Verbal Comprehension (VCI)
-| 10000
-| 0.40
-| 0.0003
-| 5000
-| 0.19
-| 0.0743
-| 10000
-| 0.37
+| 0.3871
 | 0.0007
-| 5000
-| 0.07
-| 0.2936
-|-
-| style="font-weight:bold;" | Fluid Reasoning (FRI)
-| 10000
-| 0.30
+| style="font-weight:normal;" | 5000
+| style="font-weight:normal;" | 0.0877
+| style="font-weight:normal;" | 0.2446
+|- style="font-weight:bold;"
+| style="font-weight:normal;" | Visual Spatial (VSI)
+| 35000
+| 0.3305
 | 0.0003
 | 5000
-| -0.01
-| 0.5448
-| 5000
-| 0.33
-| 0.0003
-| 5000
-| 0.01
-| 0.4555
+| 0.2599
+| 0.0117
+| 40000
+| 0.2529
+| 0.0050
+| style="font-weight:normal;" | 15000
+| style="font-weight:normal;" | 0.1223
+| style="font-weight:normal;" | 0.1646
 |-
-| style="font-weight:bold;" | Working Memory (WMI)
-| 20000
-| 0.19
-| 0.0020
+| Verbal Comprehension (VCI)
+| style="font-weight:bold;" | 10000
+| style="font-weight:bold;" | 0.3996
+| style="font-weight:bold;" | 0.0003
 | 5000
-| -0.04
-| 0.6485
+| 0.1903
+| 0.0510
+| style="font-weight:bold;" | 10000
+| style="font-weight:bold;" | 0.3979
+| style="font-weight:bold;" | 0.0007
 | 5000
-| 0.27
-| 0.0047
-| 5000
-| 0.27
-| 0.0047
+| 0.0935
+| 0.2346
 |-
-| style="font-weight:bold;" | Processing Speed (PSI)
-| 60000
-| 0.10
-| 0.0720
+| Fluid Reasoning (FRI)
+| style="font-weight:bold;" | 20000
+| style="font-weight:bold;" | 0.2975
+| style="font-weight:bold;" | 0.0003
 | 5000
-| -0.11
-| 0.8167
+| 0.0403
+| 0.3575
+| style="font-weight:bold;" | 10000
+| style="font-weight:bold;" | 0.3230
+| style="font-weight:bold;" | 0.0007
+| 15000
+| 0.0306
+| 0.4125
+|-
+| Working Memory (WMI)
+| style="font-weight:bold;" | 5000
+| style="font-weight:bold;" | 0.2113
+| style="font-weight:bold;" | 0.0010
 | 5000
-| 0.05
-| 0.3152
+| 0.0498
+| 0.3389
+| style="font-weight:bold;" | 5000
+| style="font-weight:bold;" | 0.3166
+| style="font-weight:bold;" | 0.0013
+| 70000
+| 0.1507
+| 0.1180
+|-
+| Processing Speed (PSI)
+| 35000
+| 0.0616
+| 0.1836
+| 70000
+| -0.0677
+| 0.7131
 | 5000
-| 0.07
-| 0.3239
+| 0.1002
+| 0.1653
+| 5000
+| 0.0885
+| 0.2426
 |}
 
 == Healthy (n=101) ==
