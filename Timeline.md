@@ -165,3 +165,18 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
     - Validation and replication of Zalesky paper
     - We're reaching the limit of what linear models can do
   - We find important differences between age groups, populations, wisc measures, and models
+
+## December, 2021
+
+- Start paper draft
+  - Drafted "methods" section
+- Cross-prediction
+  - Average p-values from regression function for all cross folds (doesn't work because p-value isn't comparable to other p-values)
+  - Report three scores: MSE, Pearson r, and p-value
+  - Instead of averaging for all cross folds, do permutation test like the within-diagnosis-group analysis (3000 permutations)
+  - Only run for significant WISC measures (5 measures)
+  - Match testing set size of the cross-groups to match variance seen with the within-group
+- Don't interpret non-significant p-values
+- Filtering for subjects 80 < IQ < 140 changes the final results so not using this range
+- Repeated modeling for final dataset (filtered for > 70 IQ, loses 10 ADHD subjects and 0 healthy subjects)
+- Only do PLS vs Ridge for ADHD and Healthy, then stick with Ridge for the rest of the modeling (cross-prediction, visualization)
