@@ -192,7 +192,7 @@
 | 0.2426
 |}
 
-* = significant
+'*' = significant
 
 == Healthy (n=106) ==
 
