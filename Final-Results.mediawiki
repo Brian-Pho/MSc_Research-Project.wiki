@@ -358,4 +358,4 @@
 | 0.977
 |}
 
-All ICC results have p-value < 0.00001 except for the insignificant cells in the previous Pearson r table. 
+All ICC results have p-value < 0.00001.
