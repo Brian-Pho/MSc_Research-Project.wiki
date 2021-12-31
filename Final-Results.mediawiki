@@ -274,6 +274,7 @@
 | -0.0253
 | 0.6114
 |}
+
 = ICC =
 
 == Between Models ==
@@ -292,40 +293,40 @@
 | Bin 3
 |-
 | Intelligence Quotient (FSIQ)
-| 
-| 
-| 
-| 
+| 0.955
+| 0.981
+| 0.967
+| 0.976
 |-
 | Visual Spatial (VSI)
-| 
-| 
-| 
-| 
+| 0.783
+| 0.900
+| 0.577
+| 0.872
 |-
 | Verbal Comprehension (VCI)
-| 
-| 
-| 
-| 
+| 0.932
+| 0.981
+| 0.961
+| 0.977
 |-
 | Fluid Reasoning (FRI)
-| 
-| 
-| 
-| 
+| 0.901
+| 0.980
+| 0.955
+| 0.930
 |-
 | Working Memory (WMI)
-| 
-| 
-| 
-| 
+| 0.895
+| 0.980
+| 0.969
+| 0.436
 |-
 | Processing Speed (PSI)
-| 
-| 
-| 
-| 
+| 0.746
+| 0.419
+| 0.971
+| 0.978
 |}
 
 === Healthy ===
@@ -339,20 +340,22 @@
 | All Ages
 |-
 | Intelligence Quotient (FSIQ)
-| 
+| 0.978
 |-
 | Visual Spatial (VSI)
-| 
+| 0.978
 |-
 | Verbal Comprehension (VCI)
-| 
+| 0.941
 |-
 | Fluid Reasoning (FRI)
-| 
+| 0.976
 |-
 | Working Memory (WMI)
-| 
+| 0.872
 |-
 | Processing Speed (PSI)
-| 
+| 0.977
 |}
+
+All ICC results have p-value < 0.00001 except for the insignificant cells in the previous Pearson r table. 
