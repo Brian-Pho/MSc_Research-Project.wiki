@@ -180,3 +180,22 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Filtering for subjects 80 < IQ < 140 changes the final results so not using this range
 - Repeated modeling for final dataset (filtered for > 70 IQ, loses 10 ADHD subjects and 0 healthy subjects)
 - Only do PLS vs Ridge for ADHD and Healthy, then stick with Ridge for the rest of the modeling (cross-prediction, visualization)
+
+## January, 2022
+
+- Work out cross-prediction methodology with Bobby
+  - Presplit all bins using 10-repeat-10-fold cross validation
+  - Get the true r-score for within-bin after training on in-group bin, get the true r-score for between-bin by testing the model on test sets for out-group bins
+  - Shuffle/permute the targets for all bins, train on the in-group bin training set, test on the in-group bin testing set and the two out-group testing sets
+  - Compare the true r-score to the permutated r-scores within each bin to get the p-value for each r-value
+- Cross-prediction method notes
+  - Maintains near-equal testing set size for all bins
+  - Achieves same p-values as the built-in scikit-learn permutation_test_score function
+  - Returns three r-values and three p-values respectively
+  - Only shuffles within-bin, no data is ever mixed between bins
+- Do lit review on these key words: kids, healthy, linear model, cognitions, movie-watching fmri, intelligence
+- Schedule advisory committee meeting
+- Get statistics for the dataset (lowest, highest, mean, std)
+- Experiment with visualizing permutation results
+- Experiment with number of permutations to run (Between 100, 500, and 3000, decided on 500)
+- We've been talking about the age axis, but ignoring the wisc axis
