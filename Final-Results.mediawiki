@@ -1,8 +1,10 @@
 = Final Results =
 
-== ADHD (Comorbid + Non-comorbid, n=380) ==
+== Within-Prediction ==
 
-=== PLS ===
+=== ADHD (Comorbid + Non-comorbid, n=380) ===
+
+==== PLS ====
 
 {| class="wikitable" 
 |-
@@ -83,7 +85,7 @@
 | 0.2393
 |}
 
-=== Ridge ===
+==== Ridge ====
 
 {| class="wikitable" 
 |-
@@ -194,9 +196,9 @@
 
 '*' = significant
 
-== Healthy (n=106) ==
+=== Healthy (n=106) ===
 
-=== PLS ===
+==== PLS ====
 
 {| class="wikitable" 
 |-
@@ -275,11 +277,11 @@
 | 0.6114
 |}
 
-= ICC =
+== ICC ==
 
-== Between Models ==
+=== Between Models ===
 
-=== ADHD ===
+==== ADHD ====
 
 {| class="wikitable" 
 |-
@@ -329,7 +331,7 @@
 | 0.978
 |}
 
-=== Healthy ===
+==== Healthy ====
 
 {| class="wikitable" 
 |-
