@@ -191,3 +191,4 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Experiment with number of permutations to run (Between 100, 500, and 3000, decided on 500)
 - We've been talking about the age axis, but ignoring the wisc axis
 - Visualize cross-prediction results using heatmaps
+- Submit two abstracts to NRD and WRF
