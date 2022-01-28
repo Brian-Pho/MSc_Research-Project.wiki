@@ -39,7 +39,7 @@ It's similar to the results for all ages with visual spatial and verbal comprehe
 Finally, the last result is from doing a hyperparameter search using the Ridge model on each age bin. Results are here: https://github.com/Brian-Pho/MSc_Research-Project/wiki/Regularization#ridge
 It's somewhat consistent with the PLS model in that all ages and bin 2 both have results close to the PLS, and that bins 1 and 3 do poorly. But bin 2 doesn't do as good as the PLS and the scores are negative for bin 1 and 3 for Ridge, which are positive for PLS. Next step is to check the coefficients against each age bin and against the PLS. Also, a hyperparameter search using Lasso doesn't do well at all, with a score of 4%.
 
-## June 30, 2021 Meeting Agenda
+## June 2021
 
 - Lin regression between FC variance and IQ
 - Checked sex distribution
@@ -50,13 +50,13 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Which journal for submission?
 - Timeline for summer
 
-## July 15, 2021 Notes
+## July 2021
 
 - After fixing the leaking testing data, the r^2 goes down to 0.09 for all ages all IQ PLS.
 - Standard scaling with Ridge gives reduced r^2?!? Nevermind, it just needed more regularization strength.
 - Can't use Neurosynth since these aren't exactly fMRI activations. We can use it to determine the anatomical location though.
 
-## August 5, 2021
+## August 2021
 
 - How to split dataset (only ADHD, reduce ADHD, keep same)
 - Check feature weight reliability
@@ -71,15 +71,9 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Read circular analysis and power atlas papers
 - ADHD co-morbid or not
 - Figure out where the healthy subjects are going (what's biasing it)
-
-## August 13, 2021
-
 - Current status of the dataset
 - Matlab preprocessing error
 - What do you think is the timeline for my masters? Defend around June 2022.
-
-## August 19, 2021
-
 - Discuss dataset (num adhd vs controls, adhd co-morbid)
 - Discuss whether to include development or not
 - Downloaded and preprocessing healthy subjects (running into issues)
@@ -94,16 +88,13 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Meet next Thursday to discuss analysis
 - Inkscape/Illustrator/Powerpoint for the poster
 
-## September 3, 2021
+## September 2021
 
 - Submitted Advisory Committee report
 - ADHD non-comorbid results done
 - Applied to neuroscience travel awards
 - Poster draft
 - Test multivariate PLS vs uni to save time
-
-## September 24, 2021
-
 - Updates on flux poster
 - Updates on preprocessing (4th last step)
 - Updates on ICC (issues with ICC for high number of repeats (> 50))
@@ -112,7 +103,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Repeat modeling for PLS and Ridge
   - Only save model weights for significant values (can't do it with perm testing func)
 
-## October, 2021
+## October 2021
 
 - Don't use random state, may need to rerun all results depending on if repeat k-fold isn't random across repeats
 - Check if repeated-k-fold cross-validation is randomized across fold and repeats
@@ -140,7 +131,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - ICC between ridge and multivariate pls in healthy controls
 - Exhaust all computational reasons before thinking about brain
 
-## November, 2021
+## November 2021
 
 - Present in both Bobby's and Yalda's lab meetings
 - Consider using classifier or clustering to separate ADHD and healthy populations
@@ -166,7 +157,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
     - We're reaching the limit of what linear models can do
   - We find important differences between age groups, populations, wisc measures, and models
 
-## December, 2021
+## December 2021
 
 - Start paper draft
   - Drafted "methods" section
@@ -181,7 +172,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Repeated modeling for final dataset (filtered for > 70 IQ, loses 10 ADHD subjects and 0 healthy subjects)
 - Only do PLS vs Ridge for ADHD and Healthy, then stick with Ridge for the rest of the modeling (cross-prediction, visualization)
 
-## January, 2022
+## January 2022
 
 - Work out cross-prediction methodology with Bobby
   - Presplit all bins using 10-repeat-10-fold cross validation
@@ -199,3 +190,4 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Experiment with visualizing permutation results
 - Experiment with number of permutations to run (Between 100, 500, and 3000, decided on 500)
 - We've been talking about the age axis, but ignoring the wisc axis
+- Visualize cross-prediction results using heatmaps
