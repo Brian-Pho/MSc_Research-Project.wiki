@@ -7,3 +7,5 @@ In simple words, both the terms measure the relationship and the dependency betw
 It represents the proportion of variance (of y) that has been explained by the independent variables in the model. It provides an indication of goodness of fit and therefore a measure of how well unseen samples are likely to be predicted by the model, through the proportion of explained variance. As such variance is dataset dependent, R² may not be meaningfully comparable across different datasets.
 
 r^2 vs r for project? Use r^2 if you want accurate predictions (such as predicting stock market values). Use r if you just want a general understanding of the relationship, not necessarily for predictions.
+
+<https://towardsdatascience.com/multiple-hypothesis-testing-correction-for-data-scientist-46d3a3d1611d>
