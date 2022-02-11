@@ -217,6 +217,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Cross-prediction (CP)
     - Don't split adhd into two groups for CP, is confusing and doesn't match num samples
     - CP is a measure of similarity, but we find asymmetries
+    - However, for the symmetries, there's some shared information there
     - Jorn not convinced about CP results
   - To Do
     - Compare hyperparameters between TD and ADHD
