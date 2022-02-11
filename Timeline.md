@@ -192,3 +192,41 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - We've been talking about the age axis, but ignoring the wisc axis
 - Visualize cross-prediction results using heatmaps
 - Submit two abstracts to NRD and WRF
+- No ICC for cross-prediction, the cross-prediction encompasses ICC
+- Do lit review on kid data, healthy, linear model, cognition, movie-watching fmri
+- Don't need lowest and highest for measures
+
+## February 2022
+
+- Word choice: intelligence vs cognition (use cognition)), healthy vs typically developing (use TD)?
+- Leaked testing data through the ridge alpha parameter
+- Need FDR correction with permutation testing?
+- Diagnosis cross-prediction only done on one adhd split (t-test for age and IQ, chi-squared for sex)
+- Is mean r what we want? Maybe median is better. Plot the 100 r-values.
+  - Send ADHD and healthy fsiq all age ridge
+- Maybe we can't predict in healthy because most of the data falls into bin 1
+  - Quantify num of individuals in each age bin for TD group
+- Advisory committee meeting
+  - Visualization
+    - Reduce down visualization from Power nodes into Power networks (take mean/median of nodes in network)
+    - Feature importance (permutation) connections at the network-level, remove blocks of weights (17x17)
+    - Gray matter lesion (removing nodes) vs white matter lesion (removing connections)
+  - Questions
+    - Could I generate a dataset to get this result?
+    - Do we have wonky data in TD? (Can try bootstrapping aka averaging TD samples to create new samples)
+  - Cross-prediction (CP)
+    - Don't split adhd into two groups for CP, is confusing and doesn't match num samples
+    - CP is a measure of similarity, but we find asymmetries
+    - Jorn not convinced about CP results
+  - To Do
+    - Compare hyperparameters between TD and ADHD
+    - Next committee meeting May
+    - Generate random dataset (but match stats of original data)
+    - Compare variance for connections between ADHD and TD
+    - CP with matched sample size of ADHD = TD
+    - CP with random data
+    - Within-group TD with bootstrapping
+    - Save visualization stuff for the end
+  - ADHD results are fine, but address TD results
+  - Think of a case where we can cross-predict but can't self-predict
+  - We hypothesize that ADHD-ADHD, TD-TD, but not ADHD-TD. We think the developmental trajectory between ADHD and TD differ
