@@ -772,3 +772,28 @@ These are the results for subsamples of the dataset.
 | -0.31
 | 0.7761
 |}
+
+== Variance between ADHD and TD ==
+
+{| class="wikitable" style="text-align:right;"
+|-
+! style="text-align:left;" | 
+! TD
+! ADHD1
+! ADHD2
+|-
+| style="text-align:left;" | Variance over both
+| 0.056671523
+| 0.059738882
+| 0.06267111
+|-
+| style="text-align:left;" | Variance over samples
+| 0.03862412
+| 0.041490708
+| 0.043794744
+|-
+| style="text-align:left;" | Variance over connections
+| 0.049966704
+| 0.05083683
+| 0.052254844
+|}
