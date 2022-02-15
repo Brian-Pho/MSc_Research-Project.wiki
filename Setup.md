@@ -50,3 +50,5 @@ I developed the data exploration and modeling in Python using Anaconda and Jupyt
 4. Navigate to the where the `*.ipynb` scripts are located and open the script that you want (the 'src' folder in the cloned repo).
 5. Change the kernel from the default one to the Anaconda 'venv' one. Go to 'Kernel' -> 'Change kernel' -> 'venv'.
 6. Run the script in Jupyter notebook to explore, analyze, and model the data.
+
+NOTE: A lot of the code is somewhat "hacky" in that if I needed to quickly change a dataset population or filename, I've commented out the original option. So, if the script doesn't run perfectly, know that some of the code was changed between runs and may require fixes.
