@@ -199,13 +199,19 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 ## February 2022
 
 - Word choice: intelligence vs cognition (use cognition)), healthy vs typically developing (use TD)?
-- Leaked testing data through the ridge alpha parameter
+  - Change healthy references to TD
+- We leak testing data through the ridge alpha parameter 
+  - Acceptable leak though, alternative is to get alpha parameter from only training set to prevent leak
 - Need FDR correction with permutation testing?
+  - Maybe, sticking with FDR correction
 - Diagnosis cross-prediction only done on one adhd split (t-test for age and IQ, chi-squared for sex)
+  - Results don't matter since the ADHD groups have more samples than TD
 - Is mean r what we want? Maybe median is better. Plot the 100 r-values.
   - Send ADHD and healthy fsiq all age ridge
+  - Results show that mean and median are nearly identical, doesn't matter which one to use, sticking with mean
 - Maybe we can't predict in healthy because most of the data falls into bin 1
   - Quantify num of individuals in each age bin for TD group
+  - Most of the healthy data does fall into bin 1
 - Advisory committee meeting
   - Visualization
     - Reduce down visualization from Power nodes into Power networks (take mean/median of nodes in network)
@@ -228,6 +234,24 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
     - CP with random data
     - Within-group TD with bootstrapping
     - Save visualization stuff for the end
+    - Create CP diagram
   - ADHD results are fine, but address TD results
   - Think of a case where we can cross-predict but can't self-predict
   - We hypothesize that ADHD-ADHD, TD-TD, but not ADHD-TD. We think the developmental trajectory between ADHD and TD differ
+- CP with matched sample size of ADHD = TD
+  - Remember to ignore results between ADHD groups because they share data (mix between train and test data)
+  - Some CP still exists
+- CP with random data
+  - Some results are significant, but some aren't
+- Within-group TD with bootstrapping
+- Problems with TD
+  - Either the method is bad or the data is bad (check both)
+  - Too much noise?
+  - Maybe common problem is age (Bin 1, Bin 3, and TD)
+  - Maybe common problem is num_samples (Bin 1, Bin 3, and TD)
+  - If TD is binned like ADHD, most of the data falls into Bin 1
+- Do pairwise correlations for every TD subject to check how much the dataset varies
+- High-level questions
+  - Do the features weights change in development?
+  - Tags: ADHD, developmental ADHD, model comparison, cross-prediction
+  - Why does the cross-prediction work but not within-prediction?
