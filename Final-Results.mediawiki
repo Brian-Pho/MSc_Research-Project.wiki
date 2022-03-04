@@ -2,17 +2,17 @@
 
 == Within-Prediction ==
 
-=== ADHD (Comorbid + Non-comorbid, n=380) ===
+=== ADHD ===
 
 ==== PLS ====
 
 {| class="wikitable" 
 |-
 ! 
-! colspan="2" | All Ages
-! colspan="2" | Bin 1
-! colspan="2" | Bin 2
-! colspan="2" | Bin 3
+! colspan="2" | All Ages (n=380)
+! colspan="2" | Bin 1 (n=114)
+! colspan="2" | Bin 2 (n=152)
+! colspan="2" | Bin 3 (n=114)
 |-
 | WISC Primary Index
 | r
@@ -90,10 +90,10 @@
 {| class="wikitable" 
 |-
 ! 
-! colspan="3" | All Ages
-! colspan="3" | Bin 1
-! colspan="3" | Bin 2
-! colspan="3" | Bin 3
+! colspan="3" | All Ages (n=380)
+! colspan="3" | Bin 1 (n=114)
+! colspan="3" | Bin 2 (n=152)
+! colspan="3" | Bin 3 (n=114)
 |-
 | WISC Primary Index
 | Alpha
@@ -196,14 +196,14 @@
 
 '*' = significant
 
-=== Healthy (n=106) ===
+=== Healthy ===
 
 ==== PLS ====
 
 {| class="wikitable" 
 |-
 ! 
-! colspan="2" | All Ages
+! colspan="2" | All Ages (n=106)
 |-
 | WISC Primary Index
 | r
@@ -239,7 +239,7 @@
 {| class="wikitable" 
 |-
 ! 
-! colspan="3" | All Ages
+! colspan="3" | All Ages (n=106)
 |-
 | WISC Primary Index
 | Alpha
@@ -280,10 +280,10 @@
 {| class="wikitable" 
 |-
 ! 
-! colspan="3" | All Ages
-! colspan="3" | Bin 1
-! colspan="3" | Bin 2
-! colspan="3" | Bin 3
+! colspan="3" | All Ages (n=106)
+! colspan="3" | Bin 1 (n=45)
+! colspan="3" | Bin 2 (n=35)
+! colspan="3" | Bin 3 (n=26)
 |-
 | WISC Primary Index
 | Alpha
