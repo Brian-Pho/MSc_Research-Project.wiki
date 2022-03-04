@@ -251,7 +251,26 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Maybe common problem is num_samples (Bin 1, Bin 3, and TD)
   - If TD is binned like ADHD, most of the data falls into Bin 1
 - Do pairwise correlations for every TD subject to check how much the dataset varies
+  - There is some pattern of similarity in the data
+  - If we had noise, we'd expect a distribution that matches noise, which we don't see
 - High-level questions
   - Do the features weights change in development?
   - Tags: ADHD, developmental ADHD, model comparison, cross-prediction
   - Why does the cross-prediction work but not within-prediction?
+- Problems with trying to fix the CP results
+  - When do we stop checking? When we find a difference? The difference between the groups is the diagnosis (matched for sample size).
+  - We start leaking testing data through us, the experimenter
+- Last week of Feb meeting agenda
+  - Conferences: NRD (presentation and questions), WRF (poster), OTU prosem
+  - Bootstrapping results (no difference)
+  - Visualization
+    - Should use all weights
+    - Split into pos and neg images
+    - Use chord graph
+    - Main issues: too many connections (sum or mean them)
+    - Use glass brain with summed nodes (add ROI labels)
+    - Maybe don't interpret model weights since they're not reliable
+  - Possible TD fixes
+    - Search a larger hyperparameter space
+    - Do with age binning, but combine bins 2 + 3 to match bin 1 sample numbers
+  - 
