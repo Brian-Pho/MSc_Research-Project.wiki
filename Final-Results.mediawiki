@@ -277,6 +277,113 @@
 | 0.6114
 |}
 
+{| class="wikitable" 
+|-
+! 
+! colspan="3" | All Ages
+! colspan="3" | Bin 1
+! colspan="3" | Bin 2
+! colspan="3" | Bin 3
+|-
+| WISC Primary Index
+| Alpha
+| r
+| p-value
+| Alpha
+| r
+| p-value
+| Alpha
+| r
+| p-value
+| Alpha
+| r
+| p-value
+|-
+| style="vertical-align:middle;" | Intelligence Quotient (FSIQ)
+| style="vertical-align:middle;" | 1
+| style="vertical-align:middle;" | 0.0767
+| style="vertical-align:middle;" | 0.2914
+| 1
+| -0.0668
+| 0.6287
+| 1
+| -0.1464
+| 0.6886
+| 9901
+| 0.1278
+| 0.1657
+|-
+| style="vertical-align:middle;" | Visual Spatial (VSI)
+| style="vertical-align:middle;" | 1
+| style="vertical-align:middle;" | 0.1258
+| style="vertical-align:middle;" | 0.1657
+| 1
+| 0.0317
+| 0.4351
+| 1
+| 0.0976
+| 0.3154
+| 1
+| NaN
+| NaN
+|-
+| style="vertical-align:middle;" | Verbal Comprehension (VCI)
+| style="vertical-align:middle;" | 9901
+| style="vertical-align:middle;" | 0.2168
+| style="vertical-align:middle;" | 0.0379
+| 1
+| 0.0227
+| 0.4152
+| 1
+| NaN
+| NaN
+| 1
+| NaN
+| NaN
+|-
+| style="vertical-align:middle;" | Fluid Reasoning (FRI)
+| style="vertical-align:middle;" | 1
+| style="vertical-align:middle;" | -0.0992
+| style="vertical-align:middle;" | 0.7964
+| 1
+| -0.2207
+| 0.8723
+| 1
+| -0.1037
+| 0.6228
+| 1
+| NaN
+| NaN
+|-
+| style="vertical-align:middle;" | Working Memory (WMI)
+| style="vertical-align:middle;" | 9901
+| style="vertical-align:middle;" | 0.1091
+| style="vertical-align:middle;" | 0.2176
+| 1
+| 0.2433
+| 0.1038
+| 1
+| -0.2679
+| 0.7066
+| 1
+| NaN
+| NaN
+|-
+| style="vertical-align:middle;" | Processing Speed (PSI)
+| style="vertical-align:middle;" | 1
+| style="vertical-align:middle;" | -0.0350
+| style="vertical-align:middle;" | 0.6387
+| 9901
+| 0.1704
+| 0.1956
+| 1
+| 0.0890
+| 0.2615
+| 1
+| 0.0266
+| 0.0878
+|}
+
 == ICC ==
 
 === Between Models ===
