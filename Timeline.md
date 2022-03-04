@@ -273,4 +273,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Possible TD fixes
     - Search a larger hyperparameter space
     - Do with age binning, but combine bins 2 + 3 to match bin 1 sample numbers
-  - 
+
+## March 2022
+
+- 
