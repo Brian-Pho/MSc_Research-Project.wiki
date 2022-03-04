@@ -478,3 +478,7 @@ All ICC results have p-value < 0.00001.
 === Diagnosis ===
 
 [[https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Cross%20Prediction/Diagnosis%20All%20Measures.png]]
+
+=== Diagnosis (matched sample size) ===
+
+[[https://raw.githubusercontent.com/Brian-Pho/MSc_Research-Project/main/images/Cross%20Prediction/Diagnosis%20All%20Measures%20(Matched%20Num%20Samples).png]]
