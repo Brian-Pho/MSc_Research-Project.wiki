@@ -16,6 +16,7 @@
   * [PLS Notes](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS-Notes)
   * [Preprocessing](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Preprocessing-Description)
   * [Statistics](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Statistics)
+  * [Presentation](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Presentation)
 * Archived
   * [Mutual Information](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Mutual-Information)
   * [Hypothesis-Driven](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Hypothesis-Driven)
