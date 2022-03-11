@@ -285,5 +285,16 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Doesn't change significance
 - Run TD with age binning
   - Don't result in any significant results
-- Clustering the data using k-means cluster (2-5, use hyperparameter search)
-- 
+- Cluster the data using k-means
+  - ADHD
+    - For n_clusters = 2 The average silhouette_score is : 0.12292706
+    - For n_clusters = 3 The average silhouette_score is : 0.12527709
+    - For n_clusters = 4 The average silhouette_score is : 0.06564607
+    - For n_clusters = 5 The average silhouette_score is : 0.0434154
+    - For n_clusters = 6 The average silhouette_score is : 0.028786479
+  - Healthy
+    - For n_clusters = 2 The average silhouette_score is : 0.095638305
+    - For n_clusters = 3 The average silhouette_score is : 0.033691477
+    - For n_clusters = 4 The average silhouette_score is : 0.051742084
+    - For n_clusters = 5 The average silhouette_score is : 0.0518758
+    - For n_clusters = 6 The average silhouette_score is : 0.0060232934
