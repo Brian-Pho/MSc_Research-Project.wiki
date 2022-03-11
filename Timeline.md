@@ -277,11 +277,13 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 
 ## March 2022
 
+- Use ADHD and TD to predict age and sex
+  - Age: TD r2=0.19, ADHD r2=0.38, ADHD r2(n=106)=-0.016, 0.061, 0.438, 0.493, 0.204
+  - Sex: TD 62% accuracy, ADHD 73% accuracy
+- Run ADHD to predict age subsampling 100 times
 - For TD, search a larger hyperparameter space
   - Doesn't change significance
 - Run TD with age binning
   - Don't result in any significant results
-- Run ADHD to age subsampling 100 times
-- Run ridge categorical for sex for TD and ADHD
 - Clustering the data using k-means cluster (2-5, use hyperparameter search)
 - 
