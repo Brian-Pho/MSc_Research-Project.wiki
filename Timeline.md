@@ -273,7 +273,15 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Possible TD fixes
     - Search a larger hyperparameter space
     - Do with age binning, but combine bins 2 + 3 to match bin 1 sample numbers
+- For fri, bin 2-bin 1, get the fdr q for that cell (p=0.027944, q=0.027778)
 
 ## March 2022
 
+- For TD, search a larger hyperparameter space
+  - Doesn't change significance
+- Run TD with age binning
+  - Don't result in any significant results
+- Run ADHD to age subsampling 100 times
+- Run ridge categorical for sex for TD and ADHD
+- Clustering the data using k-means cluster (2-5, use hyperparameter search)
 - 
