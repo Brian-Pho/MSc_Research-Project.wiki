@@ -384,6 +384,49 @@
 | 0.0878
 |}
 
+With expanded alpha parameter search and removal of noisy samples.
+
+{| class="wikitable" 
+|-
+! 
+! colspan="3" | All Ages (n=106)
+|-
+| WISC Primary Index
+| Alpha
+| r
+| p-value
+|-
+| Intelligence Quotient (FSIQ)
+| 1
+| 0.0620
+| 0.3214
+|-
+| Visual Spatial (VSI)
+| 1
+| 0.2441
+| 0.0140
+|-
+| Verbal Comprehension (VCI)
+| 9901
+| 0.2924
+| 0.0200
+|-
+| Fluid Reasoning (FRI)
+| 1
+| -0.0071
+| 0.5309
+|-
+| Working Memory (WMI)
+| 9901
+| 0.1483
+| 0.1497
+|-
+| Processing Speed (PSI)
+| 1
+| -0.0027
+| 0.4950
+|}
+
 == ICC ==
 
 === Between Models ===
