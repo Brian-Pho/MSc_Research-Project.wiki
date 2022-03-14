@@ -1,19 +1,5 @@
 # Presentation Feedback
 
-## Questions
-
-- What's the point of the modeling? Why should we care?
-- Why WISC?
-  - Project is complicated so we need to distill the essence
-  - For more general talks, spend more time on intro and methods
-  - Exec functioning is made up of components captured by wisc, and we know that one of the hallmarks of adhd is impaired exec functioning
-  - As cognition changes, brain changes
-- Was preprocessing done using adult template? Maybe try children
-  - Brain structure looks adult-like after ages 5/6
-  - We don't do much structural so template is only used for normalization/alignment
-
-## Changes
-
 - Don't apologize
 - Clarify age bins
   - Age is a continuous -> Creating groups -> Saying they're distinct
