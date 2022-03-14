@@ -389,7 +389,7 @@ With expanded alpha parameter search and removal of noisy samples.
 {| class="wikitable" 
 |-
 ! 
-! colspan="3" | All Ages (n=106)
+! colspan="3" | All Ages (n=93)
 |-
 | WISC Primary Index
 | Alpha
