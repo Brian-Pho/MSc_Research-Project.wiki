@@ -9,3 +9,8 @@ It represents the proportion of variance (of y) that has been explained by the i
 r^2 vs r for project? Use r^2 if you want accurate predictions (such as predicting stock market values). Use r if you just want a general understanding of the relationship, not necessarily for predictions.
 
 <https://towardsdatascience.com/multiple-hypothesis-testing-correction-for-data-scientist-46d3a3d1611d>
+
+R: The correlation between the predictor variable, x, and the response variable, y.
+R2: The proportion of the variance in the response variable that can be explained by the predictor variable in the regression model.
+
+<https://www.statology.org/r-vs-r-squared/>
