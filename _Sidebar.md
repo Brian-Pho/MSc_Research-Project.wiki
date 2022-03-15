@@ -4,6 +4,7 @@
 * [Research](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Research)
   * [Approach](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Approach)
   * [Timeline](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Timeline)
+  * [Questions](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Questions)
 * [Results](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Results)
   * [PLS](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS)
   * [Regularization](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Regularization)
