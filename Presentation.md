@@ -1,5 +1,18 @@
 # Presentation Feedback
 
+## Neuro Seminar
+
+- Don't use script
+- Graphics are good
+- Explain figures more
+- Have funding agencies on acknowledgments slide
+- Don't mumble and speak too softly
+- Analogy between intelligence and exercise was good
+- Explain justification for age bins (based on literature)
+- Perfectly timed talk, nice summary at end, excellent use of visuals and transition phrases
+
+## OTU Prosem
+
 - Don't apologize
 - Clarify age bins
   - Age is a continuous -> Creating groups -> Saying they're distinct
