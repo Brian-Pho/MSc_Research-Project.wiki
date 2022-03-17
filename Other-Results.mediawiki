@@ -797,3 +797,69 @@ These are the results for subsamples of the dataset.
 | 0.05083683
 | 0.052254844
 |}
+
+= ADHD (Two Age Bins) =
+
+{| class="wikitable" 
+|-
+! 
+! colspan="3" | Bin 1 <nowiki>(n=180, age <= 10)</nowiki>
+! colspan="3" | Bin 2 <nowiki>(n=200, 10 < age)</nowiki>
+|-
+| WISC Primary Index
+| Alpha
+| r
+| p-value
+| Alpha
+| r
+| p-value
+|-
+| Intelligence Quotient (FSIQ)
+| 9501
+| 0.3138
+| 0.0020*
+| 9901
+| 0.2395
+| 0.0040*
+|-
+| Visual Spatial (VSI)
+| 9901
+| 0.3085
+| 0.0020*
+| 9901
+| 0.1642
+| 0.0439
+|-
+| Verbal Comprehension (VCI)
+| 1
+| 0.2820
+| 0.0060*
+| 9901
+| 0.2423
+| 0.0040*
+|-
+| Fluid Reasoning (FRI)
+| 9901
+| 0.2814
+| 0.0020*
+| 9901
+| 0.1961
+| 0.0180*
+|-
+| Working Memory (WMI)
+| 1
+| 0.1043
+| 0.1357
+| 1
+| 0.2027
+| 0.0160*
+|-
+| Processing Speed (PSI)
+| 1
+| -0.0865
+| 0.8323
+| 1
+| -0.0038
+| 0.5369
+|}
+
