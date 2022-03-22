@@ -279,7 +279,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 
 - Use ADHD and TD to predict age and sex
   - Age: TD r2=0.19, ADHD r2=0.38, ADHD r2(n=106)=-0.016, 0.061, 0.438, 0.493, 0.204
-  - Sex: TD 62% accuracy, ADHD 73% accuracy
+  - Sex: TD accuracy=62%, ADHD accuracy=73%, ADHD (n=106 with 100 subsamplings) accuracy=76%
 - Run ADHD to predict age subsampling 100 times
 - For TD, search a larger hyperparameter space
   - Doesn't change significance
@@ -298,3 +298,11 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
     - For n_clusters = 4 The average silhouette_score is : 0.051742084
     - For n_clusters = 5 The average silhouette_score is : 0.0518758
     - For n_clusters = 6 The average silhouette_score is : 0.0060232934
+  - Get mean for each WISC measure, mean age, proportion of sex
+- Run self-correlation with leave-one-out to identify noisy TD samples
+  - Run for ADHD age bins
+  - Run cross prediction with clean-TD and num-sample-matched ADHD
+  - We can predict now but result is biased due to leaking testing data through experimenter
+- Try two age bins (6-10 (n=180) and 11-16 (n=200))
+  - Bin 1 can predict all but WMI and PSI. Bin 2 can predict all but VSI and PSI.
+- Do modeling with sample-size-matched age bins (Bin 2 n=114)
