@@ -303,6 +303,40 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Run for ADHD age bins
   - Run cross prediction with clean-TD and num-sample-matched ADHD
   - We can predict now but result is biased due to leaking testing data through experimenter
+  - Dropping TD results and thus diagnosis cross-prediction (CP)
 - Try two age bins (6-10 (n=180) and 11-16 (n=200))
   - Bin 1 can predict all but WMI and PSI. Bin 2 can predict all but VSI and PSI.
 - Do modeling with sample-size-matched age bins (Bin 2 n=114)
+  - No result comes out as significant
+- Do cross-prediction with two age bins
+  - Didn't do because dataset will change
+- KMeans
+  - Switch to Bayesian Information Criteria (BIC) metric instead of silhouette
+  - Hyperparameter search on num_clusters using BIC, results suggest 5 clusters
+  - Send mean and standard deviation for all WISC measures
+  - Send Bobby WISC measures as clustered by kmeans
+- Check over cross-prediction code
+  - Didn't do
+- Visualization
+  - hypothesis driven (grey out regions we don't care about
+  - Visualize difference between model weights (all-bin1, all-bin2, bin1-bin2, bin2-bin1, all-td, td-all)
+
+## April 2022
+
+- KMeans clustered one sample as it's own cluster, suggesting something weird. Inspecting that sample's FC lead to that FC being noise so now we have to recheck all of the FCs
+- To do
+  - Inspect all functional connectivity matrices
+  - Remove bad subjects
+  - Rerun modeling with three -> two -> one age bins
+  - Rerun age cross-prediction (original data and equal sample size)
+  - Run PCA (num components = 90% explained variance) -> KMeans -> Send Bobby clustered-cognition vectors in csv
+  - Rerun sex prediction with balanced classes (previous run wasn't balanced for sex)
+- See how other papers deal with "uncertain" Power atlas nodes
+- Finalize thesis defense committee and dates (people going on vacation)
+- Present paper at lab meeting
+- Notes
+  - can we predict sex? yes, can we predict age? yes, can we predict cognition? kind-of
+  - If we collapse from three bins -> two bins, is it sample size?
+  - ridge: is there anything special by age? is there a developmental differenc
+  - kmeans: independent of age, confirm brain data link to cognition
+- 
