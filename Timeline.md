@@ -266,7 +266,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Visualization
     - Should use all weights
     - Split into pos and neg images
-    - Use chord graph
+    - Use chord graph (looks too messy)
     - Main issues: too many connections (sum or mean them)
     - Use glass brain with summed nodes (add ROI labels)
     - Maybe don't interpret model weights since they're not reliable
@@ -318,8 +318,9 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Check over cross-prediction code
   - Didn't do
 - Visualization
-  - hypothesis driven (grey out regions we don't care about
+  - Hypothesis driven (grey out regions we don't care about
   - Visualize difference between model weights (all-bin1, all-bin2, bin1-bin2, bin2-bin1, all-td, td-all)
+  - Extrapolate Power atlas uncertain nodes by grabbing the closest node's label (works well)
 
 ## April 2022
 
