@@ -337,6 +337,5 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Notes
   - can we predict sex? yes, can we predict age? yes, can we predict cognition? kind-of
   - If we collapse from three bins -> two bins, is it sample size?
-  - ridge: is there anything special by age? is there a developmental differenc
+  - ridge: is there anything special by age? is there a developmental difference
   - kmeans: independent of age, confirm brain data link to cognition
-- 
