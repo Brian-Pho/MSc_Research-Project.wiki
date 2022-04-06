@@ -320,6 +320,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Visualization
   - Hypothesis driven (grey out regions we don't care about
   - Visualize difference between model weights (all-bin1, all-bin2, bin1-bin2, bin2-bin1, all-td, td-all)
+  - Can't have uncertain Power nodes, plot them and try extrapolation
   - Extrapolate Power atlas uncertain nodes by grabbing the closest node's label (works well)
 
 ## April 2022
