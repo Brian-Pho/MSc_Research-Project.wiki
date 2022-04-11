@@ -335,7 +335,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Rerun sex prediction with balanced classes (previous run wasn't balanced for sex)
 - See how other papers deal with "uncertain" Power atlas nodes
 - Finalize thesis defense committee and dates (people going on vacation)
-- Present paper at lab meeting
+- Present paper at lab meeting (Reproducible brain-wide association studies require thousands of individuals)
 - Notes
   - can we predict sex? yes, can we predict age? yes, can we predict cognition? kind-of
   - If we collapse from three bins -> two bins, is it sample size?
