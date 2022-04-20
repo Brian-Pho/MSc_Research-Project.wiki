@@ -489,15 +489,41 @@ All ICC results have p-value < 0.00001.
 
 [[https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Cross%20Prediction/Age%20All%20Measures.png]]
 
-=== Diagnosis ===
-
-[[https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Cross%20Prediction/Diagnosis%20All%20Measures.png]]
-
-=== Diagnosis (matched sample size) ===
-
-[[https://raw.githubusercontent.com/Brian-Pho/MSc_Research-Project/main/images/Cross%20Prediction/Diagnosis%20All%20Measures%20(Matched%20Num%20Samples).png]]
-
 == KMeans ==
+
+=== Number of Clusters Hyperparameter Search ===
+
+Silhouette analysis suggests two clusters while Bayesian information criterion suggests four clusters. Going with four clusters.
+
+ <nowiki>
+ Num clusters: 2 | Silhouette score: 0.1171
+ Num clusters: 3 | Silhouette score: 0.0571
+ Num clusters: 4 | Silhouette score: 0.0297
+ Num clusters: 5 | Silhouette score: 0.0171
+ Num clusters: 6 | Silhouette score: 0.0071
+ Num clusters: 7 | Silhouette score: 0.0192
+ Num clusters: 8 | Silhouette score: 0.0034
+ Num clusters: 9 | Silhouette score: 0.0037
+ ---
+ Largest silhouette score 0.11708091199398041 with 2 clusters
+ </nowiki>
+
+ <nowiki>
+ Num clusters: 2 | BIC: 35516822.41
+ Num clusters: 3 | BIC: 35151110.59
+ Num clusters: 4 | BIC: 35002616.40
+ Num clusters: 5 | BIC: 35280269.71
+ Num clusters: 6 | BIC: 35526656.92
+ Num clusters: 7 | BIC: 35742988.85
+ Num clusters: 8 | BIC: 35939913.72
+ Num clusters: 9 | BIC: 35759025.07
+ ---
+ Smallest BIC 35002616.400843374 with 4 clusters
+ </nowiki>
+
+
+=== Results ===
+
 
 {| class="wikitable" 
 |-
