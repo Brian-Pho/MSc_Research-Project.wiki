@@ -328,6 +328,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - KMeans clustered one sample as it's own cluster, suggesting something weird. Inspecting that sample's FC lead to that FC being noise so now we have to recheck all of the FCs
 - To do
   - Inspect all functional connectivity matrices
+    - Removed seven subjects, including the one singled out by kmeans
   - Remove bad subjects
   - Rerun modeling with three -> two -> one age bins
   - Rerun age cross-prediction (original data and equal sample size)
@@ -341,3 +342,15 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - If we collapse from three bins -> two bins, is it sample size?
   - ridge: is there anything special by age? is there a developmental difference
   - kmeans: independent of age, confirm brain data link to cognition
+- ADHD redo modeling
+  - Remove bad subjects
+  - PLS / Ridge All Bins PTS and CV (save weights)
+  - ICC between weights
+  - Ridge Two Bins
+  - Ridge All Equal Bins
+  - Age cross-prediction
+  - Sex prediction with balanced classes
+    - ridge_adhd_sex_all=0.7240967283072547
+  - PCA -> KMeans
+  - Send Bobby csv (both before and after PCA)
+  - Redo dataset statistics (histograms and self-correlation)
