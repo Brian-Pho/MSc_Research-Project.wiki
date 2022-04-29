@@ -1,5 +1,7 @@
 This page describes my progression through my masters project. Although it's only a summary, the main milestones and achievements are described.
 
+## September 2020 - April 2021
+
 I started this project in September 2021 and as with starting anything, I had to learn a lot very quickly. For the first few months, I was
 * Getting access to the systems and servers. This includes NoMachine and WinSCP for remotely accessing the server.
 * Managing my schedule with meetings, classes, and deadlines. I had two lab meetings (since I had two supervisors) and a one-on-one meeting with my main supervisor. I was also taking two classes at the time and was TAing an intro psych course.
@@ -16,7 +18,7 @@ A few months pass at this point and we came across a PLS paper that predicted ag
 
 It was successful and replicated the results so well. We then applied it to predict IQ instead of age but that didn't go so well until we did feature selection using mutual information. This was the moment that we finally hit upon good results. With this model, we started digging deeper by using age bins and exploring the connections. That's where I'm currently at.
 
-## May 29 Results
+## May 2021
 
 **Reducing Overfit**
 
@@ -354,3 +356,17 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - PCA -> KMeans
   - Send Bobby csv (both before and after PCA)
   - Redo dataset statistics (histograms and self-correlation)
+  - Cross-prediction with equal bin sizes
+- Removing the noisy subjects removed the small bump in the self-correlation distribution
+- PCA -> KMeans
+  - Graph num components vs explained variance
+  - Need 145 out of 373 components for 80% explained variance
+- Max-statistic correction
+  - https://youtu.be/zg0tmnGGwBI
+  - Can get p-value from percentage of true score to combined null distribution
+  - Don't need exact p-values, if significant say p < 0.05
+- Simplified cross-prediction
+  - Mean one age bin, then correlate every sample from another bin to that mean
+  - Results in repo, correlations are similar
+- Generate WISC distributions for each bin
+- Work on visualization
