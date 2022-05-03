@@ -16,6 +16,7 @@
   * [Preprocessing](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Preprocessing-Description)
   * [Statistics](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Statistics)
   * [Presentation](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Presentation)
+  * [Power Atlas](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Power-Atlas-Notes)
 * Archived
   * [PLS](https://github.com/Brian-Pho/MSc_Research-Project/wiki/PLS)
   * [Regularization](https://github.com/Brian-Pho/MSc_Research-Project/wiki/Regularization)
