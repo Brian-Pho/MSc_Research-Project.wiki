@@ -58,30 +58,6 @@ Generally, the first paragraph should be about what is currently known in the fi
 - Lets find orthogonal components that explain cognition
 - Development isn't linear
 - Analysis issues: data or method.
-- Powers FC calculation
-  - 264 nodes. So 264 x 264 = 69696 total connections. However, this includes duplicates.
-  - 69696 / 2 - (264 / 2) = 34716 unique connections (excluding self-connections/diagonal).
-  - OR (264 * 263) / 2 = 34716
-- Power atlas in Nilearn is in MNI space
-
-## Power Atlas Labels
-
-| Color     	| System                         	|
-|-----------	|--------------------------------	|
-| White     	| Uncertain                      	|
-| Cyan      	| Sensory/somatomotor hand       	|
-| Orange    	| Sensory/somatomotor mouth      	|
-| Purple    	| Cingulo-opercular Task Control 	|
-|    Pink   	| Auditory                       	|
-|    Red    	| Default mode                   	|
-|    Gray   	| Memory retrieval?              	|
-|    Teal   	| Ventral attention              	|
-|    Blue   	| Visual                         	|
-|   Yellow  	| Fronto-parietal task control   	|
-|   Black   	| Salience                       	|
-|   Brown   	| Subcortical                    	|
-| Pale blue 	| Cerebellar                     	|
-|   Green   	| Dorsal attention               	|
 
 ## Useful Links
 
