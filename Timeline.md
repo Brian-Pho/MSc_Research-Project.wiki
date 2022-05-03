@@ -367,6 +367,6 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Don't need exact p-values, if significant say p < 0.05
 - Simplified cross-prediction
   - Mean one age bin, then correlate every sample from another bin to that mean
-  - Results in repo, correlations are similar
+  - Results in repo, all correlations are similar
 - Generate WISC distributions for each bin
 - Work on visualization
