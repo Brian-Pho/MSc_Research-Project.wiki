@@ -1,5 +1,7 @@
 # Power Atlas Notes
 
+- Paper: [Functional Network Organization of the Human Brain](https://doi.org/10.1016/j.neuron.2011.09.006)
+
 ## Nodes and Connections
 
 - The atlas contains 264 nodes categorized into 14 ROIs/systems. The number of nodes per system is given below.
