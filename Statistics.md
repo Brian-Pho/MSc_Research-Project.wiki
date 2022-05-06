@@ -1,3 +1,7 @@
+# Statistics
+
+## Notes
+
 <https://towardsdatascience.com/let-us-understand-the-correlation-matrix-and-covariance-matrix-d42e6b643c22>
 
 In simple words, both the terms measure the relationship and the dependency between two variables. “Covariance” indicates the direction of the linear relationship between variables. “Correlation” on the other hand measures both the strength and direction of the linear relationship between two variables. Correlation is a function of the covariance. What sets them apart is the fact that correlation values are standardized whereas, covariance values are not. You can obtain the correlation coefficient of two variables by dividing the covariance of these variables by the product of the standard deviations of the same values. If we revisit the definition of Standard Deviation, it essentially measures the absolute variability of a datasets’ distribution. When you divide the covariance values by the standard deviation, it essentially scales the value down to a limited range of -1 to +1. This is precisely the range of the correlation values.
@@ -13,4 +17,9 @@ r^2 vs r for project? Use r^2 if you want accurate predictions (such as predicti
 R: The correlation between the predictor variable, x, and the response variable, y.
 R2: The proportion of the variance in the response variable that can be explained by the predictor variable in the regression model.
 
-<https://www.statology.org/r-vs-r-squared/>
+## Websites
+
+- <https://www.statology.org/r-vs-r-squared/>
+- <https://brainder.org/2017/01/18/why-the-maximum-statistic/>
+- <https://www.reneshbedre.com/blog/ttest.html>
+- <https://towardsdatascience.com/an-intuitive-explanation-of-the-bayesian-information-criterion-71a7a3d3a5c5>
