@@ -370,3 +370,51 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Results in repo, all correlations are similar
 - Generate WISC distributions for each bin
 - Work on visualization
+
+## May 2022
+
+- Work on Power atlas network-level visualizations
+  - Add Python functions to label each connection in the 34,000 vector with two networks
+- Final advisory committee meeting
+  - Decide on defense committee
+  - Try dropping standard scaling for cross-prediction
+  - Got permission to write thesis
+- AC Presentation
+  - Null hypothesis is that there's no link between brain data and cognition (randomly shuffle)
+  - Decided on a well-motivated sample (ADHD only, ADHD vs control, all together)
+    - Initially wanted ADHD vs control but couldn't get model to work for control, so sticking with just ADHD
+  - Explore a larger model space
+    - KMeans and PCA
+    - Show a bad FC subject so had to check all FCs
+  - How PLS and Ridge differ
+    - No intercept for PLS
+    - Training time differs
+    - But both are fundamentally regularization models
+  - Changes
+    - Switch from FDR to maxT (FDR too conservative when used with perm testing)
+    - With no TD model, abandon diagnosis CP
+  - Discuss age and sex prediction
+  - Discuss self-correlation results
+  - Discuss rerunning all modeling with no changes to results
+  - Discuss sample size power exploration (two bins, matched bin 2)
+  - Discuss age cross prediction
+  - Discuss visualizations and relating it back to the brain
+  - Answer why we can't predict Bin 1 and Bin 3
+  - Answer why we can't predict PSI
+  - Interpret model weights for the significant results (FSIQ and VSI)
+  - Must address
+    - Why not TD
+    - Why not Bin 3
+    - Why not cross prediction
+- Old cross prediction notes
+  - Prove to me that the data isn't noise
+    - Could I generate a dataset to get this result?
+    - Generative model argument (NN for cat, can't predict for cat, but can predict for dogs and fire hydrants)
+  - Suppose an adhd person and a td person both like rocks, they would synchronize with each other, but not with others in their group
+  - Maybe the mean from each group can be used to predict the out-group, but each person in the group differs to much from the mean
+  - It's ok to get between-pred if within-pred works
+  - CP works because the model recognizes the link between brain -> cognition
+- To do
+  - Create cross-prediction diagram
+  - Try cross-prediction without standard scaling (we only scale the train but not the test)
+  - Visualization (Do the features weights change in development?)
