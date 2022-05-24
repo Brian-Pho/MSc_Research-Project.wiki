@@ -417,7 +417,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - To do
   - Create cross-prediction diagram
   - Try cross-prediction without standard scaling (we only scale the train but not the test)
-    - Tried but results don't change
+    - Tried but results don't change, same goes for TD data
   - Visualization (Do the features weights change in development?)
 - Complete correlation cross-prediction for within network (FPN, SMH, SAL, VAN, DAN, CON, DMN)
 - Visualization
