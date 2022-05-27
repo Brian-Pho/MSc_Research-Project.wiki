@@ -581,9 +581,9 @@ With expanded alpha parameter search and removal of noisy samples.
 
 == ICC ==
 
-=== Between Models ===
+The following results are for the ADHD dataset. All ICC results have p-value < 0.00001.
 
-==== ADHD ====
+=== Between Models ===
 
 {| class="wikitable" 
 |-
@@ -633,13 +633,23 @@ With expanded alpha parameter search and removal of noisy samples.
 | 0.980
 |}
 
-All ICC results have p-value < 0.00001.
+=== Between Age Bin ===
+
+|                              	| All, Bin 1 	| All, Bin 2 	| All, Bin 3 	| Bin 1, Bin 2 	| Bin 1, Bin 3 	| Bin 2, Bin 3 	|
+|------------------------------	|------------	|------------	|------------	|--------------	|--------------	|--------------	|
+| WISC Primary Index           	|            	|            	|            	|              	|              	|              	|
+| Intelligence Quotient (FSIQ) 	| 0.512      	| 0.582      	| 0.596      	| 0.107        	| 0.079        	| 0.076        	|
+| Visual Spatial (VSI)         	| 0.440      	| 0.565      	| 0.501      	| 0.127        	| 0.053        	| 0.085        	|
+| Verbal Comprehension (VCI)   	| 0.566      	| 0.533      	| 0.526      	| 0.097        	| 0.112        	| 0.088        	|
+| Fluid Reasoning (FRI)        	| 0.498      	| 0.553      	| 0.589      	| 0.059        	| 0.045        	| 0.097        	|
+| Working Memory (WMI)         	| 0.484      	| 0.463      	| 0.477      	| 0.025        	| 0.056        	| 0.046        	|
+| Processing Speed (PSI)       	| 0.435      	| 0.499      	| 0.535      	| 0.009        	| -0.006       	| -0.044       	|
 
 == Cross-Prediction ==
 
 === Age ===
 
-[[https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Cross%20Prediction/Age%20All%20Measures.png]]
+[[https://github.com/Brian-Pho/MSc_Research-Project/blob/main/images/Cross%20Prediction/Standard%20Scaled/Age%20All%20Measures%20(Equal%20Sample%2C%20FDR).png]]
 
 == KMeans ==
 
