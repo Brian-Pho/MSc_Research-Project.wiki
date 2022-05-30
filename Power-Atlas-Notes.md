@@ -1,6 +1,7 @@
 # Power Atlas Notes
 
 - Paper: [Functional Network Organization of the Human Brain](https://doi.org/10.1016/j.neuron.2011.09.006)
+- Chord diagram: [ObservableHQ](https://observablehq.com/@brian-pho/brain-power-atlas-chord-diagram)
 
 ## Nodes and Connections
 
