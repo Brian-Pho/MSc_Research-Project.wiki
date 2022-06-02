@@ -219,7 +219,7 @@
 |-
 | Verbal Comprehension (VCI)
 | 0.2104
-| 0.0339
+| 0.0339*
 |-
 | Fluid Reasoning (FRI)
 | -0.1095
