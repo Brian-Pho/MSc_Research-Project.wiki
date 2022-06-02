@@ -424,7 +424,7 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Circular graph with weights per network (mean, sum, sum of absolute value)
   - Difference between model weights (all-bin1, all-bin2, bin1-bin2, bin2-bin1)
   - Merge CG plots into table like r-results
-- Discuss unscaled results
+- Discuss unscaled results (makes results worse, sticking with scaling)
 
 ## June 2022
 
