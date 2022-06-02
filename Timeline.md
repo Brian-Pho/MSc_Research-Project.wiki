@@ -422,3 +422,25 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Complete correlation cross-prediction for within network (FPN, SMH, SAL, VAN, DAN, CON, DMN)
 - Visualization
   - Circular graph with weights per network (mean, sum, sum of absolute value)
+  - Difference between model weights (all-bin1, all-bin2, bin1-bin2, bin2-bin1)
+  - Merge CG plots into table like r-results
+- Discuss unscaled results
+
+## June 2022
+
+- Project
+  - How to reduce down all edges into networks (When to mean? Before filtering or after?)
+  - Go over results
+    - ICC between model weights of different age bins
+    - separate red and blue, use different scales
+    - developmental connections (subtract weights only for significant WISC)
+    - Bin 3 plot FSIQ, VSI, VCI, PSI
+    - ICC between model weights of different age bins
+    - code review with Brandon
+      - Try using the same CV
+  - Circular graph doesn't show within-network connections
+    - Use FC matrix
+  - Plot WMI for Bin 2 - Bin 1 for comparison
+- Thesis/paper
+  - Don't want to commit to writing a section if it isn't needed
+  - Send to Bobby -> Revisions -> Send to Yalda -> Revisions -> Send to Bobby
