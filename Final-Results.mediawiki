@@ -422,21 +422,13 @@ The following results are for the ADHD dataset. All ICC results have p-value < 0
 
 {| class="wikitable" 
 |-
-! 
+! WISC Primary Index
 ! All, Bin 1
 ! All, Bin 2
 ! All, Bin 3
 ! Bin 1, Bin 2
 ! Bin 1, Bin 3
 ! Bin 2, Bin 3
-|-
-| WISC Primary Index
-| 
-| 
-| 
-| 
-| 
-| 
 |-
 | Intelligence Quotient (FSIQ)
 | 0.512
