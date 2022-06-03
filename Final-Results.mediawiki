@@ -188,28 +188,28 @@
 | p-value
 |-
 | Intelligence Quotient (FSIQ)
-| 0.0712
-| 0.3214
+| 0.0413
+| 0.3886
 |-
 | Visual Spatial (VSI)
-| 0.1523
-| 0.1238
+| 0.1445
+| 0.1299
 |-
 | Verbal Comprehension (VCI)
-| 0.2104
-| 0.0339*
+| 0.2252
+| 0.0360*
 |-
 | Fluid Reasoning (FRI)
-| -0.1095
-| 0.8363
+| -0.0683
+| 0.7373
 |-
 | Working Memory (WMI)
-| 0.1114
-| 0.2156
+| 0.0778
+| 0.2597
 |-
 | Processing Speed (PSI)
-| -0.0801
-| 0.7685
+| -0.1000
+| 0.7912
 |}
 
 ==== Ridge ====
