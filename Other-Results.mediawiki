@@ -798,11 +798,11 @@ These are the results for subsamples of the dataset.
 | 0.052254844
 |}
 
-== Archived Final Results ==
+= Archived Final Results =
 
-=== ADHD Bin 2 Unsampled (n=147) ===
+== ADHD Bin 2 Unsampled (n=147) ==
 
-==== PLS ====
+=== PLS ===
 
 {| class="wikitable" 
 |-
@@ -883,7 +883,7 @@ These are the results for subsamples of the dataset.
 | 0.3134
 |}
 
-==== Ridge ====
+=== Ridge ===
 
 {| class="wikitable" 
 |-
@@ -992,7 +992,7 @@ These are the results for subsamples of the dataset.
 | 0.2575
 |}
 
-=== ADHD Two Age Bins (Ridge) ===
+== ADHD Two Age Bins (Ridge) ==
 
 {| class="wikitable" 
 |-
@@ -1057,7 +1057,7 @@ These are the results for subsamples of the dataset.
 | 0.6667
 |}
 
-=== Healthy Age Bins (n=106) ===
+== Healthy Age Bins (n=106) ==
 
 {| class="wikitable" 
 |-
