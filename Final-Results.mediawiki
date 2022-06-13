@@ -298,14 +298,14 @@ The following results are for the ADHD dataset. All ICC results have p-value < 0
 |-
 | Intelligence Quotient (FSIQ)
 | 0.959
-| 0.973
+| 0.974
 | 0.979
 | 0.973
 |-
 | Visual Spatial (VSI)
 | 0.961
-| 0.948
-| 0.939
+| 0.949
+| 0.938
 | 0.934
 |-
 | Verbal Comprehension (VCI)
@@ -316,19 +316,19 @@ The following results are for the ADHD dataset. All ICC results have p-value < 0
 |-
 | Fluid Reasoning (FRI)
 | 0.959
-| 0.986
+| 0.985
 | 0.961
 | 0.971
 |-
 | Working Memory (WMI)
 | 0.948
-| 0.964
-| 0.983
+| 0.963
+| 0.982
 | 0.931
 |-
 | Processing Speed (PSI)
 | 0.955
-| 0.924
+| 0.923
 | 0.980
 | 0.980
 |}
