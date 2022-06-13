@@ -441,6 +441,13 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Circular graph doesn't show within-network connections
     - Use FC matrix
   - Plot WMI for Bin 2 - Bin 1 for comparison
+  - Discard non-matched Bin 2 (n=147) results?
+    - How to subsample? 
+    - Further complicates results, either keep original results or spend more time running subsampling results
+    - Only did 113 to show it wasn't a power issue, but now we need it for all results. Too much work and issues
+  - Plot mean FC per bin
+  - Don't need CG legend since nodes have labels (redundant)
 - Thesis/paper
   - Don't want to commit to writing a section if it isn't needed
-  - Send to Bobby -> Revisions -> Send to Yalda -> Revisions -> Send to Bobby
+  - Should have two rounds of revision
+  - 
