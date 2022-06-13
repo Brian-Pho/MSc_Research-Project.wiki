@@ -447,7 +447,10 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
     - Only did 113 to show it wasn't a power issue, but now we need it for all results. Too much work and issues
   - Plot mean FC per bin
   - Don't need CG legend since nodes have labels (redundant)
+  - Redo modeling for missing data
+    - PLS and Ridge for Bin 2 Equal (n=113)
+    - Redo TD Ridge with proper alpha range
+    - Redo age CP with full Bin 2 to get perm scores
 - Thesis/paper
   - Don't want to commit to writing a section if it isn't needed
   - Should have two rounds of revision
-  - 
