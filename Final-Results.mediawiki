@@ -335,7 +335,7 @@ The following results are for the ADHD dataset. All ICC results have p-value < 0
 
 === Between Age Bin ===
 
-==== All conneections ====
+==== All connections ====
 
 {| class="wikitable" 
 |-
@@ -396,7 +396,7 @@ The following results are for the ADHD dataset. All ICC results have p-value < 0
 | -0.044
 |}
 
-==== Network conneections ====
+==== Network connections ====
 
 {| class="wikitable" 
 |-
