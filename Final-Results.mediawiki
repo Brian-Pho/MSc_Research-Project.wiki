@@ -335,6 +335,8 @@ The following results are for the ADHD dataset. All ICC results have p-value < 0
 
 === Between Age Bin ===
 
+==== All conneections ====
+
 {| class="wikitable" 
 |-
 ! WISC Primary Index
@@ -392,6 +394,67 @@ The following results are for the ADHD dataset. All ICC results have p-value < 0
 | 0.009
 | -0.006
 | -0.044
+|}
+
+==== Network conneections ====
+
+{| class="wikitable" 
+|-
+! WISC Primary Index
+! All, Bin 1
+! All, Bin 2
+! All, Bin 3
+! Bin 1, Bin 2
+! Bin 1, Bin 3
+! Bin 2, Bin 3
+|-
+| Intelligence Quotient (FSIQ)
+| 0.559*
+| 0.455*
+| 0.666*
+| 0.050
+| 0.097
+| 0.125
+|-
+| Visual Spatial (VSI)
+| 0.420*
+| 0.543*
+| 0.582*
+| 0.068
+| -0.061
+| 0.181*
+|-
+| Verbal Comprehension (VCI)
+| 0.466*
+| 0.541*
+| 0.626*
+| 0.064
+| 0.028
+| 0.140
+|-
+| Fluid Reasoning (FRI)
+| 0.520*
+| 0.487*
+| 0.651*
+| -0.019
+| 0.099
+| 0.265*
+|-
+| Working Memory (WMI)
+| 0.625*
+| 0.384*
+| 0.519*
+| 0.025
+| 0.324*
+| 0.169
+|-
+| Processing Speed (PSI)
+| 0.400*
+| 0.509*
+| 0.639*
+| 0.040
+| -0.019
+| 0.113
 |}
 
 == Cross-Prediction ==
