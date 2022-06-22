@@ -553,6 +553,7 @@ mean(standard deviation) | lowest to highest
 
 === ADHD ===
 
+<pre>
 n=373
 Sex: {'Male': 274, 'Female': 99}
 Age: 10.57 (2.53) | 6.03 to 15.98
@@ -596,9 +597,11 @@ WISC_FRI: 100.90 (16.98) | 67.00 to 144.00
 WISC_WMI: 99.29 (16.77) | 62.00 to 135.00
 WISC_PSI: 90.59 (16.38) | 53.00 to 132.00
 ---
+</pre>
 
 === TD ===
 
+<pre>
 n=106
 Sex: {'Male': 62, 'Female': 44}
 Age: 10.12 (2.78) | 6.05 to 16.50
@@ -608,3 +611,4 @@ WISC_VCI: 110.58 (13.93) | 78.00 to 155.00
 WISC_FRI: 107.42 (15.11) | 69.00 to 155.00
 WISC_WMI: 103.92 (14.29) | 72.00 to 135.00
 WISC_PSI: 106.55 (15.80) | 66.00 to 155.00
+</pre>
