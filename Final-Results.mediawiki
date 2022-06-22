@@ -546,3 +546,65 @@ Silhouette analysis suggests two clusters while Bayesian information criterion s
 | 91.62 (14.99)
 | 92.79 (14.84)
 |}
+
+== Dataset Statistics ==
+
+mean(standard deviation) | lowest to highest
+
+=== ADHD ===
+
+n=373
+Sex: {'Male': 274, 'Female': 99}
+Age: 10.57 (2.53) | 6.03 to 15.98
+WISC_FSIQ: 100.13 (16.31) | 70.00 to 147.00
+WISC_VSI: 102.32 (17.12) | 57.00 to 155.00
+WISC_VCI: 105.04 (15.87) | 70.00 to 155.00
+WISC_FRI: 101.33 (16.19) | 67.00 to 144.00
+WISC_WMI: 98.54 (15.18) | 62.00 to 138.00
+WISC_PSI: 93.65 (15.35) | 53.00 to 148.00
+---
+Bin 1 Statistics
+n=114
+Sex: {'Male': 77, 'Female': 37}
+Age: 7.73 (0.76) | 6.03 to 8.98
+WISC_FSIQ: 104.13 (15.47) | 73.00 to 138.00
+WISC_VSI: 106.38 (16.64) | 67.00 to 147.00
+WISC_VCI: 108.53 (16.06) | 70.00 to 146.00
+WISC_FRI: 104.58 (15.40) | 67.00 to 140.00
+WISC_WMI: 99.53 (14.83) | 67.00 to 138.00
+WISC_PSI: 97.33 (15.29) | 56.00 to 148.00
+---
+Bin 2 Statistics
+n=147
+Sex: {'Male': 118, 'Female': 29}
+Age: 10.34 (0.88) | 9.04 to 11.96
+WISC_FSIQ: 98.56 (15.90) | 70.00 to 141.00
+WISC_VSI: 100.73 (16.69) | 64.00 to 144.00
+WISC_VCI: 104.44 (15.34) | 70.00 to 155.00
+WISC_FRI: 99.14 (15.75) | 67.00 to 134.00
+WISC_WMI: 97.21 (14.04) | 65.00 to 138.00
+WISC_PSI: 93.12 (13.94) | 56.00 to 123.00
+---
+Bin 3 Statistics
+n=112
+Sex: {'Male': 79, 'Female': 33}
+Age: 13.75 (1.13) | 12.03 to 15.98
+WISC_FSIQ: 98.11 (16.94) | 71.00 to 147.00
+WISC_VSI: 100.28 (17.46) | 57.00 to 155.00
+WISC_VCI: 102.29 (15.71) | 70.00 to 142.00
+WISC_FRI: 100.90 (16.98) | 67.00 to 144.00
+WISC_WMI: 99.29 (16.77) | 62.00 to 135.00
+WISC_PSI: 90.59 (16.38) | 53.00 to 132.00
+---
+
+=== TD ===
+
+n=106
+Sex: {'Male': 62, 'Female': 44}
+Age: 10.12 (2.78) | 6.05 to 16.50
+WISC_FSIQ: 108.58 (14.20) | 76.00 to 145.00
+WISC_VSI: 105.21 (15.01) | 64.00 to 141.00
+WISC_VCI: 110.58 (13.93) | 78.00 to 155.00
+WISC_FRI: 107.42 (15.11) | 69.00 to 155.00
+WISC_WMI: 103.92 (14.29) | 72.00 to 135.00
+WISC_PSI: 106.55 (15.80) | 66.00 to 155.00
