@@ -1,17 +1,17 @@
-Hello and welcome to the repo holding my master's project.
+Welcome to the Wiki, to view the documentation use the sidebar.
 
 ## Introduction
 
-This page introduces you to the project and how to set up the project if you wish to run it.
+How to set up and run the project.
 
 ## Research
 
-This page details the research proposal, approach, methodology, and timeline.
+The research proposal, approach, and timeline.
 
 ## Results
 
-This page stores the results of my many experiments using different methods and data.
+The experiment results using different methods and data.
 
 ## Notes
 
-This page has random notes that I sometimes refer back to.
+Random notes for my reference.
