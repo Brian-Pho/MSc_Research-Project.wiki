@@ -1,35 +1,36 @@
-# How to Run
+# Setup
 
-The following instructions detail how to set up the data processing that I used. There are two main and different stages that the data went through: preprocessing and modeling. Preprocessing was done in Matlab using the Automatic Analysis (AA) package. After the data was preprocessed, it was used to train machine learning models in Python.
+The following instructions detail how to preprocess and model the data. Due to Healthy Brain Network (HBN) restrictions, the dataset isn't provided on Github and must be obtained through [HBN](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/). The preprocessing was done in MATLAB using the Automatic Analysis (AA) package and only needs to be run once. The modeling was done in Python using Anaconda and Jupyter Notebook.
 
 ## Preprocessing
 
-Prerequisite software packages
+To preprocess the HBN data, first download and store it. The data for this project was organized by age folders but your folder organization may differ. This isn't an issue and only requires modifying the AA script. Ensure to have the following prerequisite software packages:
 
-- Matlab 2014a
+- MATLAB 2014a
 - SPM 8
 - [AA 4](https://github.com/automaticanalysis/automaticanalysis/)
 - [MarsBaR 0.44](http://marsbar.sourceforge.net/)
 - FSL 6.0.1
 
-I used this exact list of software packages to preprocess the data, but you can modify my code for your software setup. Once you have the prerequisite software installed, follow these steps.
+I used this exact list of software packages to preprocess the data, but you can modify the code for your software setup such as newer MATLAB and AA versions. Once the prerequisite software is installed, follow these steps.
 
-1. Modify the paths in `aa_user_bpho.m` to match where your data is located and where you want to put the processed data.
-2. Confirm that the preprocessing modules in `aap_tasklist_bpho.xml` are the ones that you want to run. You may want to change some modules for your use case.
-3. Run the script `aa_user_bpho.m` in Matlab to preprocess the data. The console should output a lot of text showing it's progress.
+1. Modify the paths in `aa_user_bpho.m` to match where your data is located and where you want to output the processed data.
+2. Confirm that the preprocessing modules in `aap_tasklist_bpho.xml` are the ones that you want to run. You may want to change some modules for your use-case.
+3. Run the script `aa_user_bpho.m` in MATLAB to preprocess the data. The console should output a lot of text during the process, which means the preprocessing is working.
+4. If the script encounters errors during preprocessing, you can exclude that participant by adding their ID to the `bad_subject_IDs` variable in the script. Or you can delete the participant folder.
 
 ## Modeling
 
-Prerequisite software packages
+To model the HBN data, first we transform the fMRI data outputted from preprocessing into functional connectivity (FC) matrices based on the Power atlas. This transformation from fMRI to FC matrices only needs to be done once as the FC matrices are stored. After FC generation, we clean the phenotypic data, which are the WISC measures (such as IQ) for this project. Next, we can now apply various machine learning models to the data by feeding in the FC matrices as the features (X) and the WISC measures as targets (y). And lastly, we can analyze the models by extracting the model's feature weights and visualizing them. There are other methods to analyze models such as [permutation feature importance](https://scikit-learn.org/stable/modules/permutation_importance.html) and [advanced visualizations](https://distill.pub/2020/circuits/visualizing-weights/). Ensure to have the following prerequisite software packages:
 
 - [Python 3](https://www.python.org/)
 - [Anaconda](https://www.anaconda.com/)
 
-### Initial Setup
+### Initial setup
 
 1. Download/clone the repo to some location on your computer. If you're using the command line, run `git clone https://github.com/Brian-Pho/MSc_Research-Project` to clone the repo.
-2. Run `conda env create -f [repo_location]/environment.yml` to recreate the Anaconda environment. This may take some time as Anaconda downloads all of the necessary packages.
-3. Run `source activate venv` to activate the environment. You'll know this worked if the command line has `(venv)` to the left of your username now.
+2. Run `conda env create -f [repo_location]/environment.yml` to recreate the Anaconda environment with the correct packages and versions. This may take some time as Anaconda downloads all of the necessary packages.
+3. Run `source activate venv` to activate the environment. You'll know this worked if the command line now has `(venv)` to the left of your username.
 4. Run `python -m ipykernel install --user --name venv --display-name "venv"` to link Jupyter Notebook with the Anaconda environment (see [this](https://ipython.readthedocs.io/en/stable/install/kernel_install.html#kernels-for-different-environments) for more details).
 5. Run `python [repo_location]/src/setup.py develop` to install the custom Python package for this repo (see [this](https://www.pythonlikeyoumeanit.com/Module5_OddsAndEnds/Modules_and_Packages.html) for more details). I've been having problems with this so if this doesn't work or you don't want to do this, you can try restarting Anaconda. Another solution is to run the following Python snippet in a Jupyter notebook or the command line (make sure you're in the 'venv' environment):
 
@@ -40,15 +41,16 @@ if not custom_pkg_src in sys.path:
     sys.path.insert(0, custom_pkg_src)
 ```
 
-I developed the data exploration and modeling in Python using Anaconda and Jupyter Notebook. Once you have the prerequisite software installed, follow these steps.
-
 ### Running the analysis and modeling
 
-1. Open up a terminal and run `anaconda-navigator`.
-2. Choose the virtual environment that has the prerequisite packages, this should be 'venv' if you followed the initial setup.
-3. Launch the 'Jupyter Lab' or 'Jupyter Notebook' application in Anaconda (they're functionally the same, but I prefer Lab's UI).
-4. Navigate to the where the `*.ipynb` scripts are located and open the script that you want (the 'src' folder in the cloned repo).
-5. Change the kernel from the default one to the Anaconda 'venv' one. Go to 'Kernel' -> 'Change kernel' -> 'venv'.
-6. Run the script in Jupyter notebook to explore, analyze, and model the data.
+Once the prerequisite software is installed, follow these steps.
 
-NOTE: A lot of the code is somewhat "hacky" in that if I needed to quickly change a dataset population or filename, I've commented out the original option. So, if the script doesn't run perfectly, know that some of the code was changed between runs and may require fixes.
+1. Open a terminal and run `anaconda-navigator`. The Anaconda GUI should pop up.
+2. Choose the virtual environment that has the prerequisite packages; this should be 'venv' if you followed the initial setup.
+3. Launch the 'Jupyter Lab' or 'Jupyter Notebook' application in Anaconda (they're functionally identical, but I prefer Jupyter Lab's UI).
+4. Navigate to the where the `*.ipynb` scripts are located ('src' folder in the cloned repo) and open the script that you want.
+5. Change the kernel from the default one to the Anaconda 'venv' one by going to 'Kernel' -> 'Change kernel' -> 'venv'. This ensures the script runs with the correct set of packages.
+6. Run the code blocks (cells) in the script to explore, analyze, and model the data.
+7. Generally, the cells should be run sequentially from top-down and the import cells only need to be run once every session (until the kernel is shutdown). However, there may be cases where you have to change the paths or comment out lines to get the code to run without errors.
+
+NOTE: A lot of the code is somewhat "hacky" in that if I needed to quickly change a dataset population or filename, I've commented out the original option. So, if the script doesn't run perfectly, know that some of the code was changed between runs and may require adjustments.
