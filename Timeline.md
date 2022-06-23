@@ -458,3 +458,12 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Generate FC matrix to complement CG graphs
 - Regenerate CG graphs with set scales (set the scale to be the same for the rows, within each cognition measure)
 - Regenerate CP purple table without Bin 3 and without within-prediction
+- Generate feature weight diff and similar plots
+  - Merge using Inkscape
+  - Add WMI
+  - Save images as svg
+  - Threshold plots using top/bottom 10 connections
+  - Switch diff plots to absolute diff plots (take absolute value of diff)
+  - Similarity plot is just inverse cbar of diff plots (reciprocal doesn't work because of small values, reciprocal of small values gets exploded)
+  - Changed titles for top 10 diff -> distinct connectivity profiles, and bottom 10 diff -> shared connectivity profiles
+  - Use diff colors for distinct (pink) and shared (lime) profiles
