@@ -454,6 +454,9 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
 - Thesis/paper
   - Don't want to commit to writing a section if it isn't needed
   - Should have two rounds of revision
+  - P-values for ICC table? Just say all are p<.001
+  - Show redundant info in the cross-pred purple image by showing within-pred? Sure
+  - Use correct binomial dist to get p-value for sex prediction
 - Try ICC on network-level-reduce feature weights
 - Generate FC matrix to complement CG graphs
 - Regenerate CG graphs with set scales (set the scale to be the same for the rows, within each cognition measure)
