@@ -420,6 +420,9 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
     - Tried but results don't change, same goes for TD data
   - Visualization (Do the features weights change in development?)
 - Complete correlation cross-prediction for within network (FPN, SMH, SAL, VAN, DAN, CON, DMN)
+  - High correlations suggest that only brain data is good
+  - When adding the cognitive scores is when it falls apart
+  - The neural mechanisms seem to be the same, but the link between them and cognition differs
 - Visualization
   - Circular graph with weights per network (mean, sum, sum of absolute value)
   - Difference between model weights (all-bin1, all-bin2, bin1-bin2, bin2-bin1)
