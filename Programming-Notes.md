@@ -74,6 +74,7 @@ Raw Data Paths/Locations (Number Unprocessed Subjects)
 - `/imaging/owenlab/klyons/fMRI/CBS_DevCog/BioBankData` (186)
 - `/imaging2/owenlab/wilson/MovieData` (311)
 - `/imaging3/owenlab/wilson/MovieData` (546)
+- `/imaging3/owenlab/wilson/Healthy` (73)
 
 Raw Data Filenames
 
