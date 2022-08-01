@@ -30,9 +30,3 @@
   - Data issues (X and Y): sample size, noise
   - Model issues: hyperparameters, linear, permutation testing (still works for noise)
 - Why can't you model within-group but can model cross-group?
-
-## Thesis Defense Notes
-
-- Know all Power networks
-- Know why we standardize
-- 
