@@ -114,7 +114,7 @@ All ages (6-16) [178] Bin 3 (12-16)
 - [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/)
 - https://scikit-learn.org/stable/common_pitfalls.html
 - https://matplotlib.org/stable/gallery/color/named_colors.html
-- https://matplotlib.org/stable/tutorials/colors/colormaps.html
+- https://matplotlib.org/stable/gallery/color/colormap_reference.html
 - https://seaborn.pydata.org/tutorial/color_palettes.html?highlight=palette
 - https://nilearn.github.io/modules/reference.html
 - https://scikit-learn.org/stable/user_guide.html
