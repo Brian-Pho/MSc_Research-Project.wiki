@@ -473,3 +473,11 @@ It's somewhat consistent with the PLS model in that all ages and bin 2 both have
   - Similarity plot is just inverse cbar of diff plots (reciprocal doesn't work because of small values, reciprocal of small values gets exploded)
   - Changed titles for top 10 diff -> distinct connectivity profiles, and bottom 10 diff -> shared connectivity profiles
   - Use diff colors for distinct (pink) and shared (lime) profiles
+
+## July - August 2022
+
+Stopped work on programming and focused on writing the thesis.
+
+## August - September 2022
+
+Worked on thesis defense presentation and successfully defended Oct 18, 2022.
