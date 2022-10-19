@@ -1,12 +1,100 @@
-# Questions
+Questions to prepare for my thesis defense on Oct 18, 2022.
 
+## General
+- Be prepared to be able to summarize your main arguments and to explain your choice of approach and methodology.
+    - Computational models with naturalistic stimuli can identify neural mechanisms associated with predicting cognitive abilities in children and adolescents with ADHD.
+- Remember that one of the purposes of the oral examination is to establish your ability to locate your work within your chosen subject area.
+- What is a child?
+    - A development stage in the human lifecycle marked by improvements to cognition among other changes.
+- What have we learned about the brain?
+    - That some neural mechanisms are shared for predicting cognition in early and middle childhood and some aren’t.
+    - Specifically, the frontoparietal, default mode, subcortical, and dorsal attention are shared, but the sensory/somatomotor, cingulo-opercular, and memory retrieval change.
+- How does this help us understand ADHD?
+    - This work helps to highlight certain brain networks that future ADHD research can focus on.
+    - It also supports our understanding of the link between ADHD and deficits in executive function and processing speed, such as the inverted-U trajectory.
+- How can this work be used clinically?
+    - One challenge of psychiatry is to personalize treatment and therapy.
+    - Personalized intervention, treatment, and therapy can be constructed around the networks found in this study for patients with ADHD.
+    - Highlight that this work is exploratory and may lead to other research with more effective intervention.
+- What’s a limitation of the work?
+    - Didn’t consider other neurodevelopmental disorders.
+    - Didn’t consider other computational models.
+    - Didn’t take a causal approach so results are correlational.
+- Does this apply to other neurodevelopmental disorders?
+    - The method would but probably not the results due to different symptomology across neurodev disorders.
+    - E.g. Autism focuses on impairments in social cognition.
+- Why should we care?
+    - We should care because my work fills a gap in the literature by integrating methods from multiple areas of research.
+    - And this leads us to a better understanding of how the brain and cognition are related overall.
+## Methods
+- Why were 600 participants excluded?
+    - 220 didn’t pass standard MRI preprocessing
+    - 150 didn’t pass visual inspection
+    - 20 didn’t have an FSIQ greater than 70
+    - 230 had a diagnosis but not ADHD
+- Why divide the dataset into age bins?
+    - Not all ages are the same (puberty and cognitive changes)
+    - Use age bins to tease out development; to say something about development
+    - Different models for different ages
+    - Distinct age model -> Distinct brain patterns
+- Why those age bin cutoffs?
+    - Developmentally important
+    - Bin 1-2 cutoff chosen because this is when children enter school and when symptoms of neurodevelopmental disorders not previously noticed begin to appear.
+    - Bin 2-3 cutoff chosen because this age is typically when puberty begins, marking the start of adolescence.
+- Why standardize the data before modeling?
+    - To prevent large feature weight updates.
+    - Features are on different scales which can affect model performance
+    - Don’t want features with large values to dominate the learning function
+- Why PLS and Ridge?
+    - Known that it can find a link between fMRI and cognition from the literature
+    - Offers better performance over standard linear regression because of regularization
+- Why Pearson r?
+    - Useful to compare to literature
+    - Don’t need precise prediction (would use r2 instead), only need to capture a relationship
+- Could you have done this another way without the fancy modeling?
+    - Would be challenging to do this without the fancy modeling because there’s just so much data.
+    - The modeling is analogous to finding a needle in a haystack and using computational models is like having a magnet in that it’s a useful tool to find underlying patterns in the data.
+    - Alternative could be descriptive statistics or a causal approach using manipulation/control experiments.
+- Why did researchers pick this 10 minute movie clip?
+    - Timestamp: 1:02:09-1:12:09
+    - From the bedtime scene to the rocket deployment scene
+    - Chosen to measure neurophysiological activity during higher-level audio-visual stimulation
+- Why those cognitive measures?
+    - Components of IQ, such as working memory, are impacted by deficits in executive function.
+    - ADHD is known to also have deficits in processing speed, which is captured by WISC.
+    - Exec functioning is made up of components captured by WISC, and we know that one of the hallmarks of ADHD is impaired executive functioning
+    - As cognition changes, brain changes
+- Any problems with preprocessing using an adult-template on children?
+    - Template is used more for common factor across all individuals
+    - Children gross structure similar to adult
+    - Brain structure looks adult-like after ages 5/6
+    - We don't do much structural so template is only used for normalization/alignment
+- Why Power atlas?
+    - Provides good brain-wide coverage at sufficient detail due to 264 nodes
+    - Each node has a network label
+- Why movie watching?
+    - Taps into many systems also used during cognition
+    - Naturalistic viewing minimizes head motion relative to rest, which is especially useful for children
+## Results
 - Why can't you model TD?
-  - TD data can predict age and sex but not as strongly as TD
-  - This suggests that we either: don't have enough samples, data is too noisy, TD data is too variable, cognition is too weak
-  - Power level of variable: age > sex > cognition (Why can't we predict age and sex as strongly as ADHD)
-  - We know it's possible as other studies have done so
-- Why can't you model bin 3 for ADHD?
-  - Problem with either the data or the model
-  - Data issues (X and Y): sample size, noise
-  - Model issues: hyperparameters, linear, permutation testing (still works for noise)
+    - TD data can predict age and sex but not as strongly as TD
+    - This suggests that we either: don't have enough samples, data is too noisy, TD data is too variable, cognition is too weak
+    - Power level of variable: age > sex > cognition (Why can't we predict age and sex as strongly as ADHD)
+    - We know it's possible as other studies have done so
+- Why can't you model ADHD bin 3?
+    - Problem with either the data or the model
+    - Data issues (X and Y): sample size, noise
+    - Model issues: hyperparameters, linear, permutation testing (still works for noise)
 - Why can't you model within-group but can model cross-group?
+    - More individual FCs look like the other group and their own group
+## Notes
+- Know all Power networks
+    - Cingulo-opercular: maintains cognitive faculties available for current processing requirements.
+    - Default mode: involved when thinking about others, thinking about one’s self, remembering the past, and envisioning the future.
+    - Ventral attention: mediates the detection of unattended/unexpected stimuli and triggers shifts of attention.
+    - Fronto-parietal: coordinates flexible cognitive control.
+    - Salience: detects and filters stimuli that stand out.
+    - Subcortical: involved in memory, emotion, and hormone production, and act as information hubs to relay information to different parts of the brain.
+    - Dorsal attention: mediates voluntary attention.
+- Presentation can steer questions and use it to highlight questions I want
+- Confusion matrix for sex prediction
