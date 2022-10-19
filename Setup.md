@@ -1,10 +1,8 @@
-# Setup
-
-The following instructions detail how to preprocess and model the data. Due to Healthy Brain Network (HBN) restrictions, the dataset isn't provided on Github and must be obtained through [HBN](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/). The preprocessing was done in MATLAB using the Automatic Analysis (AA) package and only needs to be run once. The modeling was done in Python using Anaconda and Jupyter Notebook.
+The instructions below teach you how to run the preprocessing and modeling, which are separate stages and separate programs. Due to the Healthy Brain Network (HBN) policy, the dataset isn't provided on GitHub and but can be obtained [here](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/). The preprocessing was done in MATLAB using the Automatic Analysis (AA) package and only needs to be run once on the data. The modeling was done in Python using Anaconda and Jupyter Notebook.
 
 ## Preprocessing
 
-To preprocess the HBN data, first download and store it. The data for this project was organized by age folders but your folder organization may differ. This isn't an issue and only requires modifying the AA script. Ensure to have the following prerequisite software packages:
+To preprocess the HBN data, start by downloading it. The data for this project was organized by age folders but your folder organization may differ. This isn't an issue and only requires modifying the AA script. Ensure to have the following prerequisite software packages:
 
 - MATLAB 2014a
 - SPM 8
@@ -15,15 +13,16 @@ To preprocess the HBN data, first download and store it. The data for this proje
 I used this exact list of software packages to preprocess the data, but you can modify the code for your software setup such as newer MATLAB and AA versions. Once the prerequisite software is installed, follow these steps.
 
 1. Modify the paths in `aa_user_bpho.m` to match where your data is located and where you want to output the processed data.
-2. Confirm that the preprocessing modules in `aap_tasklist_bpho.xml` are the ones that you want to run. You may want to change some modules for your use-case.
-3. Run the script `aa_user_bpho.m` in MATLAB to preprocess the data. The console should output a lot of text during the process, which means the preprocessing is working.
-4. If the script encounters errors during preprocessing, you can exclude that participant by adding their ID to the `bad_subject_IDs` variable in the script. Or you can delete the participant folder.
+2. Modify the code in `aa_user_bpho.m` to read your data structure. This step isn't necessary if your data is organized by age folders.
+3. Confirm that the preprocessing modules in `aap_tasklist_bpho.xml` are the ones that you want to run. You may want to change some modules for your use-case.
+4. Run the script `aa_user_bpho.m` in MATLAB to preprocess the data. The console should output a lot of text during this process, which means the preprocessing is working.
+5. If the script encounters errors during preprocessing, you can exclude that participant by adding their ID to the `bad_subject_IDs` variable in the script or you can delete the participant folder. Then rerun the processing until it finishes.
 
 ## Modeling
 
-To model the HBN data, first we transform the fMRI data outputted from preprocessing into functional connectivity (FC) matrices based on the Power atlas. This transformation from fMRI to FC matrices only needs to be done once as the FC matrices are stored. After FC generation, we clean the phenotypic data, which are the WISC measures (such as IQ) for this project. Next, we can now apply various machine learning models to the data by feeding in the FC matrices as the features (X) and the WISC measures as targets (y). And lastly, we can analyze the models by extracting the model's feature weights and visualizing them. There are other methods to analyze models such as [permutation feature importance](https://scikit-learn.org/stable/modules/permutation_importance.html) and [advanced visualizations](https://distill.pub/2020/circuits/visualizing-weights/). Ensure to have the following prerequisite software packages:
+To model the HBN data, we first transform the fMRI data (outputted from preprocessing) into functional connectivity (FC) matrices based on the Power atlas. This transformation from fMRI to FC matrices only needs to be done one time because the FC matrices are stored. After FC generation, we clean the phenotypic data (WISC measures such as IQ). Next, we apply various machine learning models to the data by feeding in the FC matrices as the features (X) and the WISC measures as targets (y). Lastly, we analyze the models by extracting the model's feature weights and visualizing them. There are other methods to analyze models such as [permutation feature importance](https://scikit-learn.org/stable/modules/permutation_importance.html) and [advanced visualizations](https://distill.pub/2020/circuits/visualizing-weights/). Ensure to have the following prerequisite software packages:
 
-- [Python 3](https://www.python.org/)
+- [Python 3.7.10](https://www.python.org/)
 - [Anaconda](https://www.anaconda.com/)
 
 ### Initial setup
@@ -53,4 +52,4 @@ Once the prerequisite software is installed, follow these steps.
 6. Run the code blocks (cells) in the script to explore, analyze, and model the data.
 7. Generally, the cells should be run sequentially from top-down and the import cells only need to be run once every session (until the kernel is shutdown). However, there may be cases where you have to change the paths or comment out lines to get the code to run without errors.
 
-NOTE: A lot of the code is somewhat "hacky" in that if I needed to quickly change a dataset population or filename, I've commented out the original option. So, if the script doesn't run perfectly, know that some of the code was changed between runs and may require adjustments.
+NOTE: Some of the code is "hacky" in that if I needed to quickly change a dataset population or filename, I commented out the original code. So if the script doesn't run perfectly, know that some of the code was changed between runs and may require adjustments.
