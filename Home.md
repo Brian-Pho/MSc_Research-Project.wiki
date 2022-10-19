@@ -1,17 +1,21 @@
-Welcome to the Wiki, to view the documentation use the sidebar.
+Welcome to the wiki for my master's in neuroscience research project.
 
 ## Introduction
 
-How to set up and run the project.
+How to set up and run the code.
 
 ## Research
 
-The research proposal, approach, and timeline.
+Details on the research approach, timeline, and questions.
 
 ## Results
 
-The experiment results using different methods and data.
+The experiment's results. There were many unused results but the main page is "Final Results".
 
 ## Notes
 
 Random notes for my reference.
+
+## Archived
+
+Pages that aren't used anymore but they may be useful in the future.
