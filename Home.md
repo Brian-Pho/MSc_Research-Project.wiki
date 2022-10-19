@@ -1,4 +1,4 @@
-Welcome to the wiki for my master's in neuroscience research project.
+Welcome to the wiki for my master's in neuroscience research project. Here you'll find useful information about the project such as what I did, how I did it, how to run the analyses yourself, and the results of the project.
 
 ## Introduction
 
