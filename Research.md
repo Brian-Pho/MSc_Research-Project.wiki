@@ -1,5 +1,3 @@
-# Research Project Summary
-
 My research is based on the idea "Do great minds think alike?" This question came about from another research project that a PhD student was doing in Bobby's lab. The idea is to explore what brain structures enable high intelligence and cognition. To explore this idea, I will apply machine learning models to fMRI data in children and adolescents. I will use fMRI data during movie watching to generate a functional connectivity matrix for each subject, then I will feed that matrix into an ML model to predict their score on various cognitive measures. I plan to use the following cognitive measures: NIH Toolbox, WISC, WAIS, and KBIT.
 
 ---
