@@ -1,4 +1,4 @@
-This page describes my progression through my masters project. Although it's only a summary, the main milestones and achievements are described.
+This page describes my progression through my masters project. Although it's only a summary, the main milestones and achievements are described. Detailed tasks can be found on the [programming](https://github.com/Brian-Pho/MSc_Research-Project/projects/1) and [project](https://github.com/Brian-Pho/MSc_Research-Project/projects/2) Kanban boards.
 
 ## September 2020 - April 2021
 
