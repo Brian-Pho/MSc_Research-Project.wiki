@@ -1,4 +1,4 @@
-The instructions below teach you how to run the preprocessing and modeling, which are separate stages and separate programs. Due to the Healthy Brain Network (HBN) policy, the dataset isn't provided on GitHub and but can be obtained [here](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/). The preprocessing was done in MATLAB using the Automatic Analysis (AA) package and only needs to be run once on the data. The modeling was done in Python using Anaconda and Jupyter Notebook.
+The instructions below teach you how to run the preprocessing and modeling, which are separate stages and separate programs. Due to the Healthy Brain Network (HBN) policy, the dataset isn't provided on GitHub and but can be obtained [here](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/). The preprocessing was done in MATLAB using the Automatic Analysis (AA) package and only needs to be run once on the data. The modeling was done in Python using Anaconda and Jupyter Notebook. All programs and code were run on a remote NoMachine server running Ubuntu 20.04.
 
 ## Preprocessing
 
