@@ -10,7 +10,7 @@ Details on the research approach, timeline, and questions.
 
 ## Results
 
-The experiment's results. There were many unused results but the main page is "Final Results".
+The experiment's results. There were many unused results but the main page is "Final Results". The tables were generated using <https://www.tablesgenerator.com/>
 
 ## Notes
 
