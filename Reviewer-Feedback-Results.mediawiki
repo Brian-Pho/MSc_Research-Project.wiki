@@ -73,12 +73,17 @@ Window: (13, 15) | N: 58 | Target: WISC_VCI | Alpha: 1 | Score: -0.18
 == ICC Results ==
 
 <pre>
-Target 	age_windows_one 	age_windows_two 	Type 	Description 	ICC 	F 	df1 	df2 	pval 	CI95%
-0 	WISC_VCI 	(6, 8) 	(7, 9) 	ICC1 	Single raters absolute 	0.673 	5.109 	34715 	34716 	0.0 	[0.67, 0.68]
-1 	WISC_VCI 	(7, 9) 	(8, 10) 	ICC1 	Single raters absolute 	0.383 	2.241 	34715 	34716 	0.0 	[0.37, 0.39]
-2 	WISC_VCI 	(8, 10) 	(9, 11) 	ICC1 	Single raters absolute 	0.678 	5.220 	34715 	34716 	0.0 	[0.67, 0.68]
-3 	WISC_VCI 	(9, 11) 	(10, 12) 	ICC1 	Single raters absolute 	0.486 	2.894 	34715 	34716 	0.0 	[0.48, 0.49]
-4 	WISC_VCI 	(10, 12) 	(11, 13) 	ICC1 	Single raters absolute 	0.494 	2.956 	34715 	34716 	0.0 	[0.49, 0.5]
-5 	WISC_VCI 	(11, 13) 	(12, 14) 	ICC1 	Single raters absolute 	0.429 	2.501 	34715 	34716 	0.0 	[0.42, 0.44]
-6 	WISC_VCI 	(12, 14) 	(13, 15) 	ICC1 	Single raters absolute 	0.434 	2.531 	34715 	34716 	0.0 	[0.42, 0.44]
+Target 	age_windows_one 	age_windows_two 	ICC 	F 	pval 	CI95%
+WISC_VCI 	(6, 8) 	(7, 9) 	0.673 	5.109 	0.000 	[0.67, 0.68]
+WISC_VCI 	(6, 8) 	(8, 10) 	0.047 	1.099 	0.000 	[0.04, 0.06]
+WISC_VCI 	(7, 9) 	(8, 10) 	0.383 	2.241 	0.000 	[0.37, 0.39]
+WISC_VCI 	(7, 9) 	(9, 11) 	0.108 	1.243 	0.000 	[0.1, 0.12]
+WISC_VCI 	(8, 10) 	(9, 11) 	0.678 	5.220 	0.000 	[0.67, 0.68]
+WISC_VCI 	(8, 10) 	(10, 12) 	0.122 	1.277 	0.000 	[0.11, 0.13]
+WISC_VCI 	(9, 11) 	(10, 12) 	0.486 	2.894 	0.000 	[0.48, 0.49]
+WISC_VCI 	(9, 11) 	(11, 13) 	0.119 	1.270 	0.000 	[0.11, 0.13]
+WISC_VCI 	(10, 12) 	(11, 13) 	0.494 	2.956 	0.000 	[0.49, 0.5]
+WISC_VCI 	(10, 12) 	(12, 14) 	0.061 	1.130 	0.000 	[0.05, 0.07]
+WISC_VCI 	(11, 13) 	(12, 14) 	0.429 	2.501 	0.000 	[0.42, 0.44]
+WISC_VCI 	(11, 13) 	(13, 15) 	0.004 	1.007 	0.249 	[-0.01, 0.01]
 </pre>
