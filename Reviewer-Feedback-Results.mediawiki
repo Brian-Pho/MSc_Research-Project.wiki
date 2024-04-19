@@ -3,29 +3,21 @@
 {| class="wikitable" 
 |-
 ! 
-! colspan="2" | Bin 1 Random (n=114)
-! colspan="2" | Bin 2 Random (n=147)
-! colspan="2" | Bin 3 Random (n=112)
-! colspan="2" | Bin Random (n=106)
+! Bin 1 Random (n=114)
+! Bin 2 Random (n=147)
+! Bin 3 Random (n=112)
+! Bin Random (n=106)
 |-
 | WISC Primary Index
-| Alpha
 | r
-| Alpha
 | r
-| Alpha
 | r
-| Alpha
 | r
 |-
 | Intelligence Quotient (FSIQ)
-| 
 | 0.41
-| 
 | 0.33
-| 
 | 0.42
-| 
 | 0.25
 |-
 | Visual Spatial (VSI)
@@ -33,26 +25,14 @@
 | 
 | 
 | 
-| 
-| 
-| 
-| 
 |-
 | Verbal Comprehension (VCI)
-| 
 | 0.33
-| 
 | 0.24
-| 
 | 0.06
-| 
 | 0.25
 |-
 | Fluid Reasoning (FRI)
-| 
-| 
-| 
-| 
 | 
 | 
 | 
@@ -63,19 +43,11 @@
 | 
 | 
 | 
-| 
-| 
-| 
-| 
 |-
 | Processing Speed (PSI)
-| 
 | -0.01
-| 
 | 0.04
-| 
 | 0.07
-| 
 | 0.04
 |}
 
