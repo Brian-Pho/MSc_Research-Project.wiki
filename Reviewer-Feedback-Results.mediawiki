@@ -24,7 +24,7 @@
 | 
 | 
 | 
-| 
+| 0.24
 |-
 | Verbal Comprehension (VCI)
 | 0.33
@@ -36,13 +36,13 @@
 | 
 | 
 | 
-| 
+| 0.18
 |-
 | Working Memory (WMI)
 | 
 | 
 | 
-| 
+| 0.12
 |-
 | Processing Speed (PSI)
 | -0.01
