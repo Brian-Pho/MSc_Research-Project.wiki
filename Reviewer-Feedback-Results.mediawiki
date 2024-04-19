@@ -139,3 +139,32 @@ WISC_WMI 	(10, 12) 	(12, 14) 	0.010 	1.021 	0.027 	[-0.0, 0.02]
 WISC_WMI 	(11, 13) 	(12, 14) 	0.568 	3.635 	0.000 	[0.56, 0.58]
 WISC_WMI 	(11, 13) 	(13, 15) 	0.002 	1.003 	0.384 	[-0.01, 0.01]
 </pre>
+
+=== PSI ===
+
+<pre>
+Window: (6, 8)   | N: 69  | Target: WISC_PSI | Alpha: 1    | Score: -0.08
+Window: (7, 9)   | N: 96  | Target: WISC_PSI | Alpha: 1    | Score: -0.19
+Window: (8, 10)  | N: 109 | Target: WISC_PSI | Alpha: 1    | Score: -0.25
+Window: (9, 11)  | N: 108 | Target: WISC_PSI | Alpha: 9001 | Score: -0.02
+Window: (10, 12) | N: 83  | Target: WISC_PSI | Alpha: 1    | Score: 0.03
+Window: (11, 13) | N: 75  | Target: WISC_PSI | Alpha: 1    | Score: -0.12
+Window: (12, 14) | N: 62  | Target: WISC_PSI | Alpha: 1    | Score: 0.03
+Window: (13, 15) | N: 58  | Target: WISC_PSI | Alpha: 1    | Score: -0.17
+</pre>
+
+<pre>
+Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%
+WISC_PSI 	(6, 8) 		(7, 9) 		0.708 	5.844 	0.000 	[0.7, 0.71]
+WISC_PSI 	(6, 8) 		(8, 10) 	0.013 	1.026 	0.007 	[0.0, 0.02]
+WISC_PSI 	(7, 9) 		(8, 10) 	0.338 	2.019 	0.000 	[0.33, 0.35]
+WISC_PSI 	(7, 9) 		(9, 11) 	-0.015 	0.971 	0.997 	[-0.03, -0.0]
+WISC_PSI 	(8, 10) 	(9, 11) 	0.471 	2.782 	0.000 	[0.46, 0.48]
+WISC_PSI 	(8, 10) 	(10, 12) 	0.031 	1.064 	0.000 	[0.02, 0.04]
+WISC_PSI 	(9, 11) 	(10, 12) 	0.471 	2.780 	0.000 	[0.46, 0.48]
+WISC_PSI 	(9, 11) 	(11, 13) 	0.003 	1.005 	0.316 	[-0.01, 0.01]
+WISC_PSI 	(10, 12) 	(11, 13) 	0.379 	2.219 	0.000 	[0.37, 0.39]
+WISC_PSI 	(10, 12) 	(12, 14) 	-0.006 	0.988 	0.869 	[-0.02, 0.0]
+WISC_PSI 	(11, 13) 	(12, 14) 	0.583 	3.799 	0.000 	[0.58, 0.59]
+WISC_PSI 	(11, 13) 	(13, 15) 	0.026 	1.052 	0.000 	[0.02, 0.04]
+</pre>
