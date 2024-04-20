@@ -55,6 +55,8 @@
 
 === FSIQ ===
 
+==== Unequal windows ====
+
 <pre>
 Window: (6, 8)   | N: 69  | Target: WISC_FSIQ | Alpha: 1    | Score: 0.22
 Window: (7, 9)   | N: 96  | Target: WISC_FSIQ | Alpha: 1    | Score: 0.16
@@ -66,23 +68,39 @@ Window: (12, 14) | N: 62  | Target: WISC_FSIQ | Alpha: 1    | Score: -0.03
 Window: (13, 15) | N: 58  | Target: WISC_FSIQ | Alpha: 1    | Score: -0.07
 </pre>
 
+==== Equal windows ====
+
 <pre>
-Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%
-WISC_FSIQ 	(6, 8) 	 	(7, 9) 	 	0.710 	5.896 	0.0 	[0.7, 0.72]
-WISC_FSIQ 	(6, 8) 	 	(8, 10) 	0.089 	1.195 	0.0 	[0.08, 0.1]
-WISC_FSIQ 	(7, 9) 	 	(8, 10) 	0.354 	2.098 	0.0 	[0.35, 0.36]
-WISC_FSIQ 	(7, 9)  	(9, 11) 	0.107 	1.239 	0.0 	[0.1, 0.12]
-WISC_FSIQ 	(8, 10) 	(9, 11) 	0.713 	5.979 	0.0 	[0.71, 0.72]
-WISC_FSIQ 	(8, 10) 	(10, 12) 	0.132 	1.304 	0.0 	[0.12, 0.14]
-WISC_FSIQ 	(9, 11) 	(10, 12) 	0.472 	2.791 	0.0 	[0.46, 0.48]
-WISC_FSIQ 	(9, 11) 	(11, 13) 	0.103 	1.229 	0.0 	[0.09, 0.11]
-WISC_FSIQ 	(10, 12) 	(11, 13) 	0.401 	2.338 	0.0 	[0.39, 0.41]
-WISC_FSIQ 	(10, 12) 	(12, 14) 	0.065 	1.138 	0.0 	[0.05, 0.08]
+Window: (6, 8)		| N: 69	| Target: WISC_FSIQ	| Score: 0.21
+Window: (7, 9)		| N: 75	| Target: WISC_FSIQ	| Score: 0.15
+Window: (8, 10)		| N: 75	| Target: WISC_FSIQ	| Score: 0.34
+Window: (9, 11)		| N: 75	| Target: WISC_FSIQ	| Score: 0.20
+Window: (10, 12)	| N: 75	| Target: WISC_FSIQ	| Score: 0.25
+Window: (11, 13)	| N: 75	| Target: WISC_FSIQ	| Score: -0.03
+Window: (12, 15)	| N: 75	| Target: WISC_FSIQ	| Score: -0.16
+</pre>
+
+==== ICC ====
+
+<pre>
+Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%		cross_prediction_score
+WISC_FSIQ 	(6, 8) 	 	(7, 9) 	 	0.710 	5.896 	0.0 	[0.7, 0.72]	0.21
+WISC_FSIQ 	(6, 8) 	 	(8, 10) 	0.089 	1.195 	0.0 	[0.08, 0.1]	0.00
+WISC_FSIQ 	(7, 9) 	 	(8, 10) 	0.354 	2.098 	0.0 	[0.35, 0.36]	0.05
+WISC_FSIQ 	(7, 9)  	(9, 11) 	0.107 	1.239 	0.0 	[0.1, 0.12]	0.03
+WISC_FSIQ 	(8, 10) 	(9, 11) 	0.713 	5.979 	0.0 	[0.71, 0.72]	0.13
+WISC_FSIQ 	(8, 10) 	(10, 12) 	0.132 	1.304 	0.0 	[0.12, 0.14]	-0.16
+WISC_FSIQ 	(9, 11) 	(10, 12) 	0.472 	2.791 	0.0 	[0.46, 0.48]	0.07
+WISC_FSIQ 	(9, 11) 	(11, 13) 	0.103 	1.229 	0.0 	[0.09, 0.11]	-0.06
+WISC_FSIQ 	(10, 12) 	(11, 13) 	0.401 	2.338 	0.0 	[0.39, 0.41]	0.15
+WISC_FSIQ 	(10, 12) 	(12, 14) 	0.065 	1.138 	0.0 	[0.05, 0.08]	-0.03
 WISC_FSIQ 	(11, 13) 	(12, 14) 	0.551 	3.457 	0.0 	[0.54, 0.56]
 WISC_FSIQ 	(11, 13) 	(13, 15) 	0.018 	1.037 	0.0 	[0.01, 0.03]
 </pre>
 
 === VCI ===
+
+==== Unequal windows ====
 
 <pre>
 Window: (6, 8)   | N: 69  | Target: WISC_VCI | Alpha: 1    | Score: 0.15
@@ -94,6 +112,8 @@ Window: (11, 13) | N: 75  | Target: WISC_VCI | Alpha: 1    | Score: 0.02
 Window: (12, 14) | N: 62  | Target: WISC_VCI | Alpha: 1    | Score: -0.07
 Window: (13, 15) | N: 58  | Target: WISC_VCI | Alpha: 1    | Score: -0.18
 </pre>
+
+==== ICC ====
 
 <pre>
 Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%
@@ -113,6 +133,8 @@ WISC_VCI 	(11, 13) 	(13, 15) 	0.004 	1.007 	0.249 	[-0.01, 0.01]
 
 === WMI ===
 
+==== Unequal windows ====
+
 <pre>
 Window: (6, 8)   | N: 69  | Target: WISC_WMI | Alpha: 1    | Score: 0.15
 Window: (7, 9)   | N: 96  | Target: WISC_WMI | Alpha: 1    | Score: 0.04
@@ -124,23 +146,39 @@ Window: (12, 14) | N: 62  | Target: WISC_WMI | Alpha: 9001 | Score: -0.18
 Window: (13, 15) | N: 58  | Target: WISC_WMI | Alpha: 1    | Score: 0.15
 </pre>
 
+==== Equal windows ====
+
 <pre>
-Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%
-WISC_WMI 	(6, 8) 		(7, 9) 		0.625 	4.333 	0.000 	[0.62, 0.63]
-WISC_WMI 	(6, 8) 		(8, 10) 	0.026 	1.054 	0.000 	[0.02, 0.04]
-WISC_WMI 	(7, 9) 		(8, 10) 	0.457 	2.683 	0.000 	[0.45, 0.47]
-WISC_WMI 	(7, 9) 		(9, 11) 	0.036 	1.076 	0.000 	[0.03, 0.05]
-WISC_WMI 	(8, 10) 	(9, 11) 	0.494 	2.955 	0.000 	[0.49, 0.5]
-WISC_WMI 	(8, 10) 	(10, 12) 	0.053 	1.111 	0.000 	[0.04, 0.06]
-WISC_WMI 	(9, 11) 	(10, 12) 	0.481 	2.857 	0.000 	[0.47, 0.49]
-WISC_WMI 	(9, 11) 	(11, 13) 	0.048 	1.100 	0.000 	[0.04, 0.06]
-WISC_WMI 	(10, 12) 	(11, 13) 	0.342 	2.041 	0.000 	[0.33, 0.35]
-WISC_WMI 	(10, 12) 	(12, 14) 	0.010 	1.021 	0.027 	[-0.0, 0.02]
+Window: (6, 8)		| N: 69	| Target: WISC_WMI	| Score: 0.14
+Window: (7, 9)		| N: 75	| Target: WISC_WMI	| Score: 0.03
+Window: (8, 10)		| N: 75	| Target: WISC_WMI	| Score: 0.11
+Window: (9, 11)		| N: 75	| Target: WISC_WMI	| Score: 0.28
+Window: (10, 12)	| N: 75	| Target: WISC_WMI	| Score: 0.13
+Window: (11, 13)	| N: 75	| Target: WISC_WMI	| Score: -0.04
+Window: (12, 15)	| N: 75	| Target: WISC_WMI	| Score: -0.10
+</pre>
+
+==== ICC ====
+
+<pre>
+Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%		cross_prediction_score
+WISC_WMI 	(6, 8) 		(7, 9) 		0.625 	4.333 	0.000 	[0.62, 0.63]	0.22
+WISC_WMI 	(6, 8) 		(8, 10) 	0.026 	1.054 	0.000 	[0.02, 0.04]	-0.03
+WISC_WMI 	(7, 9) 		(8, 10) 	0.457 	2.683 	0.000 	[0.45, 0.47]	0.07
+WISC_WMI 	(7, 9) 		(9, 11) 	0.036 	1.076 	0.000 	[0.03, 0.05]	-0.16
+WISC_WMI 	(8, 10) 	(9, 11) 	0.494 	2.955 	0.000 	[0.49, 0.5]	0.13
+WISC_WMI 	(8, 10) 	(10, 12) 	0.053 	1.111 	0.000 	[0.04, 0.06]	-0.08
+WISC_WMI 	(9, 11) 	(10, 12) 	0.481 	2.857 	0.000 	[0.47, 0.49]	0.09
+WISC_WMI 	(9, 11) 	(11, 13) 	0.048 	1.100 	0.000 	[0.04, 0.06]	0.01
+WISC_WMI 	(10, 12) 	(11, 13) 	0.342 	2.041 	0.000 	[0.33, 0.35]	0.08
+WISC_WMI 	(10, 12) 	(12, 14) 	0.010 	1.021 	0.027 	[-0.0, 0.02]	-0.06
 WISC_WMI 	(11, 13) 	(12, 14) 	0.568 	3.635 	0.000 	[0.56, 0.58]
 WISC_WMI 	(11, 13) 	(13, 15) 	0.002 	1.003 	0.384 	[-0.01, 0.01]
 </pre>
 
 === PSI ===
+
+==== Unequal windows ====
 
 <pre>
 Window: (6, 8)   | N: 69  | Target: WISC_PSI | Alpha: 1    | Score: -0.08
@@ -152,6 +190,8 @@ Window: (11, 13) | N: 75  | Target: WISC_PSI | Alpha: 1    | Score: -0.12
 Window: (12, 14) | N: 62  | Target: WISC_PSI | Alpha: 1    | Score: 0.03
 Window: (13, 15) | N: 58  | Target: WISC_PSI | Alpha: 1    | Score: -0.17
 </pre>
+
+==== ICC ====
 
 <pre>
 Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%
