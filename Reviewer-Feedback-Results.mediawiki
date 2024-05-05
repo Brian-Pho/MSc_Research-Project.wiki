@@ -71,13 +71,13 @@ Window: (13, 15) | N: 58  | Target: WISC_FSIQ | Alpha: 1    | Score: -0.07
 ==== Equal windows ====
 
 <pre>
-Window: (6, 8)		| N: 69	| Target: WISC_FSIQ	| Score: 0.21
-Window: (7, 9)		| N: 75	| Target: WISC_FSIQ	| Score: 0.15
-Window: (8, 10)		| N: 75	| Target: WISC_FSIQ	| Score: 0.34
-Window: (9, 11)		| N: 75	| Target: WISC_FSIQ	| Score: 0.20
-Window: (10, 12)	| N: 75	| Target: WISC_FSIQ	| Score: 0.25
-Window: (11, 13)	| N: 75	| Target: WISC_FSIQ	| Score: -0.03
-Window: (12, 15)	| N: 75	| Target: WISC_FSIQ	| Score: -0.16
+Window: (6, 8)	 | N: 69 | Target: WISC_FSIQ | Score: 0.21
+Window: (7, 9)	 | N: 75 | Target: WISC_FSIQ | Score: 0.15
+Window: (8, 10)	 | N: 75 | Target: WISC_FSIQ | Score: 0.34
+Window: (9, 11)	 | N: 75 | Target: WISC_FSIQ | Score: 0.20
+Window: (10, 12) | N: 75 | Target: WISC_FSIQ | Score: 0.25
+Window: (11, 13) | N: 75 | Target: WISC_FSIQ | Score: -0.03
+Window: (12, 15) | N: 75 | Target: WISC_FSIQ | Score: -0.16
 </pre>
 
 ==== ICC ====
@@ -113,20 +113,32 @@ Window: (12, 14) | N: 62  | Target: WISC_VCI | Alpha: 1    | Score: -0.07
 Window: (13, 15) | N: 58  | Target: WISC_VCI | Alpha: 1    | Score: -0.18
 </pre>
 
+==== Equal windows ====
+
+<pre>
+Window: (6, 8)	 | N: 69 | Target: WISC_VCI | Score: 0.08
+Window: (7, 9)	 | N: 75 | Target: WISC_VCI | Score: 0.12
+Window: (8, 10)	 | N: 75 | Target: WISC_VCI | Score: 0.28
+Window: (9, 11)	 | N: 75 | Target: WISC_VCI | Score: 0.43
+Window: (10, 12) | N: 75 | Target: WISC_VCI | Score: 0.29
+Window: (11, 13) | N: 75 | Target: WISC_VCI | Score: 0.00
+Window: (12, 15) | N: 75 | Target: WISC_VCI | Score: -0.20
+</pre>
+
 ==== ICC ====
 
 <pre>
-Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%
-WISC_VCI 	(6, 8) 	 	(7, 9) 		0.673 	5.109 	0.000 	[0.67, 0.68]
-WISC_VCI 	(6, 8)  	(8, 10) 	0.047 	1.099 	0.000 	[0.04, 0.06]
-WISC_VCI 	(7, 9)  	(8, 10) 	0.383 	2.241 	0.000 	[0.37, 0.39]
-WISC_VCI 	(7, 9) 	 	(9, 11) 	0.108 	1.243 	0.000 	[0.1, 0.12]
-WISC_VCI 	(8, 10) 	(9, 11) 	0.678 	5.220 	0.000 	[0.67, 0.68]
-WISC_VCI 	(8, 10) 	(10, 12) 	0.122 	1.277 	0.000 	[0.11, 0.13]
-WISC_VCI 	(9, 11) 	(10, 12) 	0.486 	2.894 	0.000 	[0.48, 0.49]
-WISC_VCI 	(9, 11) 	(11, 13) 	0.119 	1.270 	0.000 	[0.11, 0.13]
-WISC_VCI 	(10, 12) 	(11, 13) 	0.494 	2.956 	0.000 	[0.49, 0.5]
-WISC_VCI 	(10, 12) 	(12, 14) 	0.061 	1.130 	0.000 	[0.05, 0.07]
+Target 	age_windows_one 	age_windows_two ICC 	F 	pval 	CI95%		cross_prediction_score
+WISC_VCI 	(6, 8) 	 	(7, 9) 		0.673 	5.109 	0.000 	[0.67, 0.68]	0.25
+WISC_VCI 	(6, 8)  	(8, 10) 	0.047 	1.099 	0.000 	[0.04, 0.06]	0.00
+WISC_VCI 	(7, 9)  	(8, 10) 	0.383 	2.241 	0.000 	[0.37, 0.39]	0.05
+WISC_VCI 	(7, 9) 	 	(9, 11) 	0.108 	1.243 	0.000 	[0.1, 0.12]	0.00
+WISC_VCI 	(8, 10) 	(9, 11) 	0.678 	5.220 	0.000 	[0.67, 0.68]	0.11
+WISC_VCI 	(8, 10) 	(10, 12) 	0.122 	1.277 	0.000 	[0.11, 0.13]	-0.03
+WISC_VCI 	(9, 11) 	(10, 12) 	0.486 	2.894 	0.000 	[0.48, 0.49]	0.17
+WISC_VCI 	(9, 11) 	(11, 13) 	0.119 	1.270 	0.000 	[0.11, 0.13]	0.03
+WISC_VCI 	(10, 12) 	(11, 13) 	0.494 	2.956 	0.000 	[0.49, 0.5]	0.19
+WISC_VCI 	(10, 12) 	(12, 14) 	0.061 	1.130 	0.000 	[0.05, 0.07]	0.01
 WISC_VCI 	(11, 13) 	(12, 14) 	0.429 	2.501 	0.000 	[0.42, 0.44]
 WISC_VCI 	(11, 13) 	(13, 15) 	0.004 	1.007 	0.249 	[-0.01, 0.01]
 </pre>
